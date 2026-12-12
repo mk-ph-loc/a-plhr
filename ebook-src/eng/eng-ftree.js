@@ -28,7 +28,7 @@ BG.engine("ftree", function (root, opt, data, api) {
     function choose(fl, b) {
       if (b.disabled) return;
       sel = { f: fl, b: b };
-      btns.forEach(function (x) { x.className = "bg-ftree-file" + (x === b ? " bg-sel" : ""); });
+      btns.forEach(function (x) { x.className = "bg-ftree-file" + (x.disabled ? " bg-gone" : x === b ? " bg-sel" : ""); });
       fb.className = "bg-fb"; fb.innerHTML = "";
     }
     function drop(folder) {
