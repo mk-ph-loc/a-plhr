@@ -1,0 +1,4 @@
+/* bg-scorm.css · .bg-scorm-* (σελίδες πακέτων SCORM) */
+.bg-lab .bg-scorm-status{margin:.4rem 0;padding:.4rem .7rem;border:2px dashed #93c5fd;background:#eff6ff;color:#1e3a8a;font-size:.95rem}
+.bg-lab .bg-scorm-once .bg-score ~ button{display:none}
+.bg-lab .bg-scorm-info{margin:.3rem 0}

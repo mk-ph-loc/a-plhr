@@ -1,0 +1,15 @@
+/* eng-units.css · .bg-units-* */
+.bg-lab .bg-units-in{width:7rem;min-width:0}
+.bg-lab .bg-units-steps{margin:.3rem 0 .6rem;padding-left:1.4rem;font-size:1.05rem}
+.bg-lab .bg-units-steps li{margin:.2rem 0}
+.bg-lab .bg-units-q{font-size:1.25rem;font-weight:700;margin:.6rem 0}
+.bg-lab .bg-units-bar{height:1.2rem;border:2px solid #7a2e4f;border-radius:6px;background:#fff;max-width:520px;overflow:hidden}
+.bg-lab .bg-units-fill{height:100%;width:0;background:#548235}
+.bg-lab .bg-units-path{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.6rem 0}
+.bg-lab .bg-units-node{border:2px solid #9ca3af;border-radius:8px;padding:.5rem .9rem;background:#f9fafb;font-size:1.05rem}
+.bg-lab .bg-units-node:empty{display:none}
+.bg-lab .bg-units-slow{border:3px dashed #C55A11;background:#FCE4D6;font-weight:700}
+.bg-lab .bg-units-arrow{font-size:1.6rem;color:#7a2e4f}
+.bg-lab .bg-units-sec{border-top:2px solid #e5e7eb;padding-top:.4rem;margin-top:.8rem}
+.bg-lab .bg-units-sec:first-child{border-top:0;margin-top:0}
+.bg-lab .bg-units-sectitle{font-size:1.15rem;color:#7a2e4f;margin:.2rem 0 .5rem}

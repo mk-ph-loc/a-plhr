@@ -1,0 +1,83 @@
+/* bg-ebook.css · πυρήνας Ηλεκτρονικού Βιβλίου. Όλα κάτω από .bg-lab (Bootstrap eClass). Μηχανές: δικό τους eng-<όνομα>.css με .bg-<όνομα>-*. */
+.bg-lab{font-family:system-ui,"Segoe UI",Arial,sans-serif;max-width:900px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:16px}
+.bg-lab h1{font-size:1.6rem;color:#7a2e4f;border-bottom:3px solid #7a2e4f;padding-bottom:.3rem;margin:.4rem 0 1rem}
+.bg-lab h4{margin:.3rem 0;font-size:1rem;color:#374151}
+.bg-lab .bg-box{background:#fdf6ec;border-left:5px solid #e0a23a;padding:.7rem 1rem;margin:1rem 0;border-radius:4px}
+.bg-lab .bg-app{border:2px solid #7a2e4f;border-radius:10px;padding:1rem;margin:1rem 0;background:#fff}
+.bg-lab .bg-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.bg-lab .bg-tab{border:2px solid #7a2e4f;background:#fff;color:#7a2e4f;border-radius:20px;padding:.35rem .9rem;font-size:.95rem;cursor:pointer}
+.bg-lab .bg-tab.bg-on{background:#7a2e4f;color:#fff}
+.bg-lab .bg-ctrl{display:flex;gap:.6rem;align-items:center;font-size:1.2rem}
+.bg-lab .bg-btn{width:2.6rem;height:2.6rem;font-size:1.4rem;border:0;border-radius:6px;background:#7a2e4f;color:#fff;cursor:pointer}
+.bg-lab .bg-act,.bg-lab .bg-chip{border:1px solid #7a2e4f;background:#f8eef3;color:#5b2139;border-radius:6px;padding:.3rem .7rem;margin:.15rem;cursor:pointer;font-size:.95rem}
+.bg-lab .bg-act{background:#7a2e4f;color:#fff}
+.bg-lab .bg-in{width:5.5rem;font-size:1.1rem;padding:.2rem .4rem}
+.bg-lab .bg-big{font-size:2rem;font-weight:700;color:#7a2e4f}
+.bg-lab .bg-total{font-size:1.15rem;margin:.6rem 0 .3rem}
+.bg-lab .bg-chain{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem;margin:.3rem 0 .8rem;font-size:.95rem}
+.bg-lab .bg-chain span{padding:.1rem .45rem;border-radius:4px;border:1px solid #d1d5db;color:#9ca3af}
+.bg-lab .bg-chain span.bg-past{color:#374151;border-color:#9ca3af}
+.bg-lab .bg-chain span.bg-cur{background:#7a2e4f;color:#fff;border-color:#7a2e4f;font-weight:700}
+.bg-lab .bg-chain i{color:#9ca3af;font-style:normal;font-size:.8rem}
+.bg-lab .bg-groups{display:flex;flex-wrap:wrap;gap:1rem}
+.bg-lab .bg-groups>div{flex:1 1 260px;border:1px dashed #c7d2fe;border-radius:8px;padding:.4rem .6rem}
+.bg-lab .bg-grid{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem;font-family:ui-monospace,Consolas,monospace;font-size:1.05rem}
+.bg-lab .bg-grid span{background:#eef2ff;border:1px solid #c7d2fe;border-radius:4px;padding:.15rem .4rem}
+.bg-lab .bg-grid b{color:#7a2e4f}
+.bg-lab .bg-hint{background:#f3f4f6;border-radius:6px;padding:.5rem .7rem;margin-top:.8rem}
+.bg-lab .bg-tbl{border-collapse:collapse;margin:.6rem 0;min-width:320px}
+.bg-lab .bg-tbl th,.bg-lab .bg-tbl td{border:1px solid #d1d5db;padding:.3rem .7rem;text-align:center}
+.bg-lab .bg-tbl th{background:#f3f4f6}
+.bg-lab .bg-tbl tr.bg-no td{color:#991b1b}
+.bg-lab .bg-tbl tr.bg-yes td{color:#065f46;font-weight:700;background:#ecfdf5}
+.bg-lab .bg-tbl tr.bg-free td{color:#9ca3af;font-style:italic}
+.bg-lab .bg-mono{font-family:ui-monospace,Consolas,monospace;font-size:1.05rem}
+.bg-lab .bg-answer{font-size:1.1rem}
+.bg-lab .bg-note{font-size:.85rem;color:#6b7280}
+/* ---- βιβλίο: κεφαλίδα, πλοήγηση, πλαίσια (χρωματικός κώδικας course.yaml · διαφορετικό περίγραμμα για ασπρόμαυρο) ---- */
+.bg-lab .bg-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem;font-size:.9rem;color:#6b7280}
+.bg-lab .bg-top a{color:#7a2e4f}
+.bg-lab .bg-bigbtn{border:1px solid #7a2e4f;background:#fff;color:#7a2e4f;border-radius:6px;padding:.2rem .6rem;cursor:pointer;font-size:.9rem}
+.bg-lab .bg-pages{font-size:.95rem;color:#374151;margin:-.6rem 0 .8rem}
+.bg-lab .bg-goals{background:#FFF2CC;border:1px dotted #BF9000;border-left:6px solid #BF9000;padding:.6rem 1rem;margin:.6rem 0;border-radius:4px}
+.bg-lab .bg-thymamai{background:#DEEBF7;border:1px solid #2E75B6;border-left:6px solid #2E75B6;padding:.6rem 1rem;margin:.6rem 0;border-radius:4px}
+.bg-lab .bg-paradeigma{background:#E2F0D9;border:1px dashed #548235;border-left:6px solid #548235;padding:.6rem 1rem;margin:.6rem 0;border-radius:4px}
+.bg-lab .bg-labbox{background:#FCE4D6;border:1px double #C55A11;border-left:6px double #C55A11;padding:.6rem 1rem;margin:.6rem 0;border-radius:4px}
+.bg-lab .bg-forfast{background:#EDE4F5;border:1px dashed #7030A0;border-left:6px solid #7030A0;padding:.6rem 1rem;margin:.6rem 0;border-radius:4px}
+.bg-lab .bg-boxtitle{font-weight:700;margin:0 0 .3rem}
+.bg-lab .bg-thymamai .bg-boxtitle{color:#2E75B6}.bg-lab .bg-paradeigma .bg-boxtitle{color:#548235}
+.bg-lab .bg-labbox .bg-boxtitle{color:#C55A11}.bg-lab .bg-goals .bg-boxtitle{color:#8a6700}
+.bg-lab .bg-thymamai ul,.bg-lab .bg-goals ul{margin:.2rem 0;padding-left:1.3rem}
+.bg-lab .bg-fig{text-align:center;margin:.8rem 0}
+.bg-lab .bg-fig img{max-width:100%;height:auto}
+.bg-lab .bg-fig figcaption{font-size:.85rem;color:#6b7280}
+.bg-lab code{background:#f3f4f6;border-radius:3px;padding:0 .2rem;font-family:ui-monospace,Consolas,monospace}
+.bg-lab .bg-nav{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;border-top:1px solid #e5e7eb;margin-top:1.5rem;padding-top:.6rem;font-size:.95rem}
+.bg-lab .bg-nav a{color:#7a2e4f}
+.bg-lab .bg-toc h2{font-size:1.15rem;color:#1F4E79;margin:1rem 0 .3rem}
+.bg-lab .bg-toc ul{margin:0;padding-left:1.3rem}
+.bg-lab .bg-pane{padding:.2rem 0}
+.bg-lab .bg-msg{background:#f3f4f6;border:2px dashed #9ca3af;border-radius:8px;padding:.7rem 1rem;color:#374151}
+.bg-lab .bg-newtab{background:#fff7ed;border:1px solid #C55A11;padding:.4rem .7rem;border-radius:6px}
+/* ---- ανατροφοδότηση: χρώμα + σύμβολο + περίγραμμα ---- */
+.bg-lab .bg-fb{margin:.5rem 0;padding:.5rem .8rem;border-radius:6px;font-size:1.02rem}
+.bg-lab .bg-fb:empty{display:none}
+.bg-lab .bg-fb-ok{background:#ecfdf5;border:2px solid #059669;color:#065f46}
+.bg-lab .bg-fb-no{background:#fef2f2;border:2px dashed #dc2626;color:#991b1b}
+/* ---- κοινά κουμπιά/πεδία μηχανών ---- */
+.bg-lab .bg-b{border:0;border-radius:8px;background:#7a2e4f;color:#fff;padding:.5rem 1rem;font-size:1rem;cursor:pointer;margin:.2rem .3rem .2rem 0;min-height:2.4rem}
+.bg-lab .bg-b:disabled{background:#9ca3af;cursor:default}
+.bg-lab .bg-b2{border:2px solid #7a2e4f;border-radius:8px;background:#fff;color:#7a2e4f;padding:.45rem .9rem;font-size:1rem;cursor:pointer;margin:.2rem .3rem .2rem 0;min-height:2.4rem}
+.bg-lab .bg-b2.bg-on{background:#f8eef3;font-weight:700}
+.bg-lab .bg-b2:disabled{opacity:.6;cursor:default}
+.bg-lab .bg-field{font-size:1.1rem;padding:.3rem .5rem;border:2px solid #9ca3af;border-radius:6px;min-width:6rem}
+.bg-lab .bg-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.4rem 0}
+.bg-lab .bg-progress{font-size:.9rem;color:#6b7280;margin:.2rem 0 .5rem}
+.bg-lab .bg-score{font-size:1.4rem;font-weight:700;color:#7a2e4f;margin:.6rem 0}
+.bg-lab .bg-src{font-size:.85rem;color:#6b7280}
+/* ---- προβολέας ---- */
+.bg-lab.bg-bigmode{font-size:24px;max-width:none}
+.bg-lab.bg-bigmode h1{font-size:2.2rem}
+.bg-lab.bg-bigmode .bg-b,.bg-lab.bg-bigmode .bg-b2,.bg-lab.bg-bigmode .bg-field{font-size:1.4rem}
+:fullscreen.bg-lab{background:#fff;overflow:auto;padding:1rem 2rem}
+@media print{.bg-lab .bg-nav,.bg-lab .bg-tabs,.bg-lab .bg-bigbtn{display:none}.bg-lab .bg-pane{display:block!important}}

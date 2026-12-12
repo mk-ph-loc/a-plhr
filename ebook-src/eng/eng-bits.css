@@ -1,0 +1,4 @@
+/* eng-bits.css · .bg-bits-* (οι υπόλοιπες κλάσεις του Εξερευνητή bits είναι στον πυρήνα) */
+.bg-lab .bg-bits-sec{border-top:2px solid #e5e7eb;padding-top:.4rem;margin-top:.8rem}
+.bg-lab .bg-bits-sec:first-child{border-top:0;margin-top:0}
+.bg-lab .bg-bits-sectitle{font-size:1.15rem;color:#7a2e4f;margin:.2rem 0 .5rem}

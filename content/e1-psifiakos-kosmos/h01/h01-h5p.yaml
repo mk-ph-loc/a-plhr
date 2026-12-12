@@ -1,0 +1,7 @@
+# H5P (Course Presentation) της Ώρας 1: μόνο επιλογές· περιεχόμενο από h01-pres.md, h01-syn.md και την τράπεζα.
+# pick: μόνο source FT, quiz ≠ false, αυτόματα διορθώσιμες (tf, mc, fill, match, numeric) · αυτόματη επιλογή (build/h5p_prep.py).
+# Έλεγχος και μοντέλο: python3 build/h5p_prep.py
+code: h01-h5p
+pick: [A-E1-H01-Q02, A-E1-H01-Q03, A-E1-H01-Q04, A-E1-H01-Q05]
+slides_from_pres: true
+extra_text: []

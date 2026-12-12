@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="el"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Δοκιμή μηχανής match</title>
+<link rel="stylesheet" href="../core/bg-ebook.css"><link rel="stylesheet" href="../eng/eng-match.css"><link rel="stylesheet" href="../eng/eng-quiz.css">
+<script src="../core/bg-core.js"></script>
+<script src="../eng/eng-match.js"></script>
+<script>
+BG.data("pairs", { items: [
+  { id: "T-1", h: "h06", src: "FT", t: "match", q: "Αντιστοίχισε τη συσκευή με τον ρόλο της.", pairs: [["switch", "μεταγωγέας"], ["router", "δρομολογητής"], ["access point", "ασύρματο σημείο πρόσβασης"]] },
+  { id: "T-2", h: "h04", src: "FT", t: "match", q: "Αντιστοίχισε τον κωδικό RGB με το χρώμα.", pairs: [["(255, 0, 0)", "κόκκινο"], ["(0, 0, 0)", "μαύρο"]] },
+  { id: "T-3", h: "h03", src: "FT", t: "fill", q: "δεν είναι match", a: 1 }
+] });
+BG.data("sort", { title: "Ενεργός ή παθητικός εξοπλισμός;", bins: ["Ενεργός", "Παθητικός"],
+  cards: [["μεταγωγέας", "Ενεργός"], ["δρομολογητής", 0], ["καλώδιο UTP", "Παθητικός"], ["ικρίωμα (rack)", 1]] });
+BG.data("order", { title: "Βάλε τη δομή της παρουσίασης σε σειρά.", order: ["Εισαγωγή", "Κύριο μέρος", "Επίλογος"] });
+</script>
+<script src="../core/bg-start.js"></script>
+</head><body>
+<div class="bg-lab">
+<h1>Δοκιμή μηχανής match</h1>
+<div class="bg-tabsrc">
+  <section data-bg-title="ζεύγη + χρονόμετρο"><div data-bg-eng="match" data-bg-data="pairs" data-bg-opt="timer=1;n=2;seed=4">JS;</div></section>
+  <section data-bg-title="κάδοι"><div data-bg-eng="match" data-bg-data="sort" data-bg-opt="mode=sort;seed=2">JS;</div></section>
+  <section data-bg-title="σειρά"><div data-bg-eng="match" data-bg-data="order" data-bg-opt="mode=order;seed=5">JS;</div></section>
+  <section data-bg-title="κενό"><div data-bg-eng="match" data-bg-data="den-yparxei">JS;</div></section>
+</div>
+</div>
+</body></html>

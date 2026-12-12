@@ -1,0 +1,154 @@
+# Μεταδεδομένα μαθήματος: διαβάζονται από ΟΛΑ τα build scripts.
+# Τα πεδία με «# ΑΛΛΑΞΕ» συμπληρώνονται σε κάθε νέο μάθημα (το scripts/new_course.py τα γεμίζει από τα ορίσματα).
+course:
+  code: a-gym-pliroforiki                 # ΑΛΛΑΞΕ: λατινικά πεζά, ψηφία, - (όνομα zip, κλειδί αποθήκευσης στον browser)
+  title: "Πληροφορική Α΄ Γυμνασίου"           # ΑΛΛΑΞΕ: π.χ. «Πληροφορική Α΄ Λυκείου»
+  school: "Γυμνάσιο με Λ.Τ. Ακραιφνίου"   # προεπιλογή· άλλαξέ το αν χρειάζεται
+  year: 2026-27                     # ΑΛΛΑΞΕ: σχολικό έτος
+  book: "ΠΛΗΡΟΦΟΡΙΚΗ Α΄ Τάξη Γυμνασίου, Βιβλίο μαθητή, ΙΕΠ (0-21-0225)"                          # ΑΛΛΑΞΕ: σχολικό βιβλίο (π.χ. «…, Βιβλίο μαθητή, ΙΕΠ (κωδ.)»)· κενό αν δεν υπάρχει
+  qid_prefix: A                     # ΑΛΛΑΞΕ: πρόθεμα κωδικών τράπεζας (ΚΕΦΑΛΑΙΑ λατινικά/ψηφία), π.χ. A, B, G, AL1
+  pages_label: "Βιβλίο σελ."        # ετικέτα σελίδων στα έντυπα/eClass· "" = δεν εμφανίζονται σελίδες
+
+print:
+  header: "Γυμνάσιο με Λ.Τ. Ακραιφνίου  ·  Πληροφορική Α΄ Γυμνασίου  ·  2026-27"   # ίδια μορφή με τη Β΄
+  font: Calibri                     # σε Linux/LTSP αντικαθίσταται από Carlito (ίδιες διαστάσεις)
+  size: 12
+  margin_cm: 1.8
+
+# Χρωματικός κώδικας (ανοιχτά χρώματα· αλλάζεις εδώ και τρέχεις build/make_reference.py ή bash build/all.sh)
+colors:
+  title: "1F4E79"          # τίτλοι, επικεφαλίδες θεωρίας (σκούρο μπλε)
+  activity: "C55A11"       # τίτλοι δραστηριοτήτων/ασκήσεων (σκούρο πορτοκαλί)
+  activity_line: "F4B183"
+  table_head: "DEEAF6"     # 1η γραμμή πινάκων
+  table_line: "8EA9C1"
+  answer_text: "C00000"    # απαντήσεις στα έγγραφα καθηγητή (κόκκινο)
+  boxes:
+    thymamai:   {fill: "DEEBF7", line: "2E75B6"}   # μπλε: θεωρία / Θυμάμαι
+    paradeigma: {fill: "E2F0D9", line: "548235"}   # πράσινο: λυμένο παράδειγμα
+    forfast:    {fill: "EDE4F5", line: "7030A0"}   # μωβ: για τους γρήγορους
+    info:       {fill: "FFF2CC", line: "BF9000"}   # κίτρινο: ξέρεις ότι…
+    teacher:    {fill: "F2F2F2", line: "7F7F7F"}   # γκρι: σημείωση καθηγητή
+    answer:     {fill: "FBE5E5", line: "C00000"}   # ροζ: απάντηση (καθηγητής)
+  doc_types:               # λωρίδα στην κορυφή κάθε εγγράφου
+    th:   {fill: "DEEBF7", line: "2E75B6"}
+    ft:   {fill: "FCE4D6", line: "C55A11"}
+    fs:   {fill: "E2F0D9", line: "548235"}
+    fa:   {fill: "FBE5E5", line: "C00000"}
+    diag: {fill: "FFF2CC", line: "BF9000"}
+    kan:  {fill: "EDEDED", line: "595959"}
+    sm:   {fill: "EDE4F5", line: "7030A0"}
+    sol:  {fill: "F2F2F2", line: "7F7F7F"}
+
+# Τύποι εντύπων: ετικέτα στην κορυφή, αν έχει πεδία μαθητή, αν μπαίνει στις λύσεις
+doc_types:
+  # who: m = μαθητής, k = καθηγητής · slug: μέρος του ονόματος αρχείου
+  sm:   {label: "Σχέδιο μαθήματος",       who: k, slug: schedio-mathimatos, student: false}
+  kan:  {label: "Κανονισμός εργαστηρίου", who: m, slug: kanonismos,         student: true}
+  diag: {label: "Διαγνωστικό φύλλο",      who: m, slug: diagnostiko,        student: true,  solutions: true}
+  th:   {label: "Σημειώσεις θεωρίας",     who: m, slug: theoria,            student: false}
+  ft:   {label: "Φύλλο εργασίας τάξης",   who: m, slug: fyllo-taxis,        student: true,  solutions: true}
+  fs:   {label: "Φύλλο εργασίας σπιτιού", who: m, slug: fyllo-spitiou,      student: true,  solutions: true}
+  fa:   {label: "Φύλλο αξιολόγησης",      who: m, slug: fyllo-axiologisis,  student: true,  solutions: true, score: true}
+  # Παρουσίαση (build/slides.py): hNN-k-pres-parousiasi.pptx (καθηγητής, με σημειώσεις) + hNN-m-pres-parousiasi.pdf (μαθητής)
+  pres: {label: "Παρουσίαση",             who: m, slug: parousiasi,         student: false, slides: true}
+  syn:  {label: "Σύνοψη θεωρίας",         who: m, slug: synopsi,            student: false, include_only: true}
+  # Ώρες ασφαλείας (he1…): πολλά έγγραφα ίδιου τύπου ξεχωρίζουν με front matter «variant» (π.χ. e1/e2, a/b) → …-e1, …-a.
+  # stripe: χρώμα λωρίδας από άλλον τύπο (χωρίς νέα χρώματα/στυλ στο reference.docx).
+  ana:  {label: "Ανακεφαλαίωση",          who: m, slug: anakefalaiosi,      student: true,  solutions: true, stripe: th}
+  test: {label: "Τεστ",                   who: m, slug: omada,              student: true,  solutions: true, score: true, stripe: fa}
+  # Αρχεία Calc (build/sheets.py, δηλωτικό hNN-calc.yaml): hNN-m-calc-<όνομα>.ods/.xlsx (εκκίνηση μαθητή) και
+  # hNN-k-calc-<όνομα>-lysi.ods (λύση, μόνο καθηγητής). Όχι .md· formats = τι ανεβαίνει στα Έγγραφα (ΟΧΙ στο Ηλεκτρονικό Βιβλίο).
+  calc: {label: "Αρχείο Calc",            who: m, slug: arxeio,             student: true,  sheet: true, formats: [ods, xlsx]}
+  # Αρχεία Impress (build/decks.py, δηλωτικό hNN-imp.yaml): hNN-m-imp-<όνομα>.odp/.pptx (αρχεία εκκίνησης μαθητή) και
+  # hNN-k-imp-<όνομα>-lysi.odp (λύση, μόνο καθηγητής). ΕΞΑΙΡΕΣΗ: το .pptx μαθητή ανεβαίνει στα Έγγραφα (ο κανόνας «pptx μόνο
+  # καθηγητής» αφορά την παρουσίαση pres). Όχι στο Ηλεκτρονικό Βιβλίο.
+  imp:  {label: "Αρχείο Impress",         who: m, slug: arxeio,             student: true,  deck: true,  formats: [odp, pptx]}
+
+# Ενότητες του ετήσιου προγραμματισμού v3 (plan/vivlio-ylis-pliroforiki-a-gymnasiou-v3.xlsx)· slug = όνομα φακέλου στο content/
+# (ίδια ονόματα με τα κεφάλαια του βιβλίου στο ιδιωτικό a-plhr-piges). * = προαιρετική κατά ΙΕΠ (Δημοτικό).
+units:
+  1:  {slug: e1-psifiakos-kosmos, title: Ψηφιακός Κόσμος, pages: "9-20"}
+  2:  {slug: e2-yliko-ypologisti, title: Το υλικό του υπολογιστή, pages: "21-28"}            # *
+  3:  {slug: e3-esoteriko-ypologisti, title: Το εσωτερικό του υπολογιστή, pages: "29-36"}    # *
+  4:  {slug: e4-logismiko, title: Λογισμικό, pages: "37-41"}
+  5:  {slug: e5-diadiktyo-epikoinonia, title: Γνωρίζω το Διαδίκτυο και Επικοινωνώ, pages: "42-60"}
+  6:  {slug: e6-kyvernoasfaleia, title: Κυβερνοασφάλεια, pages: "61-68"}
+  7:  {slug: e7-keimenografos, title: Δημιουργώ με τον Κειμενογράφο, pages: "69-88"}         # *
+  8:  {slug: e8-algorithmiki, title: Αλγοριθμική, pages: "89-103"}
+  9:  {slug: e9-programmatismos-scratch, title: Προγραμματισμός Υπολογιστικών Συστημάτων, pages: "104-119"}   # * 9.1-9.2
+  10: {slug: e10-pliroforiki-koinonia, title: Πληροφορική και Κοινωνία, pages: "120-139"}
+
+# Ώρες (σύνοψη του xlsx v3· πλήρες κείμενο στο xlsx). Ώρες επανάληψης E1-E5 → φάκελος heN στην ΤΕΛΕΥΤΑΙΑ ενότητα που καλύπτουν.
+# Αποθεματικές Ρ1-Ρ9: χωρίς Πακέτο Ώρας, δεν γράφονται εδώ.
+hours:
+  1:  {unit: 1, pages: "9",     title: "Κανονισμός εργαστηρίου, διαγνωστικό. Τι είναι η Πληροφορική"}
+  2:  {unit: 1, pages: "10-11", title: "Δεδομένα και πληροφορία, κύκλος επεξεργασίας δεδομένων"}
+  3:  {unit: 1, pages: "12-13", title: "Αναλογικό και ψηφιακό, το bit"}
+  4:  {unit: 1, pages: "13-16", title: "Δυαδικοί αριθμοί"}
+  5:  {unit: 1, pages: "16-18", title: "Η Python ως αριθμομηχανή, δεκαεξαδικό σύστημα"}
+  6:  {unit: 1, pages: "19-20", title: "Αναπαράσταση χαρακτήρων, πολλαπλάσια του Byte"}
+  7:  {unit: 2, pages: "21-28", title: "Το υλικό του υπολογιστή"}
+  8:  {unit: 3, pages: "29-36", title: "Το εσωτερικό του υπολογιστή"}
+  9:  {unit: 4, pages: "37-39", title: "Είδη λογισμικού, λειτουργικό σύστημα"}
+  10: {unit: 4, pages: "40-41", title: "Λογισμικό εφαρμογών, αρχεία και φάκελοι"}
+  E1: {unit: [1, 2, 3, 4], pages: "9-41", title: "Ώρα επανάληψης: Ενότητες 1-4"}
+  11: {unit: 5, pages: "42-44", title: "Διαδίκτυο και Παγκόσμιος Ιστός, φυλλομετρητής, URL"}
+  12: {unit: 5, pages: "44-45", title: "Ηλεκτρονικό ταχυδρομείο"}
+  13: {unit: 5, pages: "46-48", title: "Μηχανές αναζήτησης, λέξεις-κλειδιά"}
+  14: {unit: 5, pages: "48-50", title: "Αξιολόγηση πηγών, ιστοεξερεύνηση"}
+  15: {unit: 5, pages: "50-52", title: "Το Διαδίκτυο των Πραγμάτων"}
+  16: {unit: 5, pages: "53-55", title: "Πνευματικά δικαιώματα: δίκαιη χρήση, δημόσιος τομέας"}
+  17: {unit: 5, pages: "56-60", title: "Άδειες Creative Commons, πνευματικά δικαιώματα και ΤΝ"}
+  18: {unit: 6, pages: "61-62", title: "Ψηφιακά αγαθά, απειλές, κακόβουλο λογισμικό"}
+  19: {unit: 6, pages: "62-64", title: "Ασφάλεια υπολογιστή: ενημερώσεις, αντιικό, συνθηματικά, phishing"}
+  20: {unit: 6, pages: "64-66", title: "Ασφάλεια δικτύου, κρυπτογραφία"}
+  21: {unit: 6, pages: "66-68", title: "Κρυπτογραφία δημόσιου κλειδιού, HTTPS, Blockchain"}
+  E2: {unit: [5, 6], pages: "42-68", title: "Ώρα επανάληψης: Ενότητες 5-6"}
+  22: {unit: 7, pages: "69-74", title: "Επεξεργαστής κειμένου: περιβάλλον, αποθήκευση, σελίδα"}
+  23: {unit: 7, pages: "75-80", title: "Μορφοποίηση χαρακτήρων και παραγράφου, λίστες"}
+  24: {unit: 7, pages: "81-84", title: "Εικόνες και αυτόματα σχήματα"}
+  25: {unit: 7, pages: "85-88", title: "Πίνακες, σύνθεση εγγράφου"}
+  26: {unit: 8, pages: "89-92", title: "Ανάλυση προβλήματος: δεδομένα, ζητούμενα, περιορισμοί"}
+  27: {unit: 8, pages: "92-93", title: "Βήματα επίλυσης προβλήματος, κανάτες"}
+  28: {unit: 8, pages: "94-95", title: "Η έννοια του αλγορίθμου και τα χαρακτηριστικά του"}
+  29: {unit: 8, pages: "95-97", title: "Κρυπτογράφηση του Καίσαρα, κρυπτανάλυση"}
+  30: {unit: 8, pages: "98-99", title: "Αναπαράσταση αλγορίθμων, αλγόριθμος του Ευκλείδη"}
+  31: {unit: 8, pages: "100-103", title: "Γλώσσες προγραμματισμού, συντακτικά και λογικά λάθη"}
+  E3: {unit: [7, 8], pages: "69-103", title: "Ώρα επανάληψης: Ενότητες 7-8"}
+  32: {unit: 9, pages: "104-105", title: "Το περιβάλλον Scratch: σκηνή, αντικείμενα, συντεταγμένες"}
+  33: {unit: 9, pages: "106-107", title: "Ψηφιακή αφήγηση: διάλογος με «περίμενε»"}
+  34: {unit: 9, pages: "106-107", title: "Ψηφιακή αφήγηση με μηνύματα"}
+  35: {unit: 9, pages: "108",     title: "Σχεδιάζοντας ένα chatbot"}
+  36: {unit: 9, pages: "109-110", title: "Η δύναμη της επανάληψης"}
+  37: {unit: 9, pages: "110-111", title: "Πένα: τετράγωνο, αρχικοποίηση"}
+  38: {unit: 9, pages: "111-113", title: "Κανονικά πολύγωνα"}
+  39: {unit: 9, pages: "114-115", title: "Η έννοια της μεταβλητής: το σπιράλ"}
+  40: {unit: 9, pages: "116-118", title: "Απλή δομή επιλογής «εάν… τότε»"}
+  41: {unit: 9, pages: "116-119", title: "Χειρισμός γεγονότων μαζί με επιλογή"}
+  42: {unit: 9, pages: "104-119", title: "Μίνι-έργο στο Scratch, μέρος Α"}
+  43: {unit: 9, pages: "104-119", title: "Μίνι-έργο στο Scratch, μέρος Β"}
+  E4: {unit: 9, pages: "104-119", title: "Ώρα επανάληψης: Ενότητα 9"}
+  44: {unit: 10, pages: "120-129", title: "Οι υπολογιστές είναι παντού"}
+  45: {unit: 10, pages: "130-139", title: "Κοινωνικά δίκτυα, ψηφιακά παιχνίδια, υγιής χρήση"}
+  E5: {unit: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pages: "9-139", title: "Ώρα επανάληψης: τελική επανάληψη"}
+
+eclass:                      # ρυθμίσεις των σελίδων eClass· αλλάζουν σε κάθε νέο μάθημα
+  folder: pliroforiki-a        # ΑΛΛΑΞΕ: φάκελος του μαθήματος στα Έγγραφα του eClass (λατινικά πεζά, -)
+  audience: "μαθητές Α΄ Γυμνασίου (12-13 ετών)"   # ΑΛΛΑΞΕ: π.χ. «μαθητές Α΄ Λυκείου (15-16 ετών)»
+  youtube: ""                # προαιρετικό: προεπιλεγμένο βίντεο YouTube (κενό = το συμπληρώνεις στη σελίδα)
+  test_hour: h01             # στο zip αυτής της ώρας μπαίνουν δοκιμαστικά αρχεία μέσων· "" = κανένα
+  terminology: "ορολογία του σχολικού βιβλίου"   # πώς λέγεται η ορολογία στα prompts (π.χ. «ορολογία των σημειώσεων»)
+  # Τι ανεβαίνει στα Έγγραφα (σειρά = σειρά στη λίστα): PDF μαθητή + αρχεία Calc μαθητή (doc_types → formats).
+  # ΠΟΤΕ fa, diag, sm, test ούτε αρχεία -k- (το check.py αποτυγχάνει)· το pptx της παρουσίασης μένει στον καθηγητή.
+  student_docs:
+    - [kan, "Κανονισμός εργαστηρίου"]
+    - [th, "Θεωρία"]
+    - [pres, "Παρουσίαση"]
+    - [ana, "Ανακεφαλαίωση"]
+    - [ft, "Φύλλο εργασίας τάξης"]
+    - [calc, "Αρχείο Calc"]
+    - [imp, "Αρχείο Impress"]
+    - [fs, "Φύλλο εργασίας σπιτιού"]
+  # Λογισμικά από βιβλίο/οδηγίες της Α΄ (όχι της Β΄). Thonny μόνο ως κέλυφος (Ενότ. 1).
+  sim_tools: ["Scratch", "Thonny (Python, κέλυφος)", "LibreOffice Writer", "Φυλλομετρητής", "Μηχανή αναζήτησης", "Εξερεύνηση αρχείων (Windows/Linux)"]

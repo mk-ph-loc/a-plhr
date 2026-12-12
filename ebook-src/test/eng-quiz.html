@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="el"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Δοκιμή μηχανής quiz</title>
+<link rel="stylesheet" href="../core/bg-ebook.css"><link rel="stylesheet" href="../eng/eng-quiz.css">
+<script src="../core/bg-core.js"></script>
+<script src="../eng/eng-quiz.js"></script>
+<script>
+BG.data("meta", { units: { "1": { title: "Ψηφιακός Κόσμος" }, "2": { title: "Δίκτυα Υπολογιστών" } },
+  hours: { h03: { unit: 1, label: "3" }, h06: { unit: 2, label: "6" } } });
+BG.data("demo", { items: [
+  { id: "T-1", h: "h03", src: "FT", t: "fill", q: "80 Mbps = ___ MBps", a: 10, p: "12–14" },
+  { id: "T-2", h: "h03", src: "FT", t: "tf", q: "Σωστό ή Λάθος; Το κεφαλαίο B σημαίνει Byte.", a: true, p: "12–14" },
+  { id: "T-3", h: "h03", src: "FT", t: "mc", q: "Από Mbps σε MBps:", opts: ["· 8", ": 8", "· 1.000", ": 1.000"], a: 1, p: "12–14" },
+  { id: "T-4", h: "h03", src: "FT", t: "num", q: "Αρχείο 600 MB, 5 MBps. Πόσα δευτερόλεπτα;", a: 120, p: "12–14" },
+  { id: "T-5", h: "h06", src: "FT", t: "match", q: "Αντιστοίχισε.", pairs: [["switch", "μεταγωγέας"], ["router", "δρομολογητής"]], opts: ["ικρίωμα"], p: "22–28" },
+  { id: "T-6", h: "h06", src: "FT", t: "order", q: "Βάλε σε σειρά από το μικρό στο μεγάλο.", a: ["LAN", "MAN", "WAN"], p: "22–28" }
+] });
+BG.on("done", function (p) { document.getElementById("log").textContent += p.eng + " " + p.score + "/" + p.max + " · "; });
+</script>
+<script src="../core/bg-start.js"></script>
+</head><body>
+<div class="bg-lab">
+<h1>Δοκιμή μηχανής quiz</h1>
+<p>Καρτέλες: solo (όλοι οι τύποι, χωρίς ανακάτεμα), pick (επιλογή ενοτήτων), exam (χωρίς απαντήσεις μέχρι το τέλος), χωρίς δεδομένα.</p>
+<div class="bg-tabsrc">
+  <section data-bg-title="solo"><div data-bg-eng="quiz" data-bg-data="demo" data-bg-opt="n=6;mix=0">JS;</div></section>
+  <section data-bg-title="pick"><div data-bg-eng="quiz" data-bg-data="demo" data-bg-opt="mode=pick;seed=3">JS;</div></section>
+  <section data-bg-title="exam"><div data-bg-eng="quiz" data-bg-data="demo" data-bg-opt="mode=exam;n=3;seed=1">JS;</div></section>
+  <section data-bg-title="κενό"><div data-bg-eng="quiz" data-bg-data="den-yparxei">JS;</div></section>
+</div>
+<p class="bg-src">done: <span id="log"></span></p>
+</div>
+</body></html>

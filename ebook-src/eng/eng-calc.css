@@ -1,0 +1,44 @@
+/* eng-calc.css · .bg-calc-* (κάτω από .bg-lab) */
+.bg-lab .bg-calc-line{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.3rem 0}
+.bg-lab .bg-calc-name{width:6.5rem;font-family:ui-monospace,Consolas,monospace;font-size:1rem;padding:.25rem .4rem;border:2px solid #1F4E79;border-radius:4px}
+.bg-lab .bg-calc-fx{font-style:italic;color:#6b7280;padding:0 .2rem}
+.bg-lab .bg-calc-bar{flex:1 1 14rem;font-family:ui-monospace,Consolas,monospace;font-size:1rem;padding:.25rem .4rem;border:2px solid #9ca3af;border-radius:4px}
+.bg-lab .bg-calc-colored{min-height:1.2rem;margin:.1rem 0 .3rem}
+.bg-lab .bg-calc-tools .bg-row{border-top:1px dashed #e5e7eb;padding-top:.3rem}
+.bg-lab .bg-calc-tools select{font-size:.95rem;min-width:0}
+.bg-lab .bg-calc-swatches{display:inline-flex;align-items:center;gap:.25rem;margin-left:.4rem}
+.bg-lab .bg-calc-sw{width:1.8rem;height:1.8rem;border:2px solid #6b7280;border-radius:4px;cursor:pointer;font-size:.8rem;color:#6b7280;padding:0}
+.bg-lab .bg-calc-chip{font-family:ui-monospace,Consolas,monospace;border:1px solid #2E75B6;background:#DEEBF7;color:#1F4E79;border-radius:6px;padding:.25rem .5rem;cursor:pointer;margin:.1rem;font-size:.95rem}
+.bg-lab .bg-calc-cost{font-size:1.15rem;color:#7a2e4f;min-width:4.5rem;display:inline-block}
+.bg-lab .bg-calc-wrap{overflow:auto;max-height:30rem;border:1px solid #9ca3af;margin:.4rem 0;outline:none}
+.bg-lab .bg-calc-wrap:focus{box-shadow:0 0 0 3px #c7d2fe}
+.bg-lab .bg-calc-grid{border-collapse:collapse;font-size:.92rem;user-select:none;-webkit-user-select:none;table-layout:fixed}
+.bg-lab .bg-calc-grid th{background:#f3f4f6;color:#374151;font-weight:600;border:1px solid #d1d5db;padding:.1rem .3rem;position:sticky;top:0}
+.bg-lab .bg-calc-grid th.bg-calc-rh{position:sticky;left:0;top:auto;width:2.2rem;text-align:center;z-index:1}
+.bg-lab .bg-calc-grid th.bg-calc-corner{z-index:2;left:0}
+.bg-lab .bg-calc-grid th.bg-calc-hl{background:#fde68a}
+.bg-lab .bg-calc-grid td{border:1px solid #e5e7eb;min-width:6.2rem;max-width:7.5rem;height:1.6rem;padding:.05rem .3rem;white-space:nowrap;overflow:hidden;text-overflow:clip;cursor:cell;text-align:left;vertical-align:bottom}
+.bg-lab .bg-calc-grid td.bg-calc-num{text-align:right}
+.bg-lab .bg-calc-grid td.bg-calc-center{text-align:center}
+.bg-lab .bg-calc-grid td.bg-calc-err{color:#991b1b;font-weight:700;text-align:center}
+.bg-lab .bg-calc-grid td.bg-calc-bold{font-weight:700}
+.bg-lab .bg-calc-grid td.bg-calc-bd{border:2px solid #111827}
+.bg-lab .bg-calc-grid td.bg-calc-wrapt{white-space:normal;overflow:visible;height:auto}
+.bg-lab .bg-calc-grid td.bg-calc-in{background-color:#eef2ff}
+.bg-lab .bg-calc-grid td.bg-calc-cur{outline:3px solid #1F4E79;outline-offset:-3px}
+.bg-lab .bg-calc-grid td.bg-calc-bad{color:#991b1b;text-decoration:underline wavy #dc2626}
+.bg-lab .bg-calc-grid td.bg-calc-flash{animation:bgCalcFlash 1.6s ease-out}
+@keyframes bgCalcFlash{0%{background-color:#fde68a}100%{background-color:transparent}}
+.bg-lab .bg-calc-status{font-family:ui-monospace,Consolas,monospace;font-size:.95rem;background:#f3f4f6;border-radius:4px;padding:.25rem .5rem}
+.bg-lab .bg-calc-type{font-size:.95rem;margin:.3rem 0;min-height:1.3rem}
+.bg-lab .bg-calc-charts{border-top:2px solid #e5e7eb;margin-top:.6rem;padding-top:.4rem}
+.bg-lab .bg-calc-svg{width:100%;max-width:460px;height:auto;display:block;margin:.3rem 0}
+.bg-lab .bg-calc-ask{font-size:1.4rem;font-weight:700;color:#1F4E79}
+.bg-lab .bg-calc-mini td{min-width:2.6rem;width:2.6rem;text-align:center;cursor:pointer}
+.bg-lab .bg-calc-mini td:hover{background:#eef2ff}
+.bg-lab .bg-calc-mini td.bg-calc-target{background:#FFF2CC;font-size:1.1rem;color:#BF9000;cursor:default}
+.bg-lab .bg-calc-mini td.bg-calc-ok{background:#ecfdf5;color:#065f46;font-weight:700}
+.bg-lab .bg-calc-mini td.bg-calc-no{background:#fef2f2;color:#991b1b}
+.bg-lab.bg-bigmode .bg-calc-grid{font-size:1.1rem}
+.bg-lab .bg-calc-details{border:2px solid #BF9000;border-radius:8px;margin:.6rem 0;padding:.3rem .7rem;background:#fffdf5}
+.bg-lab .bg-calc-details summary{cursor:pointer;font-weight:700;color:#8a6700;font-size:1.05rem}

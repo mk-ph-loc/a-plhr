@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.1 Παράδειγμα διαδραστικού</title>
+  <!-- 1. Δήλωση αρχείων της σελίδας (διαδρομές σχετικές με το zip, χωρίς ../) -->
+  <script>window.bgAssets = { css: ["assets/css/bg-ebook.css"], js: ["assets/js/paradeigma.js"] };</script>
+  <!-- 2. bg-loader v2: ΜΗΝ ΤΡΟΠΟΠΟΙΗΣΕΙΣ (επιβεβαιωμένος στο eclass.sch.gr 8/12/2026) -->
+  <script>
+    /* bg-loader v2: σωστή βάση διαδρομών σε eClass (show.php?…), LAN, site, file:// */
+    (function () {
+      var h = location.href.split("#")[0], base, book = null;
+      if (h.indexOf("show.php?") > -1) {
+        var m = h.match(/^(.*show\.php)\?([^\/?]+\/\d+\/)([^\/?]*)/);
+        if (m) { book = m[1] + "?" + m[2]; base = m[1] + "/" + m[2] + m[3] + "/"; }
+      }
+      if (!base) {
+        var p = h.match(/^(.*show\.php\/[^\/?]+\/\d+\/)/);
+        if (p) book = p[1].replace("show.php/", "show.php?");
+        base = h.replace(/\?.*$/, "").replace(/[^\/]*$/, "");
+      }
+      window.bgBase = base;
+      var need = window.bgAssets || { css: [], js: [] };
+      need.css.forEach(function (x) {
+        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = base + x;
+        document.head.appendChild(l);
+      });
+      need.js.forEach(function (x) {
+        var s = document.createElement("script"); s.src = base + x; s.async = false;
+        document.head.appendChild(s);
+      });
+      function norm(t) { return (t || "").replace(/\s+/g, " ").trim().toLowerCase(); }
+      function wire() {
+        [].forEach.call(document.querySelectorAll("[data-bg-src]"), function (el) {
+          el.src = base + el.getAttribute("data-bg-src");
+        });
+        var sel = document.querySelector("select[name=section]");
+        [].forEach.call(document.querySelectorAll("[data-bg-href]"), function (el) {
+          var url = base + el.getAttribute("data-bg-href"), want = norm(el.getAttribute("data-bg-title"));
+          if (book && sel && want) {
+            [].forEach.call(sel.options, function (o) {
+              if (norm(o.text) === want && /^\d+,\d+$/.test(o.value)) url = book + o.value + "/";
+            });
+          }
+          el.href = url;
+        });
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wire); else wire();
+    })();
+  </script>
+</head>
+<body>
+<div class="bg-lab">
+  <h1>1.1 Παράδειγμα διαδραστικού</h1>
+  <!-- Εικόνα: data-bg-src αντί για src -->
+  <p><img data-bg-src="assets/img/paradeigma.svg" alt="Εικονίδιο παραδείγματος" width="220" height="70"></p>
+  <div class="bg-box"><b>Θυμάμαι:</b> 1 ώρα = 60 λεπτά · 1 λεπτό = 60 δευτερόλεπτα.</div>
+  <!-- Διαδραστικό: το JS ξεκινά με readyState-check (φορτώνεται δυναμικά) -->
+  <div class="bg-app"><div id="paradeigma-app">Αν βλέπετε αυτό το μήνυμα, η JavaScript δεν εκτελέστηκε.</div></div>
+  <!-- Σύνδεσμος σε άλλη σελίδα: data-bg-href = αρχείο, data-bg-title = ο <title> της σελίδας-στόχου -->
+  <p class="bg-note">Αντικατέστησε αυτή τη σελίδα με τη δική σου (κράτα αναλλοίωτο τον bg-loader).</p>
+</div>
+</body>
+</html>

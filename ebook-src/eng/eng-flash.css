@@ -1,0 +1,7 @@
+/* eng-flash.css · .bg-flash-* */
+.bg-lab .bg-flash-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.4rem;width:100%;max-width:560px;min-height:11rem;
+  padding:1rem;margin:.4rem 0;border:3px solid #2E75B6;border-radius:14px;background:#DEEBF7;cursor:pointer;font:inherit;color:#1f2937;text-align:center}
+.bg-lab .bg-flash-open{background:#E2F0D9;border-color:#548235;border-style:dashed}
+.bg-lab .bg-flash-side{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:#6b7280}
+.bg-lab .bg-flash-front{font-size:1.6rem;font-weight:700}
+.bg-lab .bg-flash-back{font-size:1.15rem}
