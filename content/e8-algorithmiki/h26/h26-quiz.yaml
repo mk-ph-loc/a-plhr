@@ -1,0 +1,19 @@
+# Quiz Ώρας 26: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h26-quiz
+title: Ώρα 26 · Ανάλυση προβλήματος
+category: Α Γυμνασίου/Ενότητα 8/Ώρα 26
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E8-H26-Q21
+  - A-E8-H26-Q22
+  - A-E8-H26-Q23
+  - A-E8-H26-Q24
+  - A-E8-H26-Q25
+  extra:
+  - A-E8-H26-Q11
+  - A-E8-H26-Q12
+  - A-E8-H26-Q13
+  - A-E8-H26-Q14
+  - A-E8-H26-Q02

@@ -1,0 +1,6 @@
+files:
+- name: h25-m-wr-programma-giortis
+  label: Η πρόσκληση με το πρόγραμμα της γιορτής (αρχείο εκκίνησης)
+  source: wr/programma-giortis.md
+  formats:
+  - odt

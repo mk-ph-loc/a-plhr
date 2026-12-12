@@ -1,0 +1,19 @@
+# Quiz Ώρας 29: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h29-quiz
+title: Ώρα 29 · Κρυπτογράφηση Καίσαρα
+category: Α Γυμνασίου/Ενότητα 8/Ώρα 29
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E8-H29-Q21
+  - A-E8-H29-Q22
+  - A-E8-H29-Q23
+  - A-E8-H29-Q24
+  - A-E8-H29-Q25
+  extra:
+  - A-E8-H29-Q11
+  - A-E8-H29-Q12
+  - A-E8-H29-Q13
+  - A-E8-H29-Q14
+  - A-E8-H29-Q02

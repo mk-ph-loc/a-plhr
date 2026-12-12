@@ -1,0 +1,9 @@
+/* eng-algjugs.css · .bg-algjugs-* */
+.bg-lab .bg-algjugs-scene{display:flex;gap:1.5rem;align-items:flex-end;justify-content:center;margin:.6rem 0;min-height:10rem}
+.bg-lab .bg-algjugs-jug{text-align:center}
+.bg-lab .bg-algjugs-box{position:relative;width:4rem;border:3px solid #1F4E79;border-top:none;border-radius:0 0 10px 10px;background:#fff;overflow:hidden;margin:0 auto}
+.bg-lab .bg-algjugs-water{position:absolute;left:0;right:0;bottom:0;background:#42A5F5;transition:height .3s}
+.bg-lab .bg-algjugs-lbl{font-weight:700}
+.bg-lab .bg-algjugs-amt{color:#1F4E79}
+.bg-lab .bg-algjugs-tbl td,.bg-lab .bg-algjugs-tbl th{text-align:center}
+.bg-lab .bg-algjugs-cmds{flex-wrap:wrap}

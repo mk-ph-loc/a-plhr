@@ -1,0 +1,23 @@
+tasks:
+- kind: enc
+  text: ΜΑΘΗΜΑ
+  key: 3
+- kind: enc
+  text: ΝΕΡΟ
+  key: 3
+- kind: dec
+  text: ΩΜΞΣΦ
+  key: 3
+- kind: dec
+  text: ΕΔΥΝΔ
+  key: 3
+- kind: enc
+  text: ΣΧΟΛΕΙΟ
+  key: 3
+crack:
+- text: ΞΨΝΣΦ
+  key: 3
+  hint: Δοκίμασε κλειδιά ένα ένα. Η λέξη είναι ζώο.
+- text: ΦΑΣΞΘΜΣ
+  key: 3
+  hint: Η λέξη είναι ένας χώρος που ξέρεις καλά.

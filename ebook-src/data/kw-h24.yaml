@@ -1,0 +1,19 @@
+missions:
+- kind: object
+  title: Ο κλόουν
+  task: Κάνε την εικόνα του κλόουν μικρή και διάλεξε αναδίπλωση «Παράλληλα».
+  goal:
+    size: small
+    wrap: parallel
+- kind: object
+  title: Τα κομφετί
+  task: Τα κομφετί να είναι μεγάλα και να μπουν πίσω από το κείμενο («Σε φόντο»).
+  goal:
+    size: large
+    wrap: background
+- kind: object
+  title: Η τιμή εισόδου
+  task: Φτιάξε σχήμα με κίτρινο χρώμα και γράψε μέσα «Τιμή εισόδου 2 ευρώ».
+  goal:
+    fill: yellow
+    text: Τιμή εισόδου 2 ευρώ

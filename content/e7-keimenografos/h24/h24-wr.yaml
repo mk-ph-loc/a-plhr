@@ -1,0 +1,6 @@
+files:
+- name: h24-m-wr-prosklisi-eikones
+  label: Η πρόσκληση με δύο εικόνες για την άσκηση
+  source: wr/prosklisi-eikones.md
+  formats:
+  - odt

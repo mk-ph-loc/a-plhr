@@ -1,0 +1,19 @@
+# Quiz Ώρας 28: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h28-quiz
+title: Ώρα 28 · Αλγόριθμος και χαρακτηριστικά
+category: Α Γυμνασίου/Ενότητα 8/Ώρα 28
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E8-H28-Q21
+  - A-E8-H28-Q22
+  - A-E8-H28-Q23
+  - A-E8-H28-Q24
+  - A-E8-H28-Q25
+  extra:
+  - A-E8-H28-Q11
+  - A-E8-H28-Q12
+  - A-E8-H28-Q13
+  - A-E8-H28-Q14
+  - A-E8-H28-Q02

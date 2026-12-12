@@ -15,7 +15,7 @@ for h, v in CFG["hours"].items():
 
 SECTIONS = [  # (φάκελος στο zip, πηγή, φίλτρο)
     ("00-programmatismos", ROOT / "plan", None),
-    ("01-entypa", DIST, lambda p: p.suffix in (".docx", ".pdf", ".pptx", ".ods", ".xlsx", ".odp") and NAME.match(p.name)),   # + αρχεία Calc (sheets.py) και Impress (decks.py)
+    ("01-entypa", DIST, lambda p: p.suffix in (".docx", ".pdf", ".pptx", ".ods", ".xlsx", ".odp", ".odt") and NAME.match(p.name)),   # + αρχεία Calc (sheets.py) και Impress (decks.py)
     ("02-quiz", DIST / "quiz", None),
     ("03-diadrastika", ROOT / "interactives", None),
     ("04-eclass", DIST / "eclass", None),

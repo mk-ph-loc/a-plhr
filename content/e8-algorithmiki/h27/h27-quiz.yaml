@@ -1,0 +1,19 @@
+# Quiz Ώρας 27: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h27-quiz
+title: Ώρα 27 · Βαρκάρης και κανάτες
+category: Α Γυμνασίου/Ενότητα 8/Ώρα 27
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E8-H27-Q21
+  - A-E8-H27-Q22
+  - A-E8-H27-Q23
+  - A-E8-H27-Q24
+  - A-E8-H27-Q25
+  extra:
+  - A-E8-H27-Q11
+  - A-E8-H27-Q12
+  - A-E8-H27-Q13
+  - A-E8-H27-Q14
+  - A-E8-H27-Q02

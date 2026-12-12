@@ -1,0 +1,46 @@
+missions:
+- kind: format
+  title: Η ανακοίνωση
+  task: Κάνε τον τίτλο έντονο και βάλε τον στο κέντρο. Κάνε την ώρα πλάγια.
+  paras:
+  - t: ΩΡΑ ΕΡΓΑΣΤΗΡΙΟΥ
+    goal:
+      bold: 1
+      align: center
+  - t: Την Τρίτη στις 10:00 στο εργαστήριο.
+    goal:
+      italic: 1
+- kind: format
+  title: Η πρόσκληση
+  task: 'Τίτλος: μέγεθος 16, στο κέντρο. Δώρα: λίστα με κουκκίδες. Ημερομηνία: υπογραμμισμένη.'
+  paras:
+  - t: Αποκριάτικη γιορτή
+    goal:
+      size: 16
+      align: center
+  - t: 'Ημερομηνία: 10 Φεβρουαρίου'
+    goal:
+      underline: 1
+  - t: tablet
+    goal:
+      list: bullet
+  - t: μπάλα ποδοσφαίρου
+    goal:
+      list: bullet
+- kind: format
+  title: Η συνταγή
+  task: Τα βήματα γίνονται λίστα με αρίθμηση. Ο τίτλος είναι έντονος και μεγέθους 14.
+  paras:
+  - t: Μακαρόνια με σάλτσα
+    goal:
+      bold: 1
+      size: 14
+  - t: Βράζω το νερό
+    goal:
+      list: number
+  - t: Ρίχνω τα μακαρόνια
+    goal:
+      list: number
+  - t: Στραγγίζω και σερβίρω
+    goal:
+      list: number

@@ -1,0 +1,22 @@
+file: h29-kaisaras.html
+hour: h29
+tabs:
+- syn
+- steps
+- title: Κώδικας του Καίσαρα
+  eng: algcaesar
+  data: caesar-h29
+  opt: mode=tasks
+- title: Σπάσε το μήνυμα
+  eng: algcaesar
+  data: caesar-h29
+  opt: mode=crack
+- title: RLE
+  eng: match
+  data: rle-h29
+  opt: mode=pairs;n=4;seed=2
+- title: Κάρτες
+  eng: flash
+  data: kartes-h29
+  opt: h=h29
+- quiz

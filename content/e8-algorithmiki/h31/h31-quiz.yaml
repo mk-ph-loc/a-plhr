@@ -1,0 +1,19 @@
+# Quiz Ώρας 31: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h31-quiz
+title: Ώρα 31 · Γλώσσες προγραμματισμού
+category: Α Γυμνασίου/Ενότητα 8/Ώρα 31
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E8-H31-Q21
+  - A-E8-H31-Q22
+  - A-E8-H31-Q23
+  - A-E8-H31-Q24
+  - A-E8-H31-Q25
+  extra:
+  - A-E8-H31-Q11
+  - A-E8-H31-Q12
+  - A-E8-H31-Q13
+  - A-E8-H31-Q14
+  - A-E8-H31-Q02

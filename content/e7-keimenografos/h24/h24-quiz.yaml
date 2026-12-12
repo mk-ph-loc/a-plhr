@@ -1,0 +1,19 @@
+# Quiz Ώρας 24: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h24-quiz
+title: Ώρα 24 · Εικόνες και σχήματα
+category: Α Γυμνασίου/Ενότητα 7/Ώρα 24
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E7-H24-Q21
+  - A-E7-H24-Q22
+  - A-E7-H24-Q23
+  - A-E7-H24-Q24
+  - A-E7-H24-Q25
+  extra:
+  - A-E7-H24-Q11
+  - A-E7-H24-Q12
+  - A-E7-H24-Q13
+  - A-E7-H24-Q14
+  - A-E7-H24-Q02
