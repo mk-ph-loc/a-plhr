@@ -1,0 +1,20 @@
+file: h05-python-dekaexadiko.html
+hour: h05
+tabs:
+- syn
+- steps
+- title: Κέλυφος Python
+  eng: pyshell
+  opt: tab=shell
+- title: Αποστολές
+  eng: pyshell
+  opt: tab=apostoles
+- title: Δεκαεξαδικό
+  eng: binary
+  opt: tab=hex
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h05
+- quiz
+- lab

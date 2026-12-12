@@ -823,6 +823,271 @@
   answer: '10100'
   rubric: 20 = 16 + 4 → 10100 (1 στο 16 και 4, 0 στο 8, 2, 1).
 
+# ── Ενότητα 1 · Ώρα 5 ─────────────────────────────
+- id: A-E1-H05-Q01
+  type: fill
+  difficulty: 1
+  source: FT
+  sheet: h05-ft Δ1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: Thonny, κέλυφος, bin, hex, 0b, 0x.'
+  items:
+  - text: Γράφουμε εκφράσεις στο ___ του Thonny.
+    answer: κέλυφος
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δυαδικό σύστημα.
+    answer: bin
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δεκαεξαδικό σύστημα.
+    answer: hex
+  - text: Ένας δεκαεξαδικός αριθμός γράφεται με πρόθεμα ___.
+    answer: 0x
+- id: A-E1-H05-Q02
+  type: tf
+  difficulty: 1
+  source: FT
+  sheet: h05-ft Δ2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Το δεκαεξαδικό σύστημα έχει 16 ψηφία.
+    answer: true
+  - text: Στο δεκαεξαδικό σύστημα το γράμμα A είναι ο αριθμός 11.
+    answer: false
+  - text: Η έκφραση 2**3 στην Python σημαίνει 2 · 2 · 2.
+    answer: true
+  - text: Το πρόθεμα 0b δείχνει δεκαεξαδικό αριθμό.
+    answer: false
+- id: A-E1-H05-Q03
+  type: numeric
+  difficulty: 1
+  source: FT
+  sheet: h05-ft Δ3
+  stem: Υπολόγισε το αποτέλεσμα της κάθε έκφρασης της Python.
+  items:
+  - text: Η έκφραση `2**4` δίνει
+    answer: 16
+  - text: Η έκφραση `3*7` δίνει
+    answer: 21
+  - text: Η έκφραση `0b110` δίνει
+    answer: 6
+  - text: Η έκφραση `0x1F` δίνει
+    answer: 31
+- id: A-E1-H05-Q04
+  type: mc
+  difficulty: 1
+  source: FT
+  sheet: h05-ft Δ4
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποια εντολή γράφει έναν αριθμό στο δεκαεξαδικό;
+    options:
+    - bin()
+    - hex()
+    - oct()
+    - int()
+    answer: B
+  - text: Πόσο είναι το δεκαεξαδικό ψηφίο C;
+    options:
+    - '11'
+    - '12'
+    - '13'
+    - '15'
+    answer: B
+  - text: Ποιο σύμβολο βλέπουμε στο κέλυφος πριν γράψουμε μια έκφραση;
+    options:
+    - $
+    - '#'
+    - '>>>'
+    - '%'
+    answer: C
+  - text: Ποιος αριθμός είναι δεκαεξαδικός;
+    options:
+    - '1011'
+    - 2G
+    - 3F
+    - XY
+    answer: C
+- id: A-E1-H05-Q05
+  type: steps
+  difficulty: 2
+  source: FT
+  sheet: h05-ft Δ5
+  stem: 'Γράψε τον αριθμό 75 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 75; Πόσο περισσεύει; (Βοήθεια: B = 11.)'
+  answer: 4B
+  rubric: 75 = 4 · 16 + 11 → 4B (το 16 χωράει 4 φορές, 4 · 16 = 64, περισσεύουν 11 = B).
+- id: A-E1-H05-Q06
+  type: numeric
+  difficulty: 2
+  source: FT
+  sheet: h05-ft Για τους γρήγορους
+  stem: Στην Python, τι δίνει η έκφραση `0xFF`;
+  answer: 255
+  quiz: false
+- id: A-E1-H05-Q11
+  type: fill
+  difficulty: 1
+  source: FS
+  sheet: h05-fs 1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: Thonny, κέλυφος, bin, hex, 0b, 0x.'
+  items:
+  - text: Το πρόγραμμα ___ έχει το κέλυφος όπου γράφουμε εκφράσεις.
+    answer: Thonny
+  - text: Ένας δυαδικός αριθμός γράφεται με πρόθεμα ___.
+    answer: 0b
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δεκαεξαδικό σύστημα.
+    answer: hex
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δυαδικό σύστημα.
+    answer: bin
+- id: A-E1-H05-Q12
+  type: tf
+  difficulty: 1
+  source: FS
+  sheet: h05-fs 2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Στο δεκαεξαδικό σύστημα το γράμμα F είναι ο αριθμός 15.
+    answer: true
+  - text: Η έκφραση 10*5 δίνει 15.
+    answer: false
+  - text: Η Python γράφει το πρόθεμα 0x στους δεκαεξαδικούς αριθμούς.
+    answer: true
+  - text: Στο κέλυφος γράφουμε ολόκληρα προγράμματα.
+    answer: false
+- id: A-E1-H05-Q13
+  type: mc
+  difficulty: 1
+  source: FS
+  sheet: h05-fs 3
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποια εντολή γράφει έναν αριθμό στο δυαδικό;
+    options:
+    - bin()
+    - hex()
+    - abs()
+    - print()
+    answer: A
+  - text: Πόσο είναι το δεκαεξαδικό ψηφίο E;
+    options:
+    - '13'
+    - '14'
+    - '15'
+    - '16'
+    answer: B
+  - text: Ποιος αριθμός είναι δεκαεξαδικός;
+    options:
+    - '102'
+    - 7H
+    - 9A
+    - GG
+    answer: C
+- id: A-E1-H05-Q14
+  type: numeric
+  difficulty: 1
+  source: FS
+  sheet: h05-fs 4
+  stem: Υπολόγισε το αποτέλεσμα της κάθε έκφρασης της Python.
+  items:
+  - text: Η έκφραση `2**6` δίνει
+    answer: 64
+  - text: Η έκφραση `10*5` δίνει
+    answer: 50
+  - text: Η έκφραση `0b1010` δίνει
+    answer: 10
+  - text: Η έκφραση `0x10` δίνει
+    answer: 16
+- id: A-E1-H05-Q15
+  type: steps
+  difficulty: 2
+  source: FS
+  sheet: h05-fs 5
+  stem: 'Γράψε τον αριθμό 90 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 90; Πόσο περισσεύει; (Βοήθεια: A = 10.)'
+  answer: 5A
+  rubric: 90 = 5 · 16 + 10 → 5A (το 16 χωράει 5 φορές, 5 · 16 = 80, περισσεύουν 10 = A).
+- id: A-E1-H05-Q16
+  type: numeric
+  difficulty: 2
+  source: FS
+  sheet: h05-fs Για τους γρήγορους
+  stem: Στην Python, τι δίνει η έκφραση `16*16`;
+  answer: 256
+- id: A-E1-H05-Q21
+  type: tf
+  difficulty: 1
+  source: FA
+  sheet: h05-fa 1
+  points: 2
+  practice:
+  - A-E1-H05-Q02
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Το δεκαεξαδικό σύστημα χρησιμοποιεί και γράμματα ως ψηφία.
+    answer: true
+  - text: Στο δεκαεξαδικό σύστημα το γράμμα B είναι ο αριθμός 12.
+    answer: false
+  - text: Το πρόθεμα 0x δείχνει δεκαεξαδικό αριθμό.
+    answer: true
+- id: A-E1-H05-Q22
+  type: fill
+  difficulty: 1
+  source: FA
+  sheet: h05-fa 2
+  points: 2
+  practice:
+  - A-E1-H05-Q01
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: Thonny, κέλυφος, bin, hex, 0b, 0x.'
+  items:
+  - text: Γράφουμε εκφράσεις στο ___ του Thonny.
+    answer: κέλυφος
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δυαδικό σύστημα.
+    answer: bin
+- id: A-E1-H05-Q23
+  type: mc
+  difficulty: 1
+  source: FA
+  sheet: h05-fa 3
+  points: 2
+  practice:
+  - A-E1-H05-Q04
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Πόσο είναι το δεκαεξαδικό ψηφίο A;
+    options:
+    - '9'
+    - '10'
+    - '11'
+    - '16'
+    answer: B
+  - text: Ποια εντολή γράφει έναν αριθμό στο δεκαεξαδικό;
+    options:
+    - hex()
+    - bin()
+    - abs()
+    - int()
+    answer: A
+- id: A-E1-H05-Q24
+  type: numeric
+  difficulty: 1
+  source: FA
+  sheet: h05-fa 4
+  points: 2
+  practice:
+  - A-E1-H05-Q03
+  stem: Υπολόγισε το αποτέλεσμα της κάθε έκφρασης της Python.
+  items:
+  - text: Η έκφραση `2**3` δίνει
+    answer: 8
+  - text: Η έκφραση `0xA` δίνει
+    answer: 10
+- id: A-E1-H05-Q25
+  type: steps
+  difficulty: 2
+  source: FA
+  sheet: h05-fa 5
+  points: 2
+  practice:
+  - A-E1-H05-Q05
+  stem: 'Γράψε τον αριθμό 59 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 59; Πόσο περισσεύει; (Βοήθεια: B = 11.)'
+  answer: 3B
+  rubric: 59 = 3 · 16 + 11 → 3B (το 16 χωράει 3 φορές, 3 · 16 = 48, περισσεύουν 11 = B).
+
 # ── Ενότητα 1 · Ώρα 1 ─────────────────────────────
 - id: A-E1-H01-Q01
   type: practical
