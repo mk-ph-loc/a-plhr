@@ -1,0 +1,14 @@
+file: h34-minimata-metadose.html
+hour: h34
+title: null
+intro: 'Τα αντικείμενα συνεννοούνται με μηνύματα: μετάδωσε και όταν λάβω.'
+tabs:
+- syn
+- steps
+- {title: Ποια εντολή στέλνει και ποια ακούει, eng: match, data: sort-h34, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h34, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h34, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h34, opt: h=h34}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

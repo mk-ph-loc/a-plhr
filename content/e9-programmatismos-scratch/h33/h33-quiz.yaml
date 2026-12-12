@@ -1,0 +1,17 @@
+# Quiz Ώρας 33: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h33/h33-quiz.yaml
+code: h33-quiz
+title: 'Ώρα 33 · Ψηφιακή αφήγηση: διάλογος δύο χαρακτήρων με «περίμενε»'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 33
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H33-Q21
+  - A-E9-H33-Q22
+  - A-E9-H33-Q23
+  - A-E9-H33-Q25
+  extra:
+  - A-E9-H33-Q11
+  - A-E9-H33-Q12
+  - A-E9-H33-Q13

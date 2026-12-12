@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="303" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40.0" y="18.0" width="345.59999999999997" height="259.2" fill="#f4f8ff" stroke="#3373CC" stroke-width="2"/>
+<line x1="68.79999999999998" y1="277.2" x2="68.79999999999998" y2="18.0" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="68.79999999999998" y="291.2" font-size="11" text-anchor="middle" fill="#555">-200</text>
+<line x1="140.79999999999998" y1="277.2" x2="140.79999999999998" y2="18.0" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="140.79999999999998" y="291.2" font-size="11" text-anchor="middle" fill="#555">-100</text>
+<line x1="212.79999999999998" y1="277.2" x2="212.79999999999998" y2="18.0" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="212.79999999999998" y="291.2" font-size="11" text-anchor="middle" fill="#555">0</text>
+<line x1="284.79999999999995" y1="277.2" x2="284.79999999999995" y2="18.0" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="284.79999999999995" y="291.2" font-size="11" text-anchor="middle" fill="#555">100</text>
+<line x1="356.79999999999995" y1="277.2" x2="356.79999999999995" y2="18.0" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="356.79999999999995" y="291.2" font-size="11" text-anchor="middle" fill="#555">200</text>
+<line x1="40.0" y1="219.6" x2="385.59999999999997" y2="219.6" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="36.0" y="223.6" font-size="11" text-anchor="end" fill="#555">-100</text>
+<line x1="40.0" y1="147.6" x2="385.59999999999997" y2="147.6" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="36.0" y="151.6" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="40.0" y1="75.6" x2="385.59999999999997" y2="75.6" stroke="#c9d6ee" stroke-dasharray="3 3"/>
+<text x="36.0" y="79.6" font-size="11" text-anchor="end" fill="#555">100</text>
+<line x1="212.79999999999998" y1="277.2" x2="212.79999999999998" y2="18.0" stroke="#3373CC" stroke-width="1.5"/>
+<line x1="40.0" y1="147.6" x2="385.59999999999997" y2="147.6" stroke="#3373CC" stroke-width="1.5"/>
+<text x="381.59999999999997" y="142.6" font-size="12" text-anchor="end" fill="#3373CC">x</text><text x="217.79999999999998" y="31.0" font-size="12" fill="#3373CC">y</text>
+<circle cx="284.8" cy="111.6" r="9" fill="#C00000" stroke="#222" stroke-width="1.5"/><text x="284.8" y="115.6" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">Α</text>
+<circle cx="104.8" cy="90.0" r="9" fill="#2E75B6" stroke="#222" stroke-width="1.5"/><text x="104.8" y="94.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">Β</text>
+<circle cx="169.6" cy="219.6" r="9" fill="#548235" stroke="#222" stroke-width="1.5"/><text x="169.6" y="223.6" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">Γ</text>
+<circle cx="342.4" cy="234.0" r="9" fill="#7030A0" stroke="#222" stroke-width="1.5"/><text x="342.4" y="238.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">Δ</text>
+
+</svg>

@@ -1,0 +1,14 @@
+file: h38-kanonika-polygona.html
+hour: h38
+title: null
+intro: 'Σχεδίασε κανονικά πολύγωνα με τον κανόνα 360 : n.'
+tabs:
+- syn
+- steps
+- {title: Πόσες πλευρές έχει, eng: match, data: sort-h38, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h38, opt: n=1;timer=1}
+- {title: Βρες τη γωνία, eng: turtle, opt: mode=gonia}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h38, opt: h=h38}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

@@ -1,0 +1,20 @@
+# Quiz Ώρας 43: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h43/h43-quiz.yaml
+code: h43-quiz
+title: 'Ώρα 43 · Μίνι-έργο, μέρος Β: ολοκληρώνω, διορθώνω και παρουσιάζω'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 43
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H43-Q21
+  - A-E9-H43-Q22
+  - A-E9-H43-Q23
+  - A-E9-H43-Q24
+  - A-E9-H43-Q25
+  extra:
+  - A-E9-H43-Q11
+  - A-E9-H43-Q12
+  - A-E9-H43-Q13
+  - A-E9-H43-Q14
+  - A-E9-H43-Q15

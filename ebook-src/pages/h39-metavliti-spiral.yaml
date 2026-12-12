@@ -1,0 +1,14 @@
+file: h39-metavliti-spiral.html
+hour: h39
+title: null
+intro: 'Η μεταβλητή θυμάται έναν αριθμό που αλλάζει: φτιάξε σπιράλ.'
+tabs:
+- syn
+- steps
+- {title: Ποια εντολή βάζει τιμή και ποια αλλάζει, eng: match, data: sort-h39, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h39, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h39, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h39, opt: h=h39}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

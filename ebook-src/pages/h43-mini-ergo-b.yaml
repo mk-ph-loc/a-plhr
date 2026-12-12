@@ -1,0 +1,14 @@
+file: h43-mini-ergo-b.html
+hour: h43
+title: null
+intro: Ολοκλήρωσε το έργο σου, βρες τα λάθη και παρουσίασέ το.
+tabs:
+- syn
+- steps
+- {title: Ποια είναι η αιτία, eng: match, data: sort-h43, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h43, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h43, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h43, opt: h=h43}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

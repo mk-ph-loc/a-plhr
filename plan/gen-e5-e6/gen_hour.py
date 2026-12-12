@@ -5,6 +5,7 @@
 import importlib.util, pathlib, re, sys, yaml
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
+yaml.SafeDumper.ignore_aliases = lambda self, data: True
 GR = "ΑΒΓΔΕΖΗΘ"; AB = "αβγδεζηθ"
 
 def load(n):
