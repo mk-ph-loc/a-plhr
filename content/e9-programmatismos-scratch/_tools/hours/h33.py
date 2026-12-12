@@ -10,11 +10,11 @@ HED2 = [flag(), wait(2), say("Καλημέρα!", 1), wait(4), say("Μια χα�
 
 def build(d):
     fig = d / "fig"; fig.mkdir(exist_ok=True)
-    svg_script([CAT, HED_BAD], fig / "h33-mazi.svg", cols=2)
-    svg_script([CAT, HED_OK], fig / "h33-sosto.svg", cols=2)
-    svg_script([CAT2, HED2], fig / "h33-ft-kodikas.svg", cols=2)
-    svg_script([[flag(), say("Γεια!", 2), wait(1), say("Πώς είσαι;", 3)], [flag(), wait(2), say("Καλά!", 1)]], fig / "h33-fa-kodikas.svg", cols=2)
-    svg_script([[flag(), say("Καλημέρα!", 2), wait(2), say("Φύγαμε!", 1)], [flag(), wait(2), say("Καλημέρα!", 2), wait(1), say("Πάμε!", 2)]], fig / "h33-fs-kodikas.svg", cols=2)
+    svg_script([("Γάτα", CAT), ("Σκαντζόχοιρος", HED_BAD)], fig / "h33-mazi.svg", cols=2)
+    svg_script([("Γάτα", CAT), ("Σκαντζόχοιρος", HED_OK)], fig / "h33-sosto.svg", cols=2)
+    svg_script([("Πρώτος χαρακτήρας (Γάτα)", CAT2), ("Δεύτερος χαρακτήρας (Σκαντζόχοιρος)", HED2)], fig / "h33-ft-kodikas.svg", cols=2)
+    svg_script([("Πρώτος χαρακτήρας", [flag(), say("Γεια!", 2), wait(1), say("Πώς είσαι;", 3)]), ("Δεύτερος χαρακτήρας", [flag(), wait(2), say("Καλά!", 1)])], fig / "h33-fa-kodikas.svg", cols=2)
+    svg_script([("Πρώτος χαρακτήρας", [flag(), say("Καλημέρα!", 2), wait(2), say("Φύγαμε!", 1)]), ("Δεύτερος χαρακτήρας", [flag(), wait(2), say("Καλημέρα!", 2), wait(1), say("Πάμε!", 2)])], fig / "h33-fs-kodikas.svg", cols=2)
     f = d / "files"; f.mkdir(exist_ok=True)
     s = SB3(); s.sprite("Γάτα", [CAT], -100, 0, 90, "cat"); s.sprite("Σκαντζόχοιρος", [HED_BAD], 100, -20, 90, "hedge"); s.write(f / "h33-m-sb3-diadlogos.sb3")
     s = SB3(); s.sprite("Γάτα", [CAT], -100, 0, 90, "cat"); s.sprite("Σκαντζόχοιρος", [HED_OK], 100, -20, 90, "hedge"); s.write(f / "h33-k-sb3-diadlogos-lysi.sb3")

@@ -88,7 +88,12 @@ def flag(): return N("flag", "🏴")
 def pen_on(): return N("pendown")
 
 # ───────────────────────── εικόνα SVG ─────────────────────────
-def tw(t): return _F.getlength(str(t)) * 0.97 + 1
+def vis(t):
+    t = str(t)
+    if t.endswith(" "): t = t.rstrip(" ") + "␣" * (len(t) - len(t.rstrip(" ")))
+    if t.startswith(" "): t = "␣" * (len(t) - len(t.lstrip(" "))) + t.lstrip(" ")
+    return t
+def tw(t): return _F.getlength(vis(t)) * 0.97 + 1
 H, PAD, GAP = 34, 10, 6
 
 class Seg:
@@ -151,7 +156,7 @@ def draw_part(p, x, y, out, h, textcol):
             return 18
         w = max(24, tw(a) + 14)
         out.append(f'<rect x="{x}" y="{y+(h-24)/2}" width="{w}" height="24" rx="12" fill="#fff" stroke="#00000033"/>')
-        out.append(f'<text x="{x+w/2}" y="{y+h/2+5}" text-anchor="middle" fill="#575E75" font-size="14" font-weight="bold">{esc(a)}</text>')
+        out.append(f'<text x="{x+w/2}" y="{y+h/2+5}" text-anchor="middle" fill="#575E75" font-size="14" font-weight="bold">{esc(vis(a))}</text>')
         return w
     w = tw(p)
     out.append(f'<text x="{x}" y="{y+h/2+5}" fill="{textcol}" font-size="14" font-weight="bold">{esc(p)}</text>')
@@ -193,16 +198,20 @@ def svg_script(scripts, out_path, gap=24, cols=1, note=None):
     """scripts: λίστα στοιβών (κάθε στοίβα = λίστα N) → ένα SVG, σε στήλες."""
     items = []
     for s in scripts:
-        w, h = stack_size(s); items.append((s, w, h))
-    cw = max(w for _, w, _ in items) + 30
+        ttl = None
+        if isinstance(s, tuple): ttl, s = s
+        w, h = stack_size(s); items.append((s, w, h, ttl))
+    cw = max(w for _, w, _, _ in items) + 30
     colh = [0] * cols; place = []
-    for i, (s, w, h) in enumerate(items):
+    for i, (s, w, h, ttl) in enumerate(items):
         c = i % cols if cols > 1 else 0
-        y = colh[c] + (30 if s[0] and T[s[0].op][1] == "hat" else 10)
-        place.append((s, c * cw + 10, y)); colh[c] = y + h + gap
+        y = colh[c] + (30 if s[0] and T[s[0].op][1] == "hat" else 10) + (26 if ttl else 0)
+        place.append((s, c * cw + 10, y, ttl)); colh[c] = y + h + gap
     W = cols * cw + 10; Hh = max(colh) + 6
     out = []
-    for s, x, y in place: draw_stack(s, x, y, out)
+    for s, x, y, ttl in place:
+        if ttl: out.append(f'<text x="{x}" y="{y-34 if T[s[0].op][1] == "hat" else y-8}" font-size="15" font-weight="bold" fill="#1F4E79">{esc(ttl)}</text>')
+        draw_stack(s, x, y, out)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.0f}" height="{Hh:.0f}" viewBox="0 0 {W:.0f} {Hh:.0f}" font-family="DejaVu Sans, Arial, sans-serif">'
            f'<rect width="100%" height="100%" fill="#ffffff"/>' + "".join(out) + "</svg>")
     pathlib.Path(out_path).write_text(svg, encoding="utf-8")
