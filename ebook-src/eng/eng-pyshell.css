@@ -1,0 +1,10 @@
+/* eng-pyshell.css · .bg-pyshell-* */
+.bg-lab .bg-pyshell{border:2px solid #374151;border-radius:8px;background:#fff;margin:.6rem 0;overflow:hidden}
+.bg-lab .bg-pyshell-bar{background:#e5e7eb;padding:.25rem .6rem;font-size:.85rem;color:#374151;font-weight:700}
+.bg-lab .bg-pyshell-log{min-height:6rem;max-height:16rem;overflow:auto;padding:.5rem .7rem;font-family:monospace;font-size:1.05rem;background:#fcfcfd}
+.bg-lab .bg-pyshell-line{white-space:pre-wrap}
+.bg-lab .bg-pyshell-p{color:#6b7280;font-family:monospace}
+.bg-lab .bg-pyshell-out{color:#1d4ed8;white-space:pre-wrap;word-break:break-all}
+.bg-lab .bg-pyshell-err{color:#b91c1c;white-space:pre-wrap}
+.bg-lab .bg-pyshell-row{display:flex;align-items:center;gap:.4rem;border-top:1px solid #d1d5db;padding:.3rem .5rem}
+.bg-lab .bg-pyshell-in{flex:1;font-family:monospace;font-size:1.05rem;padding:.3rem .5rem;border:2px solid #9ca3af;border-radius:6px;min-width:8rem}

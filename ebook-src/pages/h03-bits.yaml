@@ -1,0 +1,21 @@
+file: h03-bits.html
+hour: h03
+tabs:
+- syn
+- steps
+- title: Αναλογικό ή ψηφιακό;
+  eng: match
+  data: sort-h03
+  opt: mode=sort;seed=4
+- title: Πόσοι συνδυασμοί;
+  eng: bits
+  opt: tab=1
+- title: Πόσα bits χρειάζομαι;
+  eng: bits
+  opt: tab=2
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h03
+- quiz
+- lab
