@@ -1,0 +1,22 @@
+file: h28-algorithmos.html
+hour: h28
+tabs:
+- syn
+- steps
+- title: Η συνταγή
+  eng: match
+  data: order-h28
+  opt: mode=order;seed=3
+- title: Ποιο χαρακτηριστικό;
+  eng: match
+  data: sort-h28
+  opt: mode=sort;seed=6
+- title: Τα 5 χαρακτηριστικά
+  eng: match
+  data: pairs-h28
+  opt: n=5;seed=1
+- title: Κάρτες
+  eng: flash
+  data: kartes-h28
+  opt: h=h28
+- quiz

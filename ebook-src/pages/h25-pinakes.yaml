@@ -1,0 +1,18 @@
+file: h25-pinakes.html
+hour: h25
+tabs:
+- syn
+- steps
+- title: Φτιάξε τον πίνακα
+  eng: kwriter
+  data: kw-h25
+  opt: mode=table
+- title: Ταξινόμηση
+  eng: match
+  data: sort-h25
+  opt: mode=sort;seed=3
+- title: Κάρτες
+  eng: flash
+  data: kartes-h25
+  opt: h=h25
+- quiz

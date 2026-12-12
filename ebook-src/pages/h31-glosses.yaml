@@ -1,0 +1,22 @@
+file: h31-glosses.html
+hour: h31
+tabs:
+- syn
+- steps
+- title: Ποιο λάθος;
+  eng: match
+  data: sort-h31
+  opt: mode=sort;seed=3
+- title: Εργαλεία
+  eng: match
+  data: pairs-h31
+  opt: n=4;seed=2
+- title: Από τον άνθρωπο στη μηχανή
+  eng: match
+  data: order-h31
+  opt: mode=order;seed=1
+- title: Κάρτες
+  eng: flash
+  data: kartes-h31
+  opt: h=h31
+- quiz

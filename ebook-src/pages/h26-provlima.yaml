@@ -1,0 +1,22 @@
+file: h26-provlima.html
+hour: h26
+tabs:
+- syn
+- steps
+- title: Οι βασίλισσες
+  eng: algqueens
+  data: aq-h26
+  opt: n=4
+- title: Δεδομένα, ζητούμενα
+  eng: match
+  data: sort-h26
+  opt: mode=sort;seed=5
+- title: Polya
+  eng: match
+  data: order-h26
+  opt: mode=order;seed=2
+- title: Κάρτες
+  eng: flash
+  data: kartes-h26
+  opt: h=h26
+- quiz

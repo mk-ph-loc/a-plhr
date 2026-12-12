@@ -1,0 +1,20 @@
+/* eng-kwriter.css · .bg-kwriter-* */
+.bg-lab .bg-kwriter-title{font-weight:700;margin:.2rem 0}
+.bg-lab .bg-kwriter-task{margin:.2rem 0 .5rem}
+.bg-lab .bg-kwriter-paper{background:#fff;border:2px solid #7F7F7F;border-radius:6px;padding:.7rem .9rem;margin:.5rem 0;min-height:4rem;font-family:"Liberation Serif",Georgia,serif;font-size:1.15rem}
+.bg-lab .bg-kwriter-line{margin:.1rem 0;white-space:pre-wrap;min-height:1.4em}
+.bg-lab .bg-kwriter-caret{display:inline-block;width:0;height:1.2em;border-left:2px solid #000;vertical-align:text-bottom;animation:bg-kwriter-blink 1s steps(1) infinite}
+@keyframes bg-kwriter-blink{50%{opacity:0}}
+.bg-lab .bg-kwriter-para{margin:.15rem 0;padding:.1rem .3rem;border-radius:4px;cursor:pointer}
+.bg-lab .bg-kwriter-para.bg-on{background:#DEEAF6;outline:2px solid #1F4E79}
+.bg-lab .bg-kwriter-lbl{font-weight:600;margin-right:.3rem}
+.bg-lab .bg-kwriter-val{display:inline-block;min-width:1.5rem;text-align:center}
+.bg-lab .bg-kwriter-page{position:relative;overflow:hidden;min-height:11rem}
+.bg-lab .bg-kwriter-txt p{margin:.1rem 0}
+.bg-lab .bg-kwriter-obj{display:inline-flex;align-items:center;justify-content:center}
+.bg-lab .bg-kwriter-w-parallel{float:left;margin:0 .8rem .3rem 0}
+.bg-lab .bg-kwriter-w-before,.bg-lab .bg-kwriter-w-after,.bg-lab .bg-kwriter-w-none{display:flex;margin:.2rem 0}
+.bg-lab .bg-kwriter-w-through{position:absolute;left:35%;top:20%;opacity:.85;z-index:2}
+.bg-lab .bg-kwriter-w-background{position:absolute;left:30%;top:10%;opacity:.3;z-index:0}
+.bg-lab .bg-kwriter-txt{position:relative;z-index:1}
+.bg-lab .bg-kwriter-merged{background:#DEEAF6}

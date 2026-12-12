@@ -1,0 +1,19 @@
+# Quiz Ώρας 23: ερωτήσεις ΦΑ + 5 από την τράπεζα (ΦΣ/ΦΤ). Παράγεται με: python3 build/quiz.py
+code: h23-quiz
+title: Ώρα 23 · Μορφοποίηση κειμένου
+category: Α Γυμνασίου/Ενότητα 7/Ώρα 23
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E7-H23-Q21
+  - A-E7-H23-Q22
+  - A-E7-H23-Q23
+  - A-E7-H23-Q24
+  - A-E7-H23-Q25
+  extra:
+  - A-E7-H23-Q11
+  - A-E7-H23-Q12
+  - A-E7-H23-Q13
+  - A-E7-H23-Q14
+  - A-E7-H23-Q02

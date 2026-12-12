@@ -1,0 +1,6 @@
+/* eng-algqueens.css · .bg-algqueens-* */
+.bg-lab .bg-algqueens-board{display:grid;gap:0;width:max-content;margin:.5rem auto;border:3px solid #333}
+.bg-lab .bg-algqueens-cell{border:0;padding:0;background:#F2F2F2;font-size:1.6rem;cursor:pointer;line-height:1}
+.bg-lab .bg-algqueens-cell.bg-algqueens-d{background:#BDD7EE}
+.bg-lab .bg-algqueens-q{color:#7F3F00;background:#F4B183 !important}
+.bg-lab .bg-algqueens-bad{color:#fff;background:#C00000 !important}

@@ -1,0 +1,20 @@
+# Quiz επανάληψης Ε3: ΜΟΝΟ ερωτήσεις αυτοελέγχου (source ANA). ΠΟΤΕ ερωτήσεις τεστ (TEST): το check.py το ελέγχει.
+code: he3-quiz
+title: Ώρα επανάληψης Ε3 · Ενότητες 7-8
+category: Α Γυμνασίου/Ενότητες 7-8/Επανάληψη
+use: Αυτοέλεγχος πριν από το διαγώνισμα (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  ana:
+  - A-E8-HE3-Q51
+  - A-E8-HE3-Q52
+  - A-E8-HE3-Q53
+  - A-E8-HE3-Q54
+  - A-E8-HE3-Q55
+  - A-E8-HE3-Q56
+  - A-E8-HE3-Q57
+  - A-E8-HE3-Q58
+  - A-E8-HE3-Q59
+  - A-E8-HE3-Q60
+  - A-E8-HE3-Q61
+  - A-E8-HE3-Q62

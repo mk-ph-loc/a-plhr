@@ -1,0 +1,18 @@
+file: h22-writer-periballon.html
+hour: h22
+tabs:
+- syn
+- steps
+- title: Διόρθωσε το κείμενο
+  eng: kwriter
+  data: kw-h22
+  opt: mode=edit
+- title: Βρες τα μέρη
+  eng: match
+  data: pairs-h22
+  opt: n=2;seed=3
+- title: Κάρτες
+  eng: flash
+  data: kartes-h22
+  opt: h=h22
+- quiz

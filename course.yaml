@@ -64,6 +64,8 @@ doc_types:
   # hNN-k-imp-<όνομα>-lysi.odp (λύση, μόνο καθηγητής). ΕΞΑΙΡΕΣΗ: το .pptx μαθητή ανεβαίνει στα Έγγραφα (ο κανόνας «pptx μόνο
   # καθηγητής» αφορά την παρουσίαση pres). Όχι στο Ηλεκτρονικό Βιβλίο.
   imp:  {label: "Αρχείο Impress",         who: m, slug: arxeio,             student: true,  deck: true,  formats: [odp, pptx]}
+  # Αρχεία Writer (build/writer.py, δηλωτικό hNN-wr.yaml): hNN-m-wr-<όνομα>.odt (αρχεία εκκίνησης μαθητή, ΜΟΝΟ .odt)· όχι .md
+  wr:   {label: "Αρχείο Writer",          who: m, slug: arxeio,             student: true,  writer: true, formats: [odt]}
 
 # Ενότητες του ετήσιου προγραμματισμού v3 (plan/vivlio-ylis-pliroforiki-a-gymnasiou-v3.xlsx)· slug = όνομα φακέλου στο content/
 # (ίδια ονόματα με τα κεφάλαια του βιβλίου στο ιδιωτικό a-plhr-piges). * = προαιρετική κατά ΙΕΠ (Δημοτικό).
@@ -149,6 +151,7 @@ eclass:                      # ρυθμίσεις των σελίδων eClass·
     - [ft, "Φύλλο εργασίας τάξης"]
     - [calc, "Αρχείο Calc"]
     - [imp, "Αρχείο Impress"]
+    - [wr, "Αρχείο Writer"]
     - [fs, "Φύλλο εργασίας σπιτιού"]
   # Λογισμικά από βιβλίο/οδηγίες της Α΄ (όχι της Β΄). Thonny μόνο ως κέλυφος (Ενότ. 1).
   sim_tools: ["Scratch", "Thonny (Python, κέλυφος)", "LibreOffice Writer", "Φυλλομετρητής", "Μηχανή αναζήτησης", "Εξερεύνηση αρχείων (Windows/Linux)"]

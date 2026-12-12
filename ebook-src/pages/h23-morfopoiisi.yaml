@@ -1,0 +1,18 @@
+file: h23-morfopoiisi.html
+hour: h23
+tabs:
+- syn
+- steps
+- title: Μορφοποίησε
+  eng: kwriter
+  data: kw-h23
+  opt: mode=format
+- title: Ταξινόμηση
+  eng: match
+  data: sort-h23
+  opt: mode=sort;seed=4
+- title: Κάρτες
+  eng: flash
+  data: kartes-h23
+  opt: h=h23
+- quiz

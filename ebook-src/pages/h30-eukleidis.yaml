@@ -1,0 +1,22 @@
+file: h30-eukleidis.html
+hour: h30
+tabs:
+- syn
+- steps
+- title: Ο Ευκλείδης
+  eng: algeuclid
+  data: euclid-h30
+  opt: mode=trace
+- title: Τρεις αναπαραστάσεις
+  eng: match
+  data: sort-h30
+  opt: mode=sort;seed=4
+- title: Ψευδοκώδικας
+  eng: match
+  data: order-h30
+  opt: mode=order;seed=5
+- title: Κάρτες
+  eng: flash
+  data: kartes-h30
+  opt: h=h30
+- quiz

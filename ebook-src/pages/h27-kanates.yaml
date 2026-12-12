@@ -1,0 +1,26 @@
+file: h27-kanates.html
+hour: h27
+tabs:
+- syn
+- steps
+- title: Οι κανάτες 5 και 3
+  eng: algjugs
+  data: jugs-h27
+  opt: i=0
+- title: Οι κανάτες 5 και 7
+  eng: algjugs
+  data: jugs-h27
+  opt: i=1
+- title: Ο βαρκάρης
+  eng: match
+  data: order-h27
+  opt: mode=order;seed=4
+- title: Εντολές
+  eng: match
+  data: pairs-h27
+  opt: n=3;seed=2
+- title: Κάρτες
+  eng: flash
+  data: kartes-h27
+  opt: h=h27
+- quiz

@@ -1,0 +1,22 @@
+file: h24-eikones.html
+hour: h24
+tabs:
+- syn
+- steps
+- title: Τακτοποίησε το αντικείμενο
+  eng: kwriter
+  data: kw-h24
+  opt: mode=object
+- title: Αντιστοίχιση
+  eng: match
+  data: pairs-h24
+  opt: n=2;seed=2
+- title: Βήματα
+  eng: match
+  data: order-h24
+  opt: mode=order;seed=7
+- title: Κάρτες
+  eng: flash
+  data: kartes-h24
+  opt: h=h24
+- quiz

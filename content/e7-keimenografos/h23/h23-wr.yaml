@@ -1,0 +1,6 @@
+files:
+- name: h23-m-wr-prosklisi-arxiki
+  label: Η πρόσκληση της γιορτής (αρχείο εκκίνησης)
+  source: wr/prosklisi-arxiki.md
+  formats:
+  - odt
