@@ -1,0 +1,10 @@
+# Quiz Ώρας 44: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + 5 από την τράπεζα (ΦΣ).
+# Παράγεται με: python3 build/quiz.py content/e10-pliroforiki-koinonia/h44/h44-quiz.yaml
+code: h44-quiz
+title: "Ώρα 44 · Οι υπολογιστές είναι παντού"
+category: "Α Γυμνασίου/Ενότητα 10/Ώρα 44"
+use: "Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό."
+shuffle: true
+items:
+  fa: [A-E10-H44-Q21, A-E10-H44-Q22, A-E10-H44-Q23, A-E10-H44-Q24, A-E10-H44-Q25]
+  extra: [A-E10-H44-Q11, A-E10-H44-Q12, A-E10-H44-Q13, A-E10-H44-Q14]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7F7F7F"/></marker></defs>
+  <rect x="15" y="20" width="195" height="110" rx="12" fill="#DEEBF7" stroke="#2E75B6" stroke-width="2.5"/>
+  <text x="112" y="52" font-size="20" font-weight="bold" fill="#1F4E79" text-anchor="middle">1. Ψηφιακά ίχνη</text>
+  <text x="112" y="80" font-size="15" fill="#404040" text-anchor="middle">likes, κοινοποιήσεις,</text>
+  <text x="112" y="101" font-size="15" fill="#404040" text-anchor="middle">χρόνος παραμονής</text>
+  <rect x="262" y="20" width="195" height="110" rx="12" fill="#E2F0D9" stroke="#548235" stroke-width="2.5"/>
+  <text x="360" y="52" font-size="20" font-weight="bold" fill="#548235" text-anchor="middle">2. Προφίλ χρήστη</text>
+  <text x="360" y="80" font-size="15" fill="#404040" text-anchor="middle">ο αλγόριθμος μαθαίνει</text>
+  <text x="360" y="101" font-size="15" fill="#404040" text-anchor="middle">τι μας αρέσει</text>
+  <rect x="508" y="20" width="195" height="110" rx="12" fill="#FFF2CC" stroke="#BF9000" stroke-width="2.5"/>
+  <text x="605" y="52" font-size="20" font-weight="bold" fill="#7F6000" text-anchor="middle">3. Προτάσεις</text>
+  <text x="605" y="80" font-size="15" fill="#404040" text-anchor="middle">αναρτήσεις και διαφημίσεις</text>
+  <text x="605" y="101" font-size="15" fill="#404040" text-anchor="middle">που ταιριάζουν στο προφίλ</text>
+  <rect x="508" y="190" width="195" height="110" rx="12" fill="#FCE4D6" stroke="#C55A11" stroke-width="2.5"/>
+  <text x="605" y="222" font-size="20" font-weight="bold" fill="#C55A11" text-anchor="middle">4. Μένουμε πιο πολύ</text>
+  <text x="605" y="250" font-size="15" fill="#404040" text-anchor="middle">περισσότερο χρόνο</text>
+  <text x="605" y="271" font-size="15" fill="#404040" text-anchor="middle">στην εφαρμογή</text>
+  <rect x="262" y="190" width="195" height="110" rx="12" fill="#EDE4F5" stroke="#7030A0" stroke-width="2.5"/>
+  <text x="360" y="222" font-size="20" font-weight="bold" fill="#7030A0" text-anchor="middle">5. Έσοδα εταιρείας</text>
+  <text x="360" y="250" font-size="15" fill="#404040" text-anchor="middle">οι διαφημίσεις είναι</text>
+  <text x="360" y="271" font-size="15" fill="#404040" text-anchor="middle">το μεγαλύτερο μέρος</text>
+  <rect x="15" y="190" width="195" height="110" rx="12" fill="#F2F2F2" stroke="#7F7F7F" stroke-width="2.5"/>
+  <text x="112" y="222" font-size="20" font-weight="bold" fill="#404040" text-anchor="middle">6. Γυάλα</text>
+  <text x="112" y="250" font-size="15" fill="#404040" text-anchor="middle">βλέπουμε μόνο ό,τι</text>
+  <text x="112" y="271" font-size="15" fill="#404040" text-anchor="middle">μας αρέσει ήδη</text>
+  <path d="M212 75 L258 75" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M459 75 L504 75" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M605 132 L605 186" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M506 245 L461 245" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M260 245 L214 245" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M112 188 L112 134" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+</svg>
