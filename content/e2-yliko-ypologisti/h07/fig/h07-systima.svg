@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+<rect width="720" height="330" fill="#fff"/>
+<text x="360" y="28" font-size="20" font-weight="bold" fill="#1F4E79" text-anchor="middle">Τα μέρη ενός υπολογιστικού συστήματος</text>
+<rect x="20" y="60" width="190" height="90" rx="10" fill="#E2F0D9" stroke="#548235" stroke-width="3"/><text x="115.0" y="94" font-size="21" font-weight="bold" fill="#548235" text-anchor="middle">Συσκευές εισόδου</text><text x="115.0" y="122" font-size="16" fill="#404040" text-anchor="middle">πληκτρολόγιο, ποντίκι</text>
+<rect x="265" y="60" width="190" height="150" rx="10" fill="#DEEBF7" stroke="#2E75B6" stroke-width="3"/><text x="360.0" y="94" font-size="21" font-weight="bold" fill="#2E75B6" text-anchor="middle">Κεντρική Μονάδα</text><text x="360.0" y="122" font-size="16" fill="#404040" text-anchor="middle">ΚΜΕ + μνήμη RAM</text>
+<rect x="510" y="60" width="190" height="90" rx="10" fill="#FCE4D6" stroke="#C55A11" stroke-width="3"/><text x="605.0" y="94" font-size="21" font-weight="bold" fill="#C55A11" text-anchor="middle">Συσκευές εξόδου</text><text x="605.0" y="122" font-size="16" fill="#404040" text-anchor="middle">οθόνη, εκτυπωτής</text>
+<rect x="265" y="250" width="190" height="62" rx="10" fill="#FFF2CC" stroke="#BF9000" stroke-width="3"/><text x="360.0" y="288.0" font-size="21" font-weight="bold" fill="#BF9000" text-anchor="middle">Αποθηκευτικά μέσα</text>
+<path d="M210 105 H265" stroke="#404040" stroke-width="4" marker-end="url(#a)"/><path d="M455 105 H510" stroke="#404040" stroke-width="4" marker-end="url(#a)"/>
+<path d="M360 210 V250" stroke="#404040" stroke-width="4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="20" y="190" font-size="15" fill="#404040">Οι οθόνες αφής είναι και είσοδος και έξοδος.</text>
+<text x="20" y="214" font-size="15" fill="#404040">Η RAM κρατά τα δεδομένα προσωρινά.</text>
+<text x="20" y="238" font-size="15" fill="#404040">Τα αποθηκευτικά μέσα τα κρατούν μόνιμα.</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#404040"/></marker></defs>
+</svg>

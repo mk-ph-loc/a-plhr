@@ -1353,6 +1353,275 @@
   answer: CAT
   rubric: '67 → C, 65 → A, 84 → T: CAT.'
 
+# ── Ενότητα 2 · Ώρα 7 ─────────────────────────────
+- id: A-E2-H07-Q01
+  type: fill
+  difficulty: 1
+  source: FT
+  sheet: h07-ft Δ1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: υλικό, ΚΜΕ, RAM, εισόδου, εξόδου, αποθηκευτικό.'
+  items:
+  - text: Τα μηχανικά και ηλεκτρονικά μέρη του υπολογιστή λέγονται ___.
+    answer: υλικό
+  - text: Η ___ επεξεργάζεται τα δεδομένα.
+    answer: ΚΜΕ
+  - text: Το ποντίκι είναι συσκευή ___.
+    answer: εισόδου
+  - text: Ο εκτυπωτής είναι συσκευή ___.
+    answer: εξόδου
+- id: A-E2-H07-Q02
+  type: tf
+  difficulty: 1
+  source: FT
+  sheet: h07-ft Δ2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Υλικό είναι ό,τι μπορούμε να δούμε και να αγγίξουμε στον υπολογιστή.
+    answer: true
+  - text: Η οθόνη είναι συσκευή εισόδου.
+    answer: false
+  - text: Τα δεδομένα της RAM χάνονται όταν σβήσει ο υπολογιστής.
+    answer: true
+  - text: Ο σαρωτής είναι συσκευή εξόδου.
+    answer: false
+- id: A-E2-H07-Q03
+  type: match
+  difficulty: 1
+  source: FT
+  sheet: h07-ft Δ3
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  pairs:
+  - - Πληκτρολόγιο
+    - είσοδος
+  - - Εκτυπωτής
+    - έξοδος
+  - - Οθόνη αφής
+    - είσοδος-έξοδος
+  options: &id001
+  - είσοδος
+  - έξοδος
+  - είσοδος-έξοδος
+- id: A-E2-H07-Q04
+  type: mc
+  difficulty: 1
+  source: FT
+  sheet: h07-ft Δ4
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποια μνήμη χάνει τα δεδομένα της όταν σβήσει ο υπολογιστής;
+    options:
+    - RAM
+    - SSD
+    - μνήμη USB
+    - σκληρός δίσκος
+    answer: A
+  - text: Ποια συσκευή είναι αποθηκευτικό μέσο;
+    options:
+    - μικρόφωνο
+    - SSD
+    - ηχεία
+    - οθόνη
+    answer: B
+  - text: Ποια συσκευή είναι συσκευή εξόδου;
+    options:
+    - ποντίκι
+    - ηχεία
+    - σαρωτής
+    - μικρόφωνο
+    answer: B
+  - text: Ποιο είδος υπολογιστή είναι το ισχυρότερο;
+    options:
+    - υπερυπολογιστής
+    - laptop
+    - tablet
+    - έξυπνο τηλέφωνο
+    answer: A
+- id: A-E2-H07-Q05
+  type: short
+  difficulty: 2
+  source: FT
+  sheet: h07-ft Δ5
+  stem: 'Ποια μνήμη χάνει τα δεδομένα της όταν κλείσει ο υπολογιστής: η RAM ή ο σκληρός δίσκος; Γράψε και τον λόγο.'
+  answer: Η RAM
+  rubric: Η RAM, γιατί είναι προσωρινή μνήμη. Ο σκληρός δίσκος κρατά τα δεδομένα μόνιμα. (1 μ. για «RAM», 1 μ. για τον λόγο.)
+- id: A-E2-H07-Q06
+  type: short
+  difficulty: 2
+  source: FT
+  sheet: h07-ft Για τους γρήγορους
+  stem: Ποια συσκευή είναι και είσοδος και έξοδος;
+  answer: οθόνη αφής
+  quiz: false
+- id: A-E2-H07-Q11
+  type: fill
+  difficulty: 1
+  source: FS
+  sheet: h07-fs 1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: υλικό, ΚΜΕ, RAM, εισόδου, εξόδου, αποθηκευτικό.'
+  items:
+  - text: Η ___ κρατά προσωρινά τα δεδομένα και τις εντολές.
+    answer: RAM
+  - text: Ο σκληρός δίσκος είναι ___ μέσο.
+    answer: αποθηκευτικό
+  - text: Το μικρόφωνο είναι συσκευή ___.
+    answer: εισόδου
+  - text: Τα ηχεία είναι συσκευή ___.
+    answer: εξόδου
+- id: A-E2-H07-Q12
+  type: tf
+  difficulty: 1
+  source: FS
+  sheet: h07-fs 2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Το ποντίκι είναι συσκευή εισόδου.
+    answer: true
+  - text: Ο SSD είναι πιο αργός από τον σκληρό δίσκο HDD.
+    answer: false
+  - text: Τα δεδομένα στο αποθηκευτικό μέσο μένουν και όταν σβήσει ο υπολογιστής.
+    answer: true
+  - text: Τα ηχεία είναι συσκευή εισόδου.
+    answer: false
+- id: A-E2-H07-Q13
+  type: mc
+  difficulty: 1
+  source: FS
+  sheet: h07-fs 3
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποια συσκευή είναι συσκευή εισόδου;
+    options:
+    - εκτυπωτής
+    - οθόνη
+    - πληκτρολόγιο
+    - ηχεία
+    answer: C
+  - text: Σε ποιο μέσο αποθηκεύουμε τα δεδομένα στο νέφος (cloud);
+    options:
+    - σε απομακρυσμένους διακομιστές
+    - στη RAM
+    - στην οθόνη
+    - στο ποντίκι
+    answer: A
+  - text: Σε ποια κατηγορία ανήκουν το laptop και το tablet;
+    options:
+    - υπερυπολογιστές
+    - mainframes
+    - προσωπικοί υπολογιστές
+    - δεν είναι υπολογιστές
+    answer: C
+- id: A-E2-H07-Q14
+  type: match
+  difficulty: 1
+  source: FS
+  sheet: h07-fs 4
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  pairs:
+  - - Μικρόφωνο
+    - είσοδος
+  - - Ηχεία
+    - έξοδος
+  - - Tablet με οθόνη αφής
+    - είσοδος-έξοδος
+  options: *id001
+- id: A-E2-H07-Q15
+  type: short
+  difficulty: 2
+  source: FS
+  sheet: h07-fs 5
+  stem: Γράψε ένα παράδειγμα συσκευής εισόδου και ένα συσκευής εξόδου.
+  answer: ποντίκι · οθόνη
+  rubric: Οποιοδήποτε σωστό ζεύγος, π.χ. ποντίκι (είσοδος) και οθόνη (έξοδος). (1 μ. η κάθε συσκευή.)
+- id: A-E2-H07-Q16
+  type: short
+  difficulty: 2
+  source: FS
+  sheet: h07-fs Για τους γρήγορους
+  stem: Πώς λέγεται ο πρώτος ελληνικός υπερυπολογιστής;
+  answer: A.R.I.S.
+- id: A-E2-H07-Q21
+  type: tf
+  difficulty: 1
+  source: FA
+  sheet: h07-fa 1
+  points: 2
+  practice:
+  - A-E2-H07-Q02
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Το πληκτρολόγιο είναι συσκευή εισόδου.
+    answer: true
+  - text: Η ΚΜΕ είναι συσκευή εξόδου.
+    answer: false
+  - text: Τα δεδομένα της RAM μένουν και όταν σβήσει ο υπολογιστής.
+    answer: false
+- id: A-E2-H07-Q22
+  type: fill
+  difficulty: 1
+  source: FA
+  sheet: h07-fa 2
+  points: 2
+  practice:
+  - A-E2-H07-Q01
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: υλικό, ΚΜΕ, RAM, εισόδου, εξόδου, αποθηκευτικό.'
+  items:
+  - text: Η ___ επεξεργάζεται τα δεδομένα.
+    answer: ΚΜΕ
+  - text: Η οθόνη είναι συσκευή ___.
+    answer: εξόδου
+- id: A-E2-H07-Q23
+  type: mc
+  difficulty: 1
+  source: FA
+  sheet: h07-fa 3
+  points: 2
+  practice:
+  - A-E2-H07-Q04
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποια συσκευή είναι συσκευή εισόδου;
+    options:
+    - εκτυπωτής
+    - σαρωτής
+    - ηχεία
+    - οθόνη
+    answer: B
+  - text: Ποια μνήμη κρατά τα δεδομένα μόνιμα;
+    options:
+    - RAM
+    - ΚΜΕ
+    - σκληρός δίσκος
+    - οθόνη
+    answer: C
+- id: A-E2-H07-Q24
+  type: match
+  difficulty: 1
+  source: FA
+  sheet: h07-fa 4
+  points: 2
+  practice:
+  - A-E2-H07-Q03
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  pairs:
+  - - Ποντίκι
+    - είσοδος
+  - - Οθόνη
+    - έξοδος
+  - - Smartphone με οθόνη αφής
+    - είσοδος-έξοδος
+  options: *id001
+- id: A-E2-H07-Q25
+  type: short
+  difficulty: 2
+  source: FA
+  sheet: h07-fa 5
+  points: 2
+  practice:
+  - A-E2-H07-Q05
+  stem: 'Ποια μνήμη κρατά τα δεδομένα μόνιμα: η RAM ή ο δίσκος SSD; Γράψε και τον λόγο.'
+  answer: Ο SSD
+  rubric: Ο SSD, γιατί είναι αποθηκευτικό μέσο και κρατά τα δεδομένα και όταν σβήσει ο υπολογιστής. Η RAM είναι προσωρινή. (1 μ. για «SSD», 1 μ. για τον λόγο.)
+
 # ── Ενότητα 1 · Ώρα 1 ─────────────────────────────
 - id: A-E1-H01-Q01
   type: practical
