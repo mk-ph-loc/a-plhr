@@ -1,0 +1,8 @@
+.bg-lab .bg-kr-strip{display:flex;flex-wrap:wrap;gap:2px;margin:2px 0}
+.bg-lab .bg-kr-ch{display:inline-block;min-width:1.55rem;text-align:center;border:1px solid #8ea9c1;background:#deebf7;border-radius:4px;font-weight:700;padding:.1rem 0}
+.bg-lab .bg-kr-sh{background:#fcd9bd;border-color:#c55a11}
+.bg-lab .bg-kr-cap,.bg-lab .bg-kr-lab{font-size:.95rem;margin:.4rem 0 .2rem}
+.bg-lab .bg-kr-out{font-size:1.6rem;font-weight:700;letter-spacing:.12em;margin:.2rem 0;word-break:break-all}
+.bg-lab .bg-kr-text{font-size:1.2rem;letter-spacing:.08em;max-width:22rem}
+.bg-lab .bg-kr-key{width:4.5rem;text-align:center}
+.bg-lab .bg-kr-keybox{align-items:center;margin:.5rem 0}

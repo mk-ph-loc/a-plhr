@@ -1,0 +1,18 @@
+file: h19-asfaleia-ypologisti.html
+hour: h19
+intro: Γίνε ειδικός στην ασφάλεια! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό. Μην γράψεις τον πραγματικό σου κωδικό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h19
+  opt: mode=sort
+- title: Δοκιμάζω κωδικό
+  eng: kodikos
+  data: kodikos-h19
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h19
+- quiz
+- lab

@@ -1,0 +1,18 @@
+file: h13-michanes-anazitisis.html
+hour: h13
+intro: Παίξε και μάθε να ψάχνεις σαν ειδικός! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Στάδια
+  eng: match
+  data: order-h13
+  opt: mode=order
+- title: Τι γράφω;
+  eng: meri
+  data: meri-h13
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h13
+- quiz
+- lab

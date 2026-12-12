@@ -1,0 +1,18 @@
+file: h12-email.html
+hour: h12
+intro: Παίξε με το email! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Μέρη της διεύθυνσης
+  eng: meri
+  data: meri-h12
+- title: Σειρά αποστολής
+  eng: match
+  data: order-h12
+  opt: mode=order
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h12
+- quiz
+- lab

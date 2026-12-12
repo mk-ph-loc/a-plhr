@@ -1,0 +1,6 @@
+.bg-lab .bg-krisi-card{border:2px solid #7a2e4f;border-radius:12px;background:#fffdf8;padding:.9rem 1rem;margin:.5rem 0}
+.bg-lab .bg-krisi-q{font-size:1.15rem;font-weight:600;margin:0 0 .6rem}
+.bg-lab .bg-krisi-opts{display:flex;flex-wrap:wrap;gap:.3rem}
+.bg-lab .bg-krisi-opt{text-align:left}
+.bg-lab .bg-krisi-right{background:#ecfdf5;border-color:#059669;color:#065f46;font-weight:700}
+.bg-lab .bg-krisi-wrong{background:#fef2f2;border-color:#dc2626;color:#991b1b}

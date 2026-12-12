@@ -1,0 +1,18 @@
+file: h17-creative-commons.html
+hour: h17
+intro: Γνώρισε τις άδειες που μοιράζουν τα έργα! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h17
+  opt: mode=sort
+- title: Τι σημαίνει;
+  eng: match
+  data: pairs-h17
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h17
+- quiz
+- lab

@@ -88,7 +88,7 @@ def doc(tag, variant, qs, args):
     units = unit if isinstance(unit, list) else [unit]
     grp = "Α" if variant == "a" else "Β"
     kind = "Διαγώνισμα" if long else "Τεστ"
-    label = f"{kind} Ενότητ{'ων' if len(units) > 1 else 'ας'} {'-'.join(map(str, units))} · Ομάδα {grp}"
+    label = f"{kind} {'Ενοτήτων' if len(units) > 1 else 'Ενότητας'} {'-'.join(map(str, units))} · Ομάδα {grp}"
     score = sum(float(q["points"]) for q in qs)
     want = 100 if long else 20
     if abs(score - want) > 1e-9: print(f"  ! {tag}-test-{variant}: άθροισμα βαθμών {score:g} ≠ {want}")

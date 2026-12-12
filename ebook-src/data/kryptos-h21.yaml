@@ -1,0 +1,7 @@
+puzzles:
+- shift: 2
+  plain: ΑΥΤΟΚΙΝΗΤΟ
+  hint: Το κλειδί είναι 2.
+- shift: 3
+  plain: ΚΛΕΙΔΙ
+  hint: Το κλειδί είναι 3.

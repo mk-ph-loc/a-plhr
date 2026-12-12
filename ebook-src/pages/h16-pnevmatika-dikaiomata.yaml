@@ -1,0 +1,18 @@
+file: h16-pnevmatika-dikaiomata.html
+hour: h16
+intro: Μάθε πώς να χρησιμοποιείς σωστά τα έργα των άλλων! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h16
+  opt: mode=sort
+- title: Ποιο δικαίωμα;
+  eng: match
+  data: pairs-h16
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h16
+- quiz
+- lab

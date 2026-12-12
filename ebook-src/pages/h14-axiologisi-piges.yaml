@@ -1,0 +1,18 @@
+file: h14-axiologisi-piges.html
+hour: h14
+intro: Γίνε ντετέκτιβ του Διαδικτύου! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h14
+  opt: mode=sort
+- title: Ποιο κριτήριο;
+  eng: match
+  data: pairs-h14
+- title: Αξιόπιστο ή όχι;
+  eng: krisi
+  data: krisi-h14
+- quiz
+- lab
