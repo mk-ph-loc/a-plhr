@@ -1,0 +1,21 @@
+# Quiz επανάληψης Ε5: ΜΟΝΟ ερωτήσεις αυτοελέγχου (source ANA). ΠΟΤΕ ερωτήσεις τεστ (TEST): το check.py το ελέγχει.
+code: he5-quiz
+title: Τελική επανάληψη · Ενότητες 1-10
+category: Α Γυμνασίου/Τελική επανάληψη
+use: Αυτοέλεγχος πριν από το διαγώνισμα (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  ana:
+  - A-E1-HE5-Q51
+  - A-E1-HE5-Q52
+  - A-E3-HE5-Q53
+  - A-E4-HE5-Q54
+  - A-E5-HE5-Q55
+  - A-E5-HE5-Q56
+  - A-E6-HE5-Q57
+  - A-E7-HE5-Q58
+  - A-E7-HE5-Q59
+  - A-E8-HE5-Q60
+  - A-E9-HE5-Q61
+  - A-E9-HE5-Q62
+  - A-E10-HE5-Q63
