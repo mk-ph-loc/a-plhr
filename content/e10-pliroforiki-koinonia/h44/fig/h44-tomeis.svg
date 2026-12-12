@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <rect x="250" y="120" width="220" height="90" rx="14" fill="#DEEBF7" stroke="#2E75B6" stroke-width="3"/>
+  <text x="360" y="157" font-size="24" font-weight="bold" fill="#1F4E79" text-anchor="middle">Οι υπολογιστές</text>
+  <text x="360" y="188" font-size="24" font-weight="bold" fill="#1F4E79" text-anchor="middle">είναι παντού</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7F7F7F"/></marker></defs>
+  <path d="M250 140 L190 100" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M470 140 L530 100" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M250 190 L190 230" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M470 190 L530 230" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="10" y="10" width="270" height="95" rx="12" fill="#FCE4D6" stroke="#C55A11" stroke-width="2.5"/>
+  <text x="145" y="40" font-size="21" font-weight="bold" fill="#C55A11" text-anchor="middle">Καθημερινή ζωή</text>
+  <text x="145" y="66" font-size="16" fill="#404040" text-anchor="middle">εφαρμογές, ρομπότ,</text>
+  <text x="145" y="87" font-size="16" fill="#404040" text-anchor="middle">αυτόνομο αυτοκίνητο, drones</text>
+  <rect x="440" y="10" width="270" height="95" rx="12" fill="#E2F0D9" stroke="#548235" stroke-width="2.5"/>
+  <text x="575" y="40" font-size="21" font-weight="bold" fill="#548235" text-anchor="middle">Ηλεκτρονική διακυβέρνηση</text>
+  <text x="575" y="66" font-size="16" fill="#404040" text-anchor="middle">gov.gr, ψηφιακές πληρωμές,</text>
+  <text x="575" y="87" font-size="16" fill="#404040" text-anchor="middle">διαβουλεύσεις, ψηφοφορία</text>
+  <rect x="10" y="225" width="270" height="95" rx="12" fill="#EDE4F5" stroke="#7030A0" stroke-width="2.5"/>
+  <text x="145" y="255" font-size="21" font-weight="bold" fill="#7030A0" text-anchor="middle">Εκπαίδευση</text>
+  <text x="145" y="281" font-size="16" fill="#404040" text-anchor="middle">διαδικτυακά μαθήματα,</text>
+  <text x="145" y="302" font-size="16" fill="#404040" text-anchor="middle">εικονική πραγματικότητα, ΤΝ</text>
+  <rect x="440" y="225" width="270" height="95" rx="12" fill="#FFF2CC" stroke="#BF9000" stroke-width="2.5"/>
+  <text x="575" y="255" font-size="21" font-weight="bold" fill="#7F6000" text-anchor="middle">Ιατρική</text>
+  <text x="575" y="281" font-size="16" fill="#404040" text-anchor="middle">τηλεϊατρική, προσομοιωτές,</text>
+  <text x="575" y="302" font-size="16" fill="#404040" text-anchor="middle">βοήθεια σε άτομα με ειδικές ανάγκες</text>
+</svg>

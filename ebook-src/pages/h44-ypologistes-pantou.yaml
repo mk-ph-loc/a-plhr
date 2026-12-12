@@ -1,0 +1,14 @@
+file: h44-ypologistes-pantou.html
+hour: h44
+title: null
+intro: "Εξερεύνησε τους υπολογιστές γύρω σου: ταξινόμησε, αντιστοίχισε, βάλε σε σειρά και παίξε με την τάξη!"
+tabs:
+  - syn
+  - steps
+  - {title: "Σε ποιον τομέα ανήκει;", eng: match, data: sort-h44, opt: "mode=sort"}
+  - {title: "Ποια εφαρμογή κάνει τι;", eng: match, data: pairs-h44, opt: "n=1;timer=1"}
+  - {title: "Πώς «βλέπει» το αυτοκίνητο;", eng: match, data: order-h44, opt: "mode=order"}
+  - {title: "Κάρτες όρων", eng: flash, data: kartes-h44, opt: "h=h44"}
+  - {title: "Παιχνίδι τάξης", eng: game, data: "bank-{hour}", opt: "mode=kartes;n=8"}
+  - quiz
+  - lab
