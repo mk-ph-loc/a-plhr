@@ -1,0 +1,14 @@
+file: h45-koinonika-diktya.html
+hour: h45
+title: null
+intro: "Μάθε πώς δουλεύουν τα κοινωνικά δίκτυα και παίξε για να ελέγχεις ειδήσεις και να χρησιμοποιείς τις οθόνες με ισορροπία!"
+tabs:
+  - syn
+  - steps
+  - {title: "Ποιο ΜΚΔ είναι αυτό;", eng: match, data: pairs-h45, opt: "n=1;timer=1"}
+  - {title: "Αληθινό ή ψεύτικο;", eng: match, data: sort-h45, opt: "mode=sort"}
+  - {title: "Ο κύκλος των ιχνών", eng: match, data: order-h45, opt: "mode=order"}
+  - {title: "Κάρτες όρων", eng: flash, data: kartes-h45, opt: "h=h45"}
+  - {title: "Παιχνίδι τάξης", eng: game, data: "bank-{hour}", opt: "mode=kartes;n=8"}
+  - quiz
+  - lab

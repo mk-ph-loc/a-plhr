@@ -1,0 +1,10 @@
+# Quiz Ώρας 45: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + 4 από την τράπεζα (ΦΣ).
+# Παράγεται με: python3 build/quiz.py content/e10-pliroforiki-koinonia/h45/h45-quiz.yaml
+code: h45-quiz
+title: "Ώρα 45 · Κοινωνικά δίκτυα, ψηφιακά παιχνίδια και υγιής χρήση"
+category: "Α Γυμνασίου/Ενότητα 10/Ώρα 45"
+use: "Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό."
+shuffle: true
+items:
+  fa: [A-E10-H45-Q21, A-E10-H45-Q22, A-E10-H45-Q23, A-E10-H45-Q24, A-E10-H45-Q25]
+  extra: [A-E10-H45-Q11, A-E10-H45-Q12, A-E10-H45-Q13, A-E10-H45-Q14]
