@@ -1,0 +1,5 @@
+dist/
+templates/reference.docx
+interactives/vivlio/
+__pycache__/
+*.pyc

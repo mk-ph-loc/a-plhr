@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="el"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Δοκιμή πυρήνα bg-core.js</title>
+<link rel="stylesheet" href="../core/bg-ebook.css">
+<script src="../core/bg-core.js"></script>
+<script>
+BG.engine("demo", function (root, opt, data, api) {
+  root.appendChild(BG.h("p", { id: "demo-out" }, "n=" + opt.n + " mode=" + opt.mode + " items=" + (data.items || []).length + " extra=" + data.extra));
+  return { reset: function () {} };
+});
+BG.data("d1", { items: [1, 2], extra: "a" });
+BG.data("d2", { items: [3], extra: "b" });
+</script>
+<script src="../core/bg-start.js"></script>
+</head><body>
+<div class="bg-lab">
+<h1>Δοκιμή πυρήνα</h1>
+<div class="bg-tabsrc">
+  <section data-bg-title="Ένα"><div data-bg-eng="demo" data-bg-data="d1,d2,den-yparxei" data-bg-opt="n=6;mode=solo">JS;</div></section>
+  <section data-bg-title="Δύο"><div id="missing" data-bg-eng="den-yparxei">JS;</div></section>
+</div>
+<ol id="res"></ol>
+</div>
+<script>
+(function () {
+  function run() {
+    var res = document.getElementById("res"), fails = 0;
+    function t(name, cond) { res.appendChild(BG.h("li", { "class": cond ? "bg-quiz-ok" : "bg-quiz-no" }, (cond ? "✔ " : "✘ ") + name)); if (!cond) { fails++; console.error("ΑΠΟΤΥΧΙΑ: " + name); } }
+    t("BG.v = 1", BG.v === 1);
+    t("norm", BG.norm("  Μεταφόρτωση ") === "μεταφορτωση" && BG.norm("2,5") === "2.5");
+    t("fmt", BG.fmt(2.5) === "2,5" && BG.fmt(4000) === "4000" && BG.fmt(0.1 + 0.2) === "0,3");
+    t("sup", BG.sup("2^3") === "2³" && BG.sup("2^n^") === "2ⁿ");
+    t("num ελληνικό", BG.num("4.000") === 4000 && BG.num("2,5") === 2.5);
+    t("opt", BG.opt("n=6;mix=1;mode=solo").n === 6 && BG.opt("timer").timer === 1);
+    var r1 = BG.rng(7), r2 = BG.rng(7); t("rng αναπαραγώγιμο", r1() === r2() && r1() === r2());
+    t("shuffle κρατά στοιχεία", BG.shuffle([1, 2, 3, 4], BG.rng(1)).sort().join() === "1,2,3,4");
+    t("check tf", BG.check({ t: "tf", a: true }, true).ok && !BG.check({ t: "tf", a: true }, false).ok);
+    t("check mc", BG.check({ t: "mc", a: 2, opts: ["a", "b", "c", "d"] }, 2).ok && BG.check({ t: "mc", a: 2, opts: ["a", "b", "c", "d"] }, 1).right === "c");
+    t("check fill", BG.check({ t: "fill", a: "Μεταφόρτωση" }, "μεταφορτωση").ok && BG.check({ t: "fill", a: 10 }, "10").ok);
+    t("check num", BG.check({ t: "num", a: 2.5 }, "2,5").ok && BG.check({ t: "num", a: 4000 }, "4.000").ok && !BG.check({ t: "num", a: 5 }, "6").ok);
+    t("check match", BG.check({ t: "match", pairs: [["a", "1"], ["b", "2"]] }, ["1", "2"]).ok && BG.check({ t: "match", pairs: [["a", "1"], ["b", "2"]] }, ["2", "2"]).parts.join() === "false,true");
+    t("check order", BG.check({ t: "order", a: ["x", "y"] }, ["x", "y"]).ok && !BG.check({ t: "order", a: ["x", "y"] }, ["y", "x"]).ok);
+    t("mount: δεδομένα ενώνονται, opt αριθμοί", (document.getElementById("demo-out") || {}).textContent === "n=6 mode=solo items=3 extra=a");
+    t("καρτέλες", document.querySelectorAll(".bg-tab").length === 2);
+    document.querySelectorAll(".bg-tab")[1].click();
+    t("μηχανή που λείπει → φιλικό μήνυμα", /δεν είναι ακόμη διαθέσιμη/.test(document.getElementById("missing").textContent));
+    var got = null; BG.on("done", function (p) { got = p; }); BG.emit("done", { eng: "x", score: 1, max: 2 });
+    t("on/emit", got && got.score === 1);
+    var fb = BG.fb(BG.h("div"), true, "ok"); t("fb aria-live", fb.getAttribute("aria-live") === "polite" && /✔/.test(fb.textContent));
+    res.appendChild(BG.h("li", null, fails ? fails + " αποτυχίες" : "ΟΛΑ ΣΩΣΤΑ"));
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(run, 0); }); else setTimeout(run, 0);
+})();
+</script>
+</body></html>

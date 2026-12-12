@@ -1,0 +1,36 @@
+/* bg-ebook.css · κοινό στυλ σελίδων e-book/LAN. Όλα κάτω από .bg-lab (για να μη συγκρούεται με το Bootstrap του eClass). */
+.bg-lab{font-family:system-ui,"Segoe UI",Arial,sans-serif;max-width:900px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:16px}
+.bg-lab h1{font-size:1.6rem;color:#7a2e4f;border-bottom:3px solid #7a2e4f;padding-bottom:.3rem;margin:.4rem 0 1rem}
+.bg-lab h4{margin:.3rem 0;font-size:1rem;color:#374151}
+.bg-lab .bg-box{background:#fdf6ec;border-left:5px solid #e0a23a;padding:.7rem 1rem;margin:1rem 0;border-radius:4px}
+.bg-lab .bg-app{border:2px solid #7a2e4f;border-radius:10px;padding:1rem;margin:1rem 0;background:#fff}
+.bg-lab .bg-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.bg-lab .bg-tab{border:2px solid #7a2e4f;background:#fff;color:#7a2e4f;border-radius:20px;padding:.35rem .9rem;font-size:.95rem;cursor:pointer}
+.bg-lab .bg-tab.bg-on{background:#7a2e4f;color:#fff}
+.bg-lab .bg-ctrl{display:flex;gap:.6rem;align-items:center;font-size:1.2rem}
+.bg-lab .bg-btn{width:2.6rem;height:2.6rem;font-size:1.4rem;border:0;border-radius:6px;background:#7a2e4f;color:#fff;cursor:pointer}
+.bg-lab .bg-act,.bg-lab .bg-chip{border:1px solid #7a2e4f;background:#f8eef3;color:#5b2139;border-radius:6px;padding:.3rem .7rem;margin:.15rem;cursor:pointer;font-size:.95rem}
+.bg-lab .bg-act{background:#7a2e4f;color:#fff}
+.bg-lab .bg-in{width:5.5rem;font-size:1.1rem;padding:.2rem .4rem}
+.bg-lab .bg-big{font-size:2rem;font-weight:700;color:#7a2e4f}
+.bg-lab .bg-total{font-size:1.15rem;margin:.6rem 0 .3rem}
+.bg-lab .bg-chain{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem;margin:.3rem 0 .8rem;font-size:.95rem}
+.bg-lab .bg-chain span{padding:.1rem .45rem;border-radius:4px;border:1px solid #d1d5db;color:#9ca3af}
+.bg-lab .bg-chain span.bg-past{color:#374151;border-color:#9ca3af}
+.bg-lab .bg-chain span.bg-cur{background:#7a2e4f;color:#fff;border-color:#7a2e4f;font-weight:700}
+.bg-lab .bg-chain i{color:#9ca3af;font-style:normal;font-size:.8rem}
+.bg-lab .bg-groups{display:flex;flex-wrap:wrap;gap:1rem}
+.bg-lab .bg-groups>div{flex:1 1 260px;border:1px dashed #c7d2fe;border-radius:8px;padding:.4rem .6rem}
+.bg-lab .bg-grid{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem;font-family:ui-monospace,Consolas,monospace;font-size:1.05rem}
+.bg-lab .bg-grid span{background:#eef2ff;border:1px solid #c7d2fe;border-radius:4px;padding:.15rem .4rem}
+.bg-lab .bg-grid b{color:#7a2e4f}
+.bg-lab .bg-hint{background:#f3f4f6;border-radius:6px;padding:.5rem .7rem;margin-top:.8rem}
+.bg-lab .bg-tbl{border-collapse:collapse;margin:.6rem 0;min-width:320px}
+.bg-lab .bg-tbl th,.bg-lab .bg-tbl td{border:1px solid #d1d5db;padding:.3rem .7rem;text-align:center}
+.bg-lab .bg-tbl th{background:#f3f4f6}
+.bg-lab .bg-tbl tr.bg-no td{color:#991b1b}
+.bg-lab .bg-tbl tr.bg-yes td{color:#065f46;font-weight:700;background:#ecfdf5}
+.bg-lab .bg-tbl tr.bg-free td{color:#9ca3af;font-style:italic}
+.bg-lab .bg-mono{font-family:ui-monospace,Consolas,monospace;font-size:1.05rem}
+.bg-lab .bg-answer{font-size:1.1rem}
+.bg-lab .bg-note{font-size:.85rem;color:#6b7280}

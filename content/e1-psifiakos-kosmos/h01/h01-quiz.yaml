@@ -1,0 +1,10 @@
+# Quiz Ώρας 1: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + 5 από την τράπεζα (ΦΣ).
+# Παράγεται με: python3 build/quiz.py content/e1-psifiakos-kosmos/h01/h01-quiz.yaml
+code: h01-quiz
+title: "Ώρα 1 · Τι είναι η Πληροφορική;"
+category: "Α Γυμνασίου/Ενότητα 1/Ώρα 1"
+use: "Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό."
+shuffle: true
+items:
+  fa: [A-E1-H01-Q21, A-E1-H01-Q22, A-E1-H01-Q23, A-E1-H01-Q24, A-E1-H01-Q25]
+  extra: [A-E1-H01-Q11, A-E1-H01-Q12, A-E1-H01-Q13, A-E1-H01-Q14, A-E1-H01-Q16]

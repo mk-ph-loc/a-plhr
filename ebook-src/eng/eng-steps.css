@@ -1,0 +1,6 @@
+/* eng-steps.css · .bg-steps-* */
+.bg-lab .bg-steps-q{font-weight:600}
+.bg-lab .bg-steps-q p,.bg-lab .bg-steps-list p{margin:.2rem 0}
+.bg-lab .bg-steps-list{margin:.4rem 0 0;padding-left:1.4rem}
+.bg-lab .bg-steps-list li{margin:.3rem 0;padding:.2rem .4rem;background:#fff;border-radius:6px}
+.bg-lab .bg-steps-last{border:2px solid #548235}

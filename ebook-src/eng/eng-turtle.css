@@ -1,0 +1,37 @@
+/* eng-turtle.css · .bg-turtle-* */
+.bg-lab .bg-turtle-cols{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start}
+.bg-lab .bg-turtle-left{flex:1 1 300px;min-width:0}
+.bg-lab .bg-turtle-right{flex:1 1 320px;min-width:0}
+.bg-lab .bg-turtle-stage{flex:1 1 320px;min-width:0;border:2px solid #cbd5e1;border-radius:8px;background:#fff}
+.bg-lab .bg-turtle-svg{display:block;width:100%;height:320px}
+.bg-lab .bg-turtle-cap{font-weight:700;color:#1F4E79;margin:.5rem 0 .2rem}
+.bg-lab .bg-turtle-code{font-family:ui-monospace,Consolas,monospace;font-size:.98rem;margin:.3rem 0}
+.bg-lab .bg-turtle-blk{background:#e0f2fe;border:1px solid #0284c7;border-left:6px solid #0284c7;border-radius:6px;padding:.25rem .5rem;margin:.15rem 0;display:block}
+.bg-lab .bg-turtle-def{background:#fce7f3;border-color:#be185d;border-left-color:#be185d;font-weight:700}
+.bg-lab .bg-turtle-call{background:#f8fafc;border-color:#94a3b8}
+.bg-lab .bg-turtle-l1{margin-left:1.4rem}
+.bg-lab .bg-turtle-l2{margin-left:2.8rem}
+.bg-lab .bg-turtle-in{width:3.6rem;min-width:0;padding:.1rem .3rem;font-size:1rem;text-align:center}
+.bg-lab .bg-turtle-code select{font-size:1rem;padding:.1rem}
+.bg-lab .bg-turtle-x{border:1px solid #dc2626;background:#fff;color:#dc2626;border-radius:4px;cursor:pointer;padding:0 .35rem;margin-left:.4rem}
+.bg-lab .bg-turtle-pick{cursor:pointer}
+.bg-lab .bg-turtle-pick:hover,.bg-lab .bg-turtle-pick:focus{outline:3px solid #7a2e4f}
+.bg-lab .bg-turtle-bug{background:#fef2f2;border-color:#dc2626;border-style:dashed}
+.bg-lab .bg-turtle-bug:before{content:"✘ "}
+.bg-lab .bg-turtle-fix{background:#ecfdf5;border-color:#059669}
+.bg-lab .bg-turtle-fix:before{content:"✔ "}
+.bg-lab .bg-turtle-opt{display:block;text-align:left}
+.bg-lab .bg-turtle-4{display:flex;flex-wrap:wrap;gap:.3rem;list-style:none;padding:0;margin:.3rem 0}
+.bg-lab .bg-turtle-4 li{border:1px solid #d1d5db;border-radius:14px;padding:.15rem .7rem;color:#9ca3af;font-size:.95rem}
+.bg-lab .bg-turtle-4 li.bg-turtle-past{color:#065f46;border-color:#059669}
+.bg-lab .bg-turtle-4 li.bg-turtle-past:before{content:"✔ "}
+.bg-lab .bg-turtle-4 li.bg-turtle-cur{background:#7a2e4f;color:#fff;border-color:#7a2e4f;font-weight:700}
+.bg-lab .bg-turtle-sky{position:relative;height:150px;background:#e0f2fe;border:2px solid #7dd3fc;border-radius:8px;margin:0 0 .5rem;overflow:hidden}
+.bg-lab .bg-turtle-bird{position:absolute;top:35px;left:0;margin-left:-30px;transition:left .15s linear}
+.bg-lab .bg-turtle-track{position:absolute;left:30px;right:30px;top:0;bottom:0}
+.bg-lab .bg-turtle-ruler{position:absolute;left:0;right:0;bottom:6px;height:24px;border-top:2px solid #0369a1}
+.bg-lab .bg-turtle-ruler span{position:absolute;top:2px;transform:translateX(-50%);font-size:.75rem;color:#0c4a6e}
+.bg-lab .bg-turtle-ruler i{position:absolute;top:-34px;height:34px;border-left:3px dashed #dc2626}
+.bg-lab .bg-turtle-stat{font-weight:700;color:#7a2e4f;margin:.3rem 0}
+.bg-lab .bg-turtle-tbl{font-size:.9rem;width:100%}
+.bg-lab .bg-turtle-tbl td{padding:.15rem .4rem}

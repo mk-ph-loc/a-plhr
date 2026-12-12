@@ -1,0 +1,19 @@
+# Πακέτα SCORM 1.2 για τη Γραμμή Μάθησης του eClass · τα φτιάχνει το build/scorm.py → dist/eclass/scorm/<name>.zip
+# Ερωτήσεις: FT + FS της τράπεζας (quiz ≠ false, αυτόματα διορθώσιμες). ΠΟΤΕ FA/TEST/ANA/DIAG, clone, hNN-quiz.yaml.
+# Το FS μπαίνει ΜΟΝΟ εδώ: ο εκπαιδευτικός κάνει ορατό το πακέτο αφού διορθωθεί το ΦΣ της ενότητας.
+mastery: 50            # adlcp:masteryscore (0–100)
+max_per_parent: 2      # το πολύ 2 υποερωτήματα της ίδιας ερώτησης σε ένα άνοιγμα
+min_pool: 20           # πακέτο ενότητας φτιάχνεται μόνο αν η ενότητα έχει ≥ τόσες αυτόματα διορθώσιμες ερωτήσεις FT/FS
+exclude: []            # ασαφής απάντηση για αυτόματη διόρθωση (κωδικοί A-…)
+packages:
+  - {name: scorm-e1-aftoaxiologisi, unit: 1, n: 10}
+  - {name: scorm-e2-aftoaxiologisi, unit: 2, n: 10}
+  - {name: scorm-e3-aftoaxiologisi, unit: 3, n: 10}
+  - {name: scorm-e4-aftoaxiologisi, unit: 4, n: 10}
+  - {name: scorm-e5-aftoaxiologisi, unit: 5, n: 10}
+  - {name: scorm-e6-aftoaxiologisi, unit: 6, n: 10}
+  - {name: scorm-e7-aftoaxiologisi, unit: 7, n: 10}
+  - {name: scorm-e8-aftoaxiologisi, unit: 8, n: 10}
+  - {name: scorm-e9-aftoaxiologisi, unit: 9, n: 10}
+  - {name: scorm-e10-aftoaxiologisi, unit: 10, n: 10}
+  - {name: scorm-teliki, unit: all, n: 20, title: "Τελική αυτοαξιολόγηση (όλες οι ενότητες)"}

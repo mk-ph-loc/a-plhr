@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <!-- κεντρικός τίτλος -->
+  <rect x="160" y="10" width="400" height="80" rx="12" fill="#DEEBF7" stroke="#2E75B6" stroke-width="3"/>
+  <text x="360" y="44" font-size="28" font-weight="bold" fill="#1F4E79" text-anchor="middle">Πληροφορική</text>
+  <text x="360" y="74" font-size="17" fill="#404040" text-anchor="middle">η επιστήμη που ασχολείται με την πληροφορία</text>
+  <!-- βέλη -->
+  <path d="M230 92 L140 128" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M360 92 L360 128" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M490 92 L580 128" stroke="#7F7F7F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7F7F7F"/></marker></defs>
+  <!-- 1. αναπαράσταση -->
+  <rect x="20" y="134" width="220" height="150" rx="12" fill="#FCE4D6" stroke="#C55A11" stroke-width="2.5"/>
+  <text x="130" y="166" font-size="22" font-weight="bold" fill="#C55A11" text-anchor="middle">Αναπαράσταση</text>
+  <text x="130" y="210" font-size="23" font-family="DejaVu Sans Mono, monospace" fill="#1F4E79" text-anchor="middle">A → 01000001</text>
+  <text x="130" y="248" font-size="16" fill="#404040" text-anchor="middle">πώς γράφεται κάτι</text>
+  <text x="130" y="270" font-size="16" fill="#404040" text-anchor="middle">μέσα στον υπολογιστή</text>
+  <!-- 2. επεξεργασία -->
+  <rect x="250" y="134" width="220" height="150" rx="12" fill="#E2F0D9" stroke="#548235" stroke-width="2.5"/>
+  <text x="360" y="166" font-size="22" font-weight="bold" fill="#548235" text-anchor="middle">Επεξεργασία</text>
+  <text x="360" y="210" font-size="30" fill="#1F4E79" text-anchor="middle">25 + 17 = 42</text>
+  <text x="360" y="248" font-size="16" fill="#404040" text-anchor="middle">τι κάνει ο υπολογιστής</text>
+  <text x="360" y="270" font-size="16" fill="#404040" text-anchor="middle">με τα στοιχεία</text>
+  <!-- 3. αποθήκευση -->
+  <rect x="480" y="134" width="220" height="150" rx="12" fill="#EDE4F5" stroke="#7030A0" stroke-width="2.5"/>
+  <text x="590" y="166" font-size="22" font-weight="bold" fill="#7030A0" text-anchor="middle">Αποθήκευση</text>
+  <path d="M548 186 h28 l8 8 h44 v34 h-80 z" fill="#FFD966" stroke="#BF9000" stroke-width="2"/>
+  <text x="590" y="248" font-size="16" fill="#404040" text-anchor="middle">πού φυλάγεται,</text>
+  <text x="590" y="270" font-size="16" fill="#404040" text-anchor="middle">για να το βρω ξανά</text>
+</svg>

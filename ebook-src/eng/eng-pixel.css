@@ -1,0 +1,18 @@
+/* eng-pixel.css · .bg-pixel-* */
+.bg-lab .bg-pixel-grid{display:grid;gap:1px;background:#9ca3af;border:2px solid #374151;width:100%;max-width:360px;margin:.6rem 0}
+.bg-lab .bg-pixel-cell{border:0;padding:0;margin:0;aspect-ratio:1/1;min-height:14px;cursor:pointer}
+.bg-lab .bg-pixel-g8 .bg-pixel-cell{min-height:40px}
+.bg-lab .bg-pixel-g16 .bg-pixel-cell{min-height:20px}
+.bg-lab .bg-pixel-sw{width:2.4rem;height:2.4rem;border:2px solid #6b7280;border-radius:6px;cursor:pointer;margin:.1rem}
+.bg-lab .bg-pixel-sw.bg-on{border:4px double #111827;outline:2px solid #7a2e4f}
+.bg-lab .bg-pixel-code{font-family:ui-monospace,Consolas,monospace;margin-left:.4rem}
+.bg-lab .bg-pixel-steps{margin:.3rem 0 .6rem;padding-left:1.4rem;font-size:1.05rem}
+.bg-lab .bg-pixel-steps li{margin:.2rem 0}
+.bg-lab .bg-pixel-in{width:6rem;min-width:0}
+.bg-lab .bg-pixel-range{width:min(320px,60vw)}
+.bg-lab .bg-pixel-lab{display:inline-block;min-width:7.5rem}
+.bg-lab .bg-pixel-mix{width:7rem;height:7rem;border:2px solid #374151;border-radius:10px}
+.bg-lab .bg-pixel-q{font-size:1.25rem;font-weight:700;margin:.6rem 0}
+.bg-lab .bg-pixel-sec{border-top:2px solid #e5e7eb;padding-top:.4rem;margin-top:.8rem}
+.bg-lab .bg-pixel-sec:first-child{border-top:0;margin-top:0}
+.bg-lab .bg-pixel-sectitle{font-size:1.15rem;color:#7a2e4f;margin:.2rem 0 .5rem}

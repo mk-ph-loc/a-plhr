@@ -1,0 +1,23 @@
+/* eng-varka.css · .bg-varka-* (μεταφορά από interactives/h22-varka) */
+.bg-lab .bg-varka-scene{display:flex;align-items:stretch;min-height:230px;border-radius:10px;overflow:hidden;border:2px solid #9ca3af}
+.bg-lab .bg-varka-bank{flex:0 0 26%;background:#e7f5df;padding:.5rem;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.bg-lab .bg-varka-bank h4{font-size:.9rem;color:#166534;text-align:center}
+.bg-lab .bg-varka-river{flex:1 1 auto;position:relative;background:#dbeafe;background-image:repeating-linear-gradient(170deg,#dbeafe 0 18px,#cfe3fb 18px 22px)}
+.bg-lab .bg-varka-boat{position:absolute;bottom:18px;left:4%;width:46%;transition:left .9s ease-in-out;text-align:center}
+.bg-lab .bg-varka-boat.bg-varka-r{left:50%}
+.bg-lab .bg-varka-seats{display:flex;justify-content:center;gap:.3rem;min-height:84px;align-items:flex-end}
+.bg-lab .bg-varka-hull{display:block;width:100%;height:40px}
+.bg-lab .bg-varka-piece{display:flex;flex-direction:column;align-items:center;width:96px;padding:.25rem;border:3px solid #7a2e4f;border-radius:12px;background:#fff;cursor:pointer;font-size:.95rem;font-weight:600;color:#374151}
+.bg-lab .bg-varka-piece svg{width:56px;height:56px}
+.bg-lab .bg-varka-piece:hover,.bg-lab .bg-varka-piece:focus{background:#f8eef3;outline:none}
+.bg-lab .bg-varka-piece:disabled{cursor:default;opacity:.55;border-style:dashed}
+.bg-lab .bg-varka-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.8rem 0}
+.bg-lab .bg-varka-go,.bg-lab .bg-varka-reset{font-size:1.15rem;padding:.6rem 1.2rem;border:0;border-radius:8px;cursor:pointer;color:#fff;background:#1d4ed8;min-height:3rem}
+.bg-lab .bg-varka-reset{background:#6b7280}
+.bg-lab .bg-varka-go:disabled{background:#9ca3af;cursor:not-allowed}
+.bg-lab .bg-varka-count{font-size:1.15rem}
+.bg-lab .bg-varka-msg{padding:.6rem .9rem;border-radius:8px;background:#f3f4f6;border:2px solid #d1d5db;font-size:1.05rem;min-height:1.6rem}
+.bg-lab .bg-varka-msg.bg-varka-ok{background:#ecfdf5;border-color:#059669;color:#065f46;font-weight:700}
+.bg-lab .bg-varka-msg.bg-varka-bad{background:#fef2f2;border-color:#dc2626;color:#991b1b;font-weight:700;border-style:dashed}
+@media (max-width:600px){.bg-lab .bg-varka-bank{flex-basis:24%;padding:.3rem}.bg-lab .bg-varka-boat{width:64%;left:2%}.bg-lab .bg-varka-boat.bg-varka-r{left:34%}.bg-lab .bg-varka-piece{width:64px;font-size:.7rem;border-width:2px}.bg-lab .bg-varka-piece svg{width:38px;height:38px}.bg-lab .bg-varka-seats{min-height:64px;gap:.15rem}}
+.bg-lab .bg-varka-n{font-size:2rem;font-weight:700;color:#7a2e4f}

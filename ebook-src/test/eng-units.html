@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="el"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Δοκιμή μηχανής units</title>
+<link rel="stylesheet" href="../core/bg-ebook.css"><link rel="stylesheet" href="../eng/eng-units.css">
+<script src="../core/bg-core.js"></script>
+<script src="../eng/eng-units.js"></script>
+<script>
+BG.data("meta", {"units": {"1": {"title": "Ψηφιακός Κόσμος"}, "2": {"title": "Δίκτυα Υπολογιστών"}}, "hours": {"h03": {"unit": 1}, "h06": {"unit": 2}}});
+BG.data("gen-units", {"gen": [{"hour": "h02", "kind": "conv", "vars": {"n": [12, 15, 20, 25, 40, 50]}}, {"hour": "h02", "kind": "bits", "vars": {"bytes": [20, 25, 50, 200, 250]}}, {"hour": "h02", "kind": "fit", "vars": {"file": [2, 5, 10, 25], "disk": [16, 32, 64, 128]}}, {"hour": "h03", "kind": "speed", "vars": {"mbyte": [9, 11, 12, 15, 20, 25, 30]}}, {"hour": "h03", "kind": "time", "vars": {"mbps": [24, 72, 96, 120, 160], "sec": [20, 50, 60, 200, 300]}}, {"hour": "h03", "kind": "slow", "vars": {"fast": [50, 100, 200, 300], "slow": [5, 10, 20, 25]}}]});
+</script>
+<script src="../core/bg-start.js"></script>
+</head><body>
+<div class="bg-lab">
+<h1>Δοκιμή μηχανής units</h1>
+<div class="bg-tabsrc">
+  <section data-bg-title="bytes"><div data-bg-eng="units" data-bg-data="gen-units" data-bg-opt="mode=bytes;seed=1">JS;</div></section>
+  <section data-bg-title="xronos"><div data-bg-eng="units" data-bg-data="gen-units" data-bg-opt="mode=xronos;seed=2">JS;</div></section>
+  <section data-bg-title="gen"><div data-bg-eng="units" data-bg-data="gen-units" data-bg-opt="mode=gen;h=h03;seed=3">JS;</div></section>
+  <section data-bg-title="κενό"><div data-bg-eng="units" data-bg-data="den-yparxei">JS;</div></section>
+</div>
+</div>
+</body></html>

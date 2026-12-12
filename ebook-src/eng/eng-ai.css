@@ -1,0 +1,34 @@
+/* eng-ai.css · .bg-ai-* */
+.bg-lab .bg-ai-stages{display:flex;flex-wrap:wrap;gap:.3rem;padding:0;margin:.2rem 0 .6rem;list-style:none;counter-reset:bgai}
+.bg-lab .bg-ai-stages li{counter-increment:bgai;border:1px solid #d1d5db;border-radius:14px;padding:.15rem .7rem;font-size:.9rem;color:#9ca3af}
+.bg-lab .bg-ai-stages li:before{content:counter(bgai) " "}
+.bg-lab .bg-ai-stages li.bg-ai-past{color:#065f46;border-color:#059669}
+.bg-lab .bg-ai-stages li.bg-ai-past:before{content:"✔ "}
+.bg-lab .bg-ai-stages li.bg-ai-cur{background:#7a2e4f;border-color:#7a2e4f;color:#fff;font-weight:700}
+.bg-lab .bg-ai-folder{display:flex;flex-wrap:wrap;gap:.4rem;min-height:4rem;border:2px dashed #9ca3af;border-radius:8px;padding:.4rem;margin:.4rem 0;background:#f9fafb}
+.bg-lab .bg-ai-card{padding:2px;border:3px solid #d1d5db;border-radius:8px;background:#fff;cursor:pointer;line-height:0}
+.bg-lab .bg-ai-card.bg-on{border-color:#7a2e4f;outline:3px solid #f0abfc}
+.bg-lab .bg-ai-card.bg-ai-ok{border-color:#059669}
+.bg-lab .bg-ai-card.bg-ai-no{border-color:#dc2626;border-style:dashed}
+.bg-lab .bg-ai-bins{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0}
+.bg-lab .bg-ai-bin{flex:1 1 200px;min-height:6rem;border:3px solid #1F4E79;border-radius:10px;background:#fff;padding:.3rem;cursor:pointer}
+.bg-lab .bg-ai-bin:focus{outline:3px solid #7a2e4f}
+.bg-lab .bg-ai-static{cursor:default}
+.bg-lab .bg-ai-binname{font-weight:700;text-align:center;border-bottom:1px solid #e5e7eb;margin-bottom:.3rem}
+.bg-lab .bg-ai-binbody{display:flex;flex-wrap:wrap;gap:.2rem;align-items:center}
+.bg-lab .bg-ai-thumb{padding:0;border:1px solid #d1d5db;border-radius:4px;background:#fff;cursor:pointer;line-height:0}
+.bg-lab .bg-ai-cnt{width:100%;font-size:.85rem;color:#374151}
+.bg-lab .bg-ai-total{font-weight:700;color:#7a2e4f}
+.bg-lab .bg-ai-train{margin:1rem 0}
+.bg-lab .bg-ai-btrack{display:inline-block;width:100%;height:1rem;background:#e5e7eb;border-radius:8px;overflow:hidden;vertical-align:middle}
+.bg-lab .bg-ai-bfill{display:block;height:100%;transition:width .15s linear}
+.bg-lab .bg-ai-out{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin:.5rem 0}
+.bg-lab .bg-ai-out .bg-fb{flex:1 1 100%}
+.bg-lab .bg-ai-big{line-height:0}
+.bg-lab .bg-ai-bars{flex:1 1 260px}
+.bg-lab .bg-ai-bar{display:flex;align-items:center;gap:.4rem;margin:.25rem 0}
+.bg-lab .bg-ai-bname{flex:0 0 9.5rem;font-size:.9rem}
+.bg-lab .bg-ai-bar .bg-ai-btrack{flex:1 1 auto;width:auto}
+.bg-lab .bg-ai-bpc{flex:0 0 3rem;text-align:right;font-weight:700}
+.bg-lab .bg-ai-best .bg-ai-bname{font-weight:700}
+.bg-lab .bg-ai-tbl td{vertical-align:middle;line-height:1.2}

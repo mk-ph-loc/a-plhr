@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Γεννήτρια prompts · __TITLE__</title>
+<style>
+__CSS__</style></head><body>
+<h1>Γεννήτρια prompts και περιεχομένου</h1>
+<p><a href="enotites-eclass.html">← Ενότητες eClass</a></p>
+<div class="card">
+<h3>1. Θέμα</h3>
+<label>Ενότητα<select id="unit"></select></label>
+<label>Θέμα<input type="text" id="topic"></label>
+<label>Στόχοι / τι να καλύψει<textarea id="goals"></textarea></label>
+<div class="row"><label>Σελίδες βιβλίου (αν υπάρχουν)<input type="text" id="pages"></label><label>Κωδικός αρχείου (π.χ. h05)<input type="text" id="tag"></label></div>
+<h3>2. Τι θέλω</h3>
+<label>Είδος<select id="kind"></select></label>
+<div class="row"><label>Έκταση / διάρκεια<input type="text" id="size"></label><label>Επίπεδο<select id="level"></select></label></div>
+<div class="row"><label>Ύφος<select id="style"></select></label><label>Κοινό<input type="text" id="audience"></label></div>
+<h3>3. Να περιέχει</h3><div class="checks" id="extras"></div>
+<label>Εργαλείο (μόνο για προσομοίωση)<select id="tool"></select></label>
+<label>Δικές μου οδηγίες<textarea id="notes" placeholder="π.χ. δώσε έμφαση στη διαφορά bit και Byte"></textarea></label>
+</div>
+<div class="card">
+<h3>Prompt</h3><textarea id="out" style="min-height:280px"></textarea>
+<button id="copy">Αντιγραφή prompt</button>
+<h3>Πού το φτιάχνω</h3><p id="where"></p>
+<h3>Όνομα αρχείου</h3><p><code id="fname"></code> <button class="alt" id="copyname">Αντιγραφή ονόματος</button></p>
+<h3>Πού μπαίνει στο eClass</h3><p id="dest"></p>
+</div>
+<script>
+__JS__</script></body></html>

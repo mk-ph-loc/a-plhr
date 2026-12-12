@@ -1,0 +1,17 @@
+/* eng-match.css · .bg-match-* */
+.bg-lab .bg-match-cols{display:flex;gap:1.2rem;flex-wrap:wrap}
+.bg-lab .bg-match-col{flex:1 1 220px;display:flex;flex-direction:column}
+.bg-lab .bg-match-item{text-align:left}
+.bg-lab .bg-match-done{background:#ecfdf5!important;border-color:#059669!important;color:#065f46!important}
+.bg-lab button.bg-match-done:before,.bg-lab li.bg-match-done:before{content:"✔ "}
+.bg-lab .bg-match-bad{background:#fef2f2!important;border-color:#dc2626!important;border-style:dashed!important;color:#991b1b!important}
+.bg-lab button.bg-match-bad:before,.bg-lab li.bg-match-bad:before{content:"✘ "}
+.bg-lab .bg-match-clock{font-size:1.1rem;font-weight:700;color:#7a2e4f;min-height:1.4rem}
+.bg-lab .bg-match-pool{min-height:3rem;border:2px dashed #d1d5db;border-radius:8px;padding:.4rem;margin:.4rem 0}
+.bg-lab .bg-match-bins{display:flex;flex-wrap:wrap;gap:.6rem}
+.bg-lab .bg-match-bin{flex:1 1 180px;min-height:7rem;border:2px solid #1F4E79;border-radius:10px;background:#f8fafc;padding:.3rem;cursor:pointer}
+.bg-lab .bg-match-bin:focus{outline:3px solid #7a2e4f}
+.bg-lab .bg-match-binname{font-weight:700;color:#1F4E79;text-align:center;border-bottom:1px solid #cbd5e1;margin-bottom:.3rem}
+.bg-lab .bg-match-card{font-size:.95rem}
+.bg-lab .bg-match-order li{margin:.3rem 0;padding:.2rem .4rem;border-radius:6px;border:1px solid transparent}
+.bg-lab .bg-match-otext{display:inline-block;min-width:12rem}

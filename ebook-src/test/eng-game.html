@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="el"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Δοκιμή μηχανής game</title>
+<link rel="stylesheet" href="../core/bg-ebook.css"><link rel="stylesheet" href="../eng/eng-game.css">
+<script src="../core/bg-core.js"></script>
+<script src="../eng/eng-game.js"></script>
+<script>
+BG.data("meta", {"units": {"1": {"title": "Ψηφιακός Κόσμος"}, "2": {"title": "Δίκτυα Υπολογιστών"}}, "hours": {"h03": {"unit": 1}, "h06": {"unit": 2}}});
+BG.data("bank", {"items": [{"id": "T-1", "h": "h03", "src": "FT", "t": "tf", "q": "Σωστό ή Λάθος; 1 MBps = 8 Mbps.", "a": true, "p": "12–14"}, {"id": "T-2", "h": "h06", "src": "FT", "t": "mc", "q": "Σε ποια υποδοχή μπαίνει το UTP;", "opts": ["USB", "HDMI", "RJ45", "VGA"], "a": 2, "p": "22–28"}, {"id": "T-3", "h": "h03", "src": "FT", "t": "fill", "q": "80 Mbps = ___ MBps", "a": 10, "p": "12–14"}]});
+</script>
+<script src="../core/bg-start.js"></script>
+</head><body>
+<div class="bg-lab">
+<h1>Δοκιμή μηχανής game</h1>
+<div class="bg-tabsrc">
+  <section data-bg-title="ομάδες"><div data-bg-eng="game" data-bg-data="bank" data-bg-opt="seed=1">JS;</div></section>
+  <section data-bg-title="κάρτες"><div data-bg-eng="game" data-bg-data="bank" data-bg-opt="mode=kartes;seed=2">JS;</div></section>
+  <section data-bg-title="κενό"><div data-bg-eng="game" data-bg-data="den-yparxei">JS;</div></section>
+</div>
+</div>
+</body></html>
