@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+<rect width="720" height="300" fill="#fff"/>
+<text x="360" y="26" font-size="20" font-weight="bold" fill="#1F4E79" text-anchor="middle">Φάκελοι και αρχεία σε σχήμα δέντρου</text>
+<rect x="30" y="44" width="200" height="38" rx="8" fill="#FFF2CC" stroke="#BF9000" stroke-width="2.5"/><text x="42" y="70" font-size="18" font-weight="bold" fill="#1F1F1F">📁 Σχολείο</text>
+<path d="M50 82 V140 H70" fill="none" stroke="#7F7F7F" stroke-width="2.5"/><rect x="70" y="121" width="200" height="38" rx="8" fill="#FFF2CC" stroke="#BF9000" stroke-width="2.5"/><text x="82" y="147" font-size="18" font-weight="bold" fill="#1F1F1F">Μαθηματικά</text>
+<path d="M50 82 V220 H70" fill="none" stroke="#7F7F7F" stroke-width="2.5"/><rect x="70" y="201" width="200" height="38" rx="8" fill="#FFF2CC" stroke="#BF9000" stroke-width="2.5"/><text x="82" y="227" font-size="18" font-weight="bold" fill="#1F1F1F">Πληροφορική</text>
+<path d="M90 159 V159 H330" fill="none" stroke="#7F7F7F" stroke-width="2.5"/>
+<rect x="330" y="124" width="150" height="34" rx="6" fill="#DEEBF7" stroke="#2E75B6" stroke-width="2"/><text x="342" y="147" font-size="17" fill="#1F1F1F">κλάσματα.docx</text>
+<path d="M270 140 V140 H330" fill="none" stroke="#7F7F7F" stroke-width="2.5"/>
+<rect x="500" y="124" width="150" height="34" rx="6" fill="#DEEBF7" stroke="#2E75B6" stroke-width="2"/><text x="512" y="147" font-size="17" fill="#1F1F1F">γεωμετρία.pdf</text>
+<rect x="330" y="204" width="150" height="34" rx="6" fill="#E2F0D9" stroke="#548235" stroke-width="2"/><text x="342" y="227" font-size="17" fill="#1F1F1F">παιχνίδι.sb3</text>
+<rect x="500" y="204" width="150" height="34" rx="6" fill="#E2F0D9" stroke="#548235" stroke-width="2"/><text x="512" y="227" font-size="17" fill="#1F1F1F">εργασία.odt</text>
+<path d="M270 140 H330 M270 220 H330" stroke="#7F7F7F" stroke-width="2.5"/>
+<text x="360" y="276" font-size="17" fill="#C55A11" text-anchor="middle" font-weight="bold">Σχολείο / Μαθηματικά / γεωμετρία.pdf</text>
+<text x="360" y="295" font-size="14" fill="#595959" text-anchor="middle">διαδρομή του αρχείου: φάκελοι χωρισμένοι με /</text>
+</svg>
