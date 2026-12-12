@@ -1088,6 +1088,271 @@
   answer: 3B
   rubric: 59 = 3 · 16 + 11 → 3B (το 16 χωράει 3 φορές, 3 · 16 = 48, περισσεύουν 11 = B).
 
+# ── Ενότητα 1 · Ώρα 6 ─────────────────────────────
+- id: A-E1-H06-Q01
+  type: fill
+  difficulty: 1
+  source: FT
+  sheet: h06-ft Δ1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: ASCII, Unicode, byte, bit, 1000, 256.'
+  items:
+  - text: Ο κώδικας ___ δίνει σε κάθε χαρακτήρα έναν αριθμό.
+    answer: ASCII
+  - text: Το ___ έχει κωδικούς για τα γράμματα όλων των γλωσσών.
+    answer: Unicode
+  - text: Τα 8 bits ονομάζονται ένα ___.
+    answer: byte
+  - text: Το 1 KB είναι ___ bytes.
+    answer: '1000'
+- id: A-E1-H06-Q02
+  type: tf
+  difficulty: 1
+  source: FT
+  sheet: h06-ft Δ2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Ο κώδικας ASCII δίνει σε κάθε χαρακτήρα έναν αριθμό.
+    answer: true
+  - text: Ένα byte έχει 4 bits.
+    answer: false
+  - text: Το Unicode περιέχει και ελληνικά γράμματα.
+    answer: true
+  - text: Το 1 MB είναι μικρότερο από το 1 KB.
+    answer: false
+- id: A-E1-H06-Q03
+  type: numeric
+  difficulty: 1
+  source: FT
+  sheet: h06-ft Δ3
+  stem: Βρες τον κωδικό ή τον αριθμό που λείπει (A = 65).
+  items:
+  - text: Ο κωδικός ASCII του γράμματος C είναι
+    answer: 67
+  - text: Ο κωδικός ASCII του γράμματος E είναι
+    answer: 69
+  - text: Τα 3 bytes έχουν bits
+    answer: 24
+  - text: Τα 2 KB έχουν bytes
+    answer: 2000
+- id: A-E1-H06-Q04
+  type: mc
+  difficulty: 1
+  source: FT
+  sheet: h06-ft Δ4
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Πόσα bits έχει ένα byte;
+    options:
+    - '4'
+    - '8'
+    - '16'
+    - '1000'
+    answer: B
+  - text: Ποιο σχήμα κωδικοποίησης έχει κωδικούς για τα ελληνικά γράμματα;
+    options:
+    - ASCII των 7 bits
+    - Unicode
+    - Μορς
+    - bin()
+    answer: B
+  - text: Πόσα bytes έχει 1 KB (στρογγυλά);
+    options:
+    - '8'
+    - '100'
+    - '1000'
+    - 1 εκατομμύριο
+    answer: C
+  - text: Ποια λέξη γράφεται με τους κωδικούς 72 73 (A = 65);
+    options:
+    - HI
+    - IH
+    - AB
+    - HA
+    answer: A
+- id: A-E1-H06-Q05
+  type: steps
+  difficulty: 2
+  source: FT
+  sheet: h06-ft Δ5
+  stem: Αποκωδικοποίησε το μήνυμα 68 79 71 με τον πίνακα ASCII (Σχήμα 1). Γράψε το γράμμα για κάθε κωδικό.
+  answer: DOG
+  rubric: '68 → D, 79 → O, 71 → G: DOG (από τον κωδικό του A = 65: 68 = 65 + 3 → D).'
+- id: A-E1-H06-Q06
+  type: numeric
+  difficulty: 2
+  source: FT
+  sheet: h06-ft Για τους γρήγορους
+  stem: Πόσα bits έχουν τα 2 bytes;
+  answer: 16
+  quiz: false
+- id: A-E1-H06-Q11
+  type: fill
+  difficulty: 1
+  source: FS
+  sheet: h06-fs 1
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: ASCII, Unicode, byte, bit, 1000, 256.'
+  items:
+  - text: Με 8 bits αναπαριστούμε ___ διαφορετικά σύμβολα.
+    answer: '256'
+  - text: Ο κώδικας ___ δίνει στο γράμμα A τον αριθμό 65.
+    answer: ASCII
+  - text: Η μικρότερη μονάδα πληροφορίας είναι το ___.
+    answer: bit
+  - text: Το ___ χρησιμοποιεί και τα emoji.
+    answer: Unicode
+- id: A-E1-H06-Q12
+  type: tf
+  difficulty: 1
+  source: FS
+  sheet: h06-fs 2
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Ένας χαρακτήρας ASCII χρειάζεται 1 byte στη μνήμη.
+    answer: true
+  - text: Το 1 GB είναι μικρότερο από το 1 MB.
+    answer: false
+  - text: Ο κωδικός του γράμματος B στον ASCII είναι 66.
+    answer: true
+  - text: Ο κώδικας Μορς χρησιμοποιεί τελείες και παύλες.
+    answer: true
+- id: A-E1-H06-Q13
+  type: mc
+  difficulty: 1
+  source: FS
+  sheet: h06-fs 3
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Πόσα σύμβολα αναπαριστά ο ASCII των 7 bits;
+    options:
+    - '64'
+    - '128'
+    - '256'
+    - '1000'
+    answer: B
+  - text: Πόσα KB έχει 1 MB (στρογγυλά);
+    options:
+    - '8'
+    - '100'
+    - '1000'
+    - '1024000'
+    answer: C
+  - text: Ποιος αριθμός είναι ο κωδικός του κενού;
+    options:
+    - '0'
+    - '32'
+    - '48'
+    - '65'
+    answer: B
+- id: A-E1-H06-Q14
+  type: numeric
+  difficulty: 1
+  source: FS
+  sheet: h06-fs 4
+  stem: Βρες τον κωδικό ή τον αριθμό που λείπει (A = 65).
+  items:
+  - text: Ο κωδικός ASCII του γράμματος F είναι
+    answer: 70
+  - text: Ο κωδικός ASCII του γράμματος Z είναι
+    answer: 90
+  - text: Τα 4 bytes έχουν bits
+    answer: 32
+  - text: Τα 3 MB έχουν KB
+    answer: 3000
+- id: A-E1-H06-Q15
+  type: steps
+  difficulty: 2
+  source: FS
+  sheet: h06-fs 5
+  stem: Αποκωδικοποίησε το μήνυμα 77 79 85 83 69 με τον πίνακα ASCII (Σχήμα 1). Γράψε το γράμμα για κάθε κωδικό.
+  answer: MOUSE
+  rubric: '77 → M, 79 → O, 85 → U, 83 → S, 69 → E: MOUSE.'
+- id: A-E1-H06-Q16
+  type: numeric
+  difficulty: 2
+  source: FS
+  sheet: h06-fs Για τους γρήγορους
+  stem: Πόσα bytes έχουν τα 16 bits;
+  answer: 2
+- id: A-E1-H06-Q21
+  type: tf
+  difficulty: 1
+  source: FA
+  sheet: h06-fa 1
+  points: 2
+  practice:
+  - A-E1-H06-Q02
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Ο κώδικας ASCII δίνει σε κάθε χαρακτήρα έναν αριθμό.
+    answer: true
+  - text: Το 1 byte έχει 16 bits.
+    answer: false
+  - text: Το 1 MB είναι 1000 φορές μεγαλύτερο από το 1 KB.
+    answer: true
+- id: A-E1-H06-Q22
+  type: fill
+  difficulty: 1
+  source: FA
+  sheet: h06-fa 2
+  points: 2
+  practice:
+  - A-E1-H06-Q01
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: ASCII, Unicode, byte, bit, 1000, 256.'
+  items:
+  - text: Το ___ έχει κωδικούς για τα γράμματα όλων των γλωσσών.
+    answer: Unicode
+  - text: Τα 8 bits ονομάζονται ένα ___.
+    answer: byte
+- id: A-E1-H06-Q23
+  type: mc
+  difficulty: 1
+  source: FA
+  sheet: h06-fa 3
+  points: 2
+  practice:
+  - A-E1-H06-Q04
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Πόσα bits έχουν 2 bytes;
+    options:
+    - '2'
+    - '8'
+    - '16'
+    - '1000'
+    answer: C
+  - text: Ποια λέξη γράφεται με τους κωδικούς 66 65 (A = 65);
+    options:
+    - AB
+    - BA
+    - BB
+    - AA
+    answer: B
+- id: A-E1-H06-Q24
+  type: numeric
+  difficulty: 1
+  source: FA
+  sheet: h06-fa 4
+  points: 2
+  practice:
+  - A-E1-H06-Q03
+  stem: Βρες τον κωδικό ή τον αριθμό που λείπει (A = 65).
+  items:
+  - text: Ο κωδικός ASCII του γράμματος D είναι
+    answer: 68
+  - text: Τα 5 bytes έχουν bits
+    answer: 40
+- id: A-E1-H06-Q25
+  type: steps
+  difficulty: 2
+  source: FA
+  sheet: h06-fa 5
+  points: 2
+  practice:
+  - A-E1-H06-Q05
+  stem: Αποκωδικοποίησε το μήνυμα 67 65 84 με τον πίνακα ASCII (Σχήμα 1). Γράψε το γράμμα για κάθε κωδικό.
+  answer: CAT
+  rubric: '67 → C, 65 → A, 84 → T: CAT.'
+
 # ── Ενότητα 1 · Ώρα 1 ─────────────────────────────
 - id: A-E1-H01-Q01
   type: practical

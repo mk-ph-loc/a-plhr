@@ -1,0 +1,24 @@
+file: h06-xarakthres-byte.html
+hour: h06
+tabs:
+- syn
+- steps
+- title: Πίνακας ASCII
+  eng: ascii
+  opt: tab=pinakas
+- title: Γράψε μια λέξη
+  eng: ascii
+  opt: tab=kodikopoiisi
+- title: Αποκωδικοποίηση
+  eng: ascii
+  opt: tab=apokodikopoiisi;seed=4
+- title: Πολλαπλάσια Byte
+  eng: units
+  data: gen-units-h06
+  opt: mode=bytes;h=h02;seed=6
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h06
+- quiz
+- lab
