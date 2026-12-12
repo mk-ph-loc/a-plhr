@@ -21,6 +21,7 @@ for d in interactives/*/; do n=$(basename "$d"); python3 build/ebook.py "$d" "$n
 python3 build/sheets.py                       # αρχεία Calc (.ods/.xlsx) από τα hNN-calc.yaml, με επαλήθευση τιμών μέσω LibreOffice
 python3 build/h5p.py --all                    # H5P (hNN-h5p.yaml με slides: → dist/h5p/hNN-h5p-<όνομα>.h5p· χωρίς αρχεία: παραλείπεται)
 python3 build/decks.py                        # αρχεία Impress (.odp/.pptx) από τα hNN-imp.yaml, με επαλήθευση round-trip μέσω LibreOffice
+python3 build/make_desc.py                      # Περιγραφή και Περίγραμμα eClass από το course.yaml
 if [ -z "$PDF" ]; then python3 build/eclass_units.py; else echo "  (eclass_units.py παραλείπεται χωρίς PDF)"; fi
 python3 build/check.py --dist                 # αρχεία Calc/Impress στο dist + ΚΑΜΙΑ διαρροή (-k-, ΦΑ, τεστ…) στα zip Εγγράφων
 python3 build/package.py

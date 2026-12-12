@@ -6,7 +6,7 @@
 ## 1. Ενότητα ανά ώρα
 - Κάθε διδακτική ώρα = **μία ενότητα** στο eClass. Δεν υπάρχει μαζική εισαγωγή ενοτήτων.
 - Πηγή: `hNN-eclass.yaml` (title, tags, goals, schema, lab, gif· προαιρετικά pages, youtube) + `hNN-syn.md` (Θυμάμαι, λυμένο παράδειγμα).
-- `bash build/all.sh` (ή `build/eclass_units.py` μετά το `build.py`) → `dist/eclass/enotites-eclass.html`, `dist/eclass/gennitria-prompts.html`, `dist/eclass/media/hNN/`, `dist/eclass/eggrafa/hNN-eggrafa.zip`. Οι δύο σελίδες μένουν στον ίδιο φάκελο.
+- `bash build/all.sh` (ή `build/eclass_units.py` μετά το `build.py`) → `dist/eclass/enotites-eclass.html`, `dist/eclass/gennitria-prompts.html`, `dist/eclass/eclass-perigrafi.html` (Περιγραφή και Περίγραμμα, από `build/make_desc.py`), `dist/eclass/media/hNN/`, `dist/eclass/eggrafa/hNN-eggrafa.zip`. Οι δύο σελίδες μένουν στον ίδιο φάκελο.
 - Τίτλος: `NN. Τίτλος` (NN = ώρα· ώρες ασφαλείας `E1. …`). Ετικέτες: 5-7, η τελευταία «Ενότητα Χ». Επικολλώνται μαζικά, χωρισμένες με κόμμα.
 - Περιγραφή (σταθερή σειρά): Σήμερα θα μάθω, Θυμάμαι, Σχήμα, GIF, Λυμένο παράδειγμα, βοηθητική εικόνα, infographic, βίντεο, προσομοίωση, YouTube, Στο εργαστήριο, πλαίσια εργαλείων, φυλλάδια και άλλα έγγραφα, σελίδες βιβλίου (μόνο αν υπάρχουν σελίδες και `pages_label`).
 - Στον επεξεργαστή της ενότητας: κουμπί **<>** (κώδικας) → επικόλληση HTML → αποθήκευση.
