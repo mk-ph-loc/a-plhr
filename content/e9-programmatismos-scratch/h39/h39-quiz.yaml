@@ -1,0 +1,18 @@
+# Quiz Ώρας 39: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h39/h39-quiz.yaml
+code: h39-quiz
+title: 'Ώρα 39 · Η έννοια της μεταβλητής: το σπιράλ'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 39
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H39-Q21
+  - A-E9-H39-Q22
+  - A-E9-H39-Q23
+  - A-E9-H39-Q25
+  extra:
+  - A-E9-H39-Q11
+  - A-E9-H39-Q12
+  - A-E9-H39-Q13
+  - A-E9-H39-Q15
