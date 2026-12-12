@@ -2450,6 +2450,981 @@
   answer: Φωτογραφίες/Εκδρομή/βουνό.jpg
   rubric: Φωτογραφίες/Εκδρομή/βουνό.jpg (οι φάκελοι με τη σειρά, μετά το αρχείο).
 
+# ── Ενότητα 4 · Ώρα Ε1 (ώρα επανάληψης Ενοτήτων 1-4: τεστ Q31-Q50, διαγώνισμα Q71-Q90, αυτοέλεγχος Q51+) ──
+- id: A-E1-HE1-Q31
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 1
+  points: 2
+  practice:
+  - A-E1-H02-Q02
+  - A-E1-H02-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Ο αριθμός 18 (ο βαθμός στα Μαθηματικά) είναι δεδομένο.
+    answer: true
+  - text: Ο κύκλος επεξεργασίας ξεκινά από την έξοδο.
+    answer: false
+- id: A-E1-HE1-Q41
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 1
+  points: 2
+  practice:
+  - A-E1-H02-Q02
+  - A-E1-H02-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Η πρόταση «Σήμερα χρειάζεται ομπρέλα» είναι δεδομένο.
+    answer: false
+  - text: Η θερμοκρασία 25 °C είναι δεδομένο.
+    answer: true
+- id: A-E1-HE1-Q32
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 2
+  points: 2
+  practice:
+  - A-E1-H03-Q04
+  - A-E1-H03-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Τι τιμές παίρνει ένα bit;
+    options:
+    - 0 ή 1
+    - 1 έως 10
+    - 0 έως 9
+    - Όλους τους αριθμούς
+    answer: A
+  - text: Πόσους συνδυασμούς δίνουν 3 bits;
+    options:
+    - '3'
+    - '6'
+    - '9'
+    - '8'
+    answer: D
+- id: A-E1-HE1-Q42
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 2
+  points: 2
+  practice:
+  - A-E1-H03-Q04
+  - A-E1-H03-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Ποια συσκευή είναι ψηφιακή;
+    options:
+    - ρολόι με δείκτες
+    - θερμόμετρο υδραργύρου
+    - ζυγαριά με οθόνη αριθμών
+    - ταχύμετρο με βελόνα
+    answer: C
+  - text: Πόσους συνδυασμούς δίνουν 2 bits;
+    options:
+    - '2'
+    - '4'
+    - '8'
+    - '16'
+    answer: B
+- id: A-E1-HE1-Q33
+  type: numeric
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 3
+  points: 2
+  practice:
+  - A-E1-H04-Q03
+  - A-E1-H04-Q14
+  stem: Μετάτρεψε τους δυαδικούς αριθμούς σε δεκαδικούς.
+  rubric: Ο βαθμός μοιράζεται ισόποσα στις απαντήσεις.
+  items:
+  - text: Ο δυαδικός 111 είναι ο δεκαδικός
+    answer: 7
+  - text: Ο δυαδικός 10010 είναι ο δεκαδικός
+    answer: 18
+- id: A-E1-HE1-Q43
+  type: numeric
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 3
+  points: 2
+  practice:
+  - A-E1-H04-Q03
+  - A-E1-H04-Q14
+  stem: Μετάτρεψε τους δυαδικούς αριθμούς σε δεκαδικούς.
+  rubric: Ο βαθμός μοιράζεται ισόποσα στις απαντήσεις.
+  items:
+  - text: Ο δυαδικός 1011 είναι ο δεκαδικός
+    answer: 11
+  - text: Ο δυαδικός 11001 είναι ο δεκαδικός
+    answer: 25
+- id: A-E1-HE1-Q34
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 4
+  points: 2
+  practice:
+  - A-E1-H05-Q02
+  - A-E1-H05-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Το δεκαεξαδικό σύστημα έχει 16 ψηφία.
+    answer: true
+  - text: Στο δεκαεξαδικό σύστημα το γράμμα D είναι ο αριθμός 14.
+    answer: false
+- id: A-E1-HE1-Q44
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 4
+  points: 2
+  practice:
+  - A-E1-H05-Q02
+  - A-E1-H05-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Το πρόθεμα 0b δείχνει δεκαεξαδικό αριθμό.
+    answer: false
+  - text: Στο δεκαεξαδικό σύστημα το γράμμα E είναι ο αριθμός 14.
+    answer: true
+- id: A-E1-HE1-Q35
+  type: numeric
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 5
+  points: 2
+  practice:
+  - A-E1-H06-Q03
+  - A-E1-H06-Q14
+  stem: Βρες τον κωδικό ή τον αριθμό που λείπει (A = 65).
+  rubric: Ο βαθμός μοιράζεται ισόποσα στις απαντήσεις.
+  items:
+  - text: Ο κωδικός ASCII του γράμματος G είναι
+    answer: 71
+  - text: Τα 6 bytes έχουν bits
+    answer: 48
+- id: A-E1-HE1-Q45
+  type: numeric
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 5
+  points: 2
+  practice:
+  - A-E1-H06-Q03
+  - A-E1-H06-Q14
+  stem: Βρες τον κωδικό ή τον αριθμό που λείπει (A = 65).
+  rubric: Ο βαθμός μοιράζεται ισόποσα στις απαντήσεις.
+  items:
+  - text: Ο κωδικός ASCII του γράμματος H είναι
+    answer: 72
+  - text: Τα 7 bytes έχουν bits
+    answer: 56
+- id: A-E2-HE1-Q36
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 6
+  points: 2
+  practice:
+  - A-E2-H07-Q03
+  - A-E2-H07-Q14
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - Σαρωτής
+    - είσοδος
+  - - Ηχεία
+    - έξοδος
+  - - Οθόνη αφής
+    - είσοδος-έξοδος
+  options:
+  - είσοδος
+  - έξοδος
+  - είσοδος-έξοδος
+  left_label: Συσκευή
+- id: A-E2-HE1-Q46
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 6
+  points: 2
+  practice:
+  - A-E2-H07-Q03
+  - A-E2-H07-Q14
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - Tablet με οθόνη αφής
+    - είσοδος-έξοδος
+  - - Μικρόφωνο
+    - είσοδος
+  - - Εκτυπωτής
+    - έξοδος
+  options:
+  - είσοδος
+  - έξοδος
+  - είσοδος-έξοδος
+  left_label: Συσκευή
+- id: A-E3-HE1-Q37
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 7
+  points: 2
+  practice:
+  - A-E3-H08-Q01
+  - A-E3-H08-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: μητρική πλακέτα, ΚΜΕ, RAM, ROM, τροφοδοτικό, κάρτα γραφικών.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Η ___ επεξεργάζεται τα δεδομένα· είναι ο «εγκέφαλος» του υπολογιστή.
+    answer: ΚΜΕ
+  - text: Η ___ έχει μόνιμα το BIOS.
+    answer: ROM
+- id: A-E3-HE1-Q47
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 7
+  points: 2
+  practice:
+  - A-E3-H08-Q01
+  - A-E3-H08-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: μητρική πλακέτα, ΚΜΕ, RAM, ROM, τροφοδοτικό, κάρτα γραφικών.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Το ___ δίνει ρεύμα σε όλα τα εξαρτήματα.
+    answer: τροφοδοτικό
+  - text: Η ___ κρατά προσωρινά τα δεδομένα που επεξεργάζεται η ΚΜΕ.
+    answer: RAM
+- id: A-E4-HE1-Q38
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 8
+  points: 2
+  practice:
+  - A-E4-H09-Q02
+  - A-E4-H09-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Το λογισμικό είναι ένα σύνολο προγραμμάτων.
+    answer: true
+  - text: Ο φυλλομετρητής (browser) είναι λογισμικό συστήματος.
+    answer: false
+- id: A-E4-HE1-Q48
+  type: tf
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 8
+  points: 2
+  practice:
+  - A-E4-H09-Q02
+  - A-E4-H09-Q12
+  stem: Σωστό ή Λάθος;
+  rubric: Ο βαθμός της ερώτησης μοιράζεται ισόποσα στις προτάσεις.
+  items:
+  - text: Το Linux είναι λογισμικό εφαρμογών.
+    answer: false
+  - text: Το Scratch είναι λογισμικό εφαρμογών.
+    answer: true
+- id: A-E4-HE1-Q39
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 9
+  points: 2
+  practice:
+  - A-E4-H10-Q03
+  - A-E4-H10-Q14
+  stem: Τι τύπος αρχείου είναι; Αντιστοίχισε κάθε επέκταση.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - .odt
+    - κείμενο
+  - - .png
+    - εικόνα
+  - - .mp3
+    - ήχος
+  options:
+  - κείμενο
+  - εικόνα
+  - ήχος
+  left_label: Επέκταση
+- id: A-E4-HE1-Q49
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 9
+  points: 2
+  practice:
+  - A-E4-H10-Q03
+  - A-E4-H10-Q14
+  stem: Τι τύπος αρχείου είναι; Αντιστοίχισε κάθε επέκταση.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - .mp3
+    - ήχος
+  - - .jpg
+    - εικόνα
+  - - .txt
+    - κείμενο
+  options:
+  - κείμενο
+  - εικόνα
+  - ήχος
+  left_label: Επέκταση
+- id: A-E1-HE1-Q40
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 10
+  points: 2
+  practice:
+  - A-E1-H04-Q05
+  - A-E1-H04-Q15
+  stem: Γράψε τον αριθμό 21 στο δυαδικό. Ανάλυσέ τον σε άθροισμα από 16, 8, 4, 2, 1.
+  rubric: '21 = 16 + 4 + 1 → 10101: μισός βαθμός η ανάλυση και μισός ο δυαδικός.'
+  answer: '10101'
+- id: A-E1-HE1-Q50
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 10
+  points: 2
+  practice:
+  - A-E1-H04-Q05
+  - A-E1-H04-Q15
+  stem: Γράψε τον αριθμό 19 στο δυαδικό. Ανάλυσέ τον σε άθροισμα από 16, 8, 4, 2, 1.
+  rubric: '19 = 16 + 2 + 1 → 10011: μισός βαθμός η ανάλυση και μισός ο δυαδικός.'
+  answer: '10011'
+- id: A-E1-HE1-Q71
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 11
+  points: 5
+  practice:
+  - A-E1-H02-Q01
+  - A-E1-H02-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: δεδομένα, πληροφορία, επεξεργασία, είσοδο, έξοδο.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Ο υπολογισμός του μέσου όρου των βαθμών είναι μια ___ των δεδομένων.
+    answer: επεξεργασία
+  - text: Η σημασία που δίνουμε στα δεδομένα λέγεται ___.
+    answer: πληροφορία
+  - text: Τα δεδομένα μπαίνουν στον υπολογιστή από την ___.
+    answer: είσοδο
+  - text: Το αποτέλεσμα που δείχνει η οθόνη βγαίνει από την ___.
+    answer: έξοδο
+- id: A-E1-HE1-Q81
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 11
+  points: 5
+  practice:
+  - A-E1-H02-Q01
+  - A-E1-H02-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: δεδομένα, πληροφορία, επεξεργασία, είσοδο, έξοδο.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά. Δεκτός κάθε τύπος της λέξης.
+  items:
+  - text: Τα αποτελέσματα εμφανίζονται στην ___.
+    answer: έξοδο
+  - text: Η ταχύτητα του ανέμου (12 km/h) είναι ___.
+    answer: δεδομένο
+  - text: Το «πρέπει να ποτίσουμε» είναι ___.
+    answer: πληροφορία
+  - text: Ο υπολογιστής κάνει τις πράξεις στη φάση της ___.
+    answer: επεξεργασίας
+- id: A-E1-HE1-Q72
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 12
+  points: 5
+  practice:
+  - A-E1-H03-Q05
+  - A-E1-H03-Q15
+  stem: Έχουμε 6 παίκτες μιας ομάδας. Πόσα bits χρειάζονται για να ξεχωρίσουμε τον καθένα; Γράψε πόσους συνδυασμούς δίνουν 2 bits και 3 bits.
+  rubric: 2 bits → 4 συνδυασμοί (δεν φτάνουν) · 3 bits → 8 συνδυασμοί (φτάνουν) · άρα 3 bits. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: 3
+- id: A-E1-HE1-Q82
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 12
+  points: 5
+  practice:
+  - A-E1-H03-Q05
+  - A-E1-H03-Q15
+  stem: Έχουμε 5 κουμπιά με διαφορετική λειτουργία. Πόσα bits χρειάζονται για να ξεχωρίσουμε το καθένα; Γράψε πόσους συνδυασμούς δίνουν 2 bits και 3 bits.
+  rubric: 2 bits → 4 συνδυασμοί (δεν φτάνουν) · 3 bits → 8 συνδυασμοί (φτάνουν) · άρα 3 bits. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: 3
+- id: A-E1-HE1-Q73
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 13
+  points: 5
+  practice:
+  - A-E1-H04-Q04
+  - A-E1-H04-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Ποιος είναι ο δυαδικός του αριθμού 5;
+    options:
+    - '11'
+    - '110'
+    - '101'
+    - '100'
+    answer: C
+  - text: Ποιος δεκαδικός είναι ο δυαδικός 11;
+    options:
+    - '3'
+    - '2'
+    - '11'
+    - '1'
+    answer: A
+  - text: Ποιος από τους παρακάτω είναι δυαδικός αριθμός;
+    options:
+    - '1201'
+    - '2110'
+    - '3001'
+    - '1011'
+    answer: D
+- id: A-E1-HE1-Q83
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 13
+  points: 5
+  practice:
+  - A-E1-H04-Q04
+  - A-E1-H04-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Ποιος είναι ο δυαδικός του αριθμού 6;
+    options:
+    - '10'
+    - '110'
+    - '101'
+    - '111'
+    answer: B
+  - text: Ποιος δεκαδικός είναι ο δυαδικός 1000;
+    options:
+    - '4'
+    - '6'
+    - '8'
+    - '1000'
+    answer: C
+  - text: Ποιος από τους παρακάτω είναι δυαδικός αριθμός;
+    options:
+    - '1001'
+    - '1021'
+    - '2011'
+    - '3101'
+    answer: A
+- id: A-E1-HE1-Q74
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 14
+  points: 5
+  practice:
+  - A-E1-H05-Q01
+  - A-E1-H05-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: Thonny, κέλυφος, bin, hex, 0b, 0x.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Στο ___ του Thonny γράφουμε εκφράσεις.
+    answer: κέλυφος
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δυαδικό σύστημα.
+    answer: bin
+  - text: Ένας δυαδικός αριθμός γράφεται με πρόθεμα ___.
+    answer: 0b
+  - text: Η Python χρησιμοποιείται μέσα στο πρόγραμμα ___.
+    answer: Thonny
+- id: A-E1-HE1-Q84
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 14
+  points: 5
+  practice:
+  - A-E1-H05-Q01
+  - A-E1-H05-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: Thonny, κέλυφος, bin, hex, 0b, 0x.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Το πρόγραμμα ___ έχει το κέλυφος όπου γράφουμε εκφράσεις.
+    answer: Thonny
+  - text: Οι εκφράσεις γράφονται στο ___ του Thonny.
+    answer: κέλυφος
+  - text: Η εντολή ___ γράφει έναν αριθμό στο δεκαεξαδικό σύστημα.
+    answer: hex
+  - text: Ένας δεκαεξαδικός αριθμός γράφεται με πρόθεμα ___.
+    answer: 0x
+- id: A-E1-HE1-Q75
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 15
+  points: 5
+  practice:
+  - A-E1-H05-Q05
+  - A-E1-H05-Q15
+  stem: 'Γράψε τον αριθμό 107 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 107; Πόσο περισσεύει; (Βοήθεια: B = 11.)'
+  rubric: 107 = 6 · 16 + 11 → 6B (6 · 16 = 96, περισσεύουν 11 = B). Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: 6B
+- id: A-E1-HE1-Q85
+  type: steps
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 15
+  points: 5
+  practice:
+  - A-E1-H05-Q05
+  - A-E1-H05-Q15
+  stem: 'Γράψε τον αριθμό 125 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 125; Πόσο περισσεύει; (Βοήθεια: D = 13.)'
+  rubric: 125 = 7 · 16 + 13 → 7D (7 · 16 = 112, περισσεύουν 13 = D). Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: 7D
+- id: A-E1-HE1-Q76
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 16
+  points: 5
+  practice:
+  - A-E1-H06-Q01
+  - A-E1-H06-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: ASCII, Unicode, byte, bit, 1000, 256.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Ο κώδικας ___ δίνει στο γράμμα A τον αριθμό 65.
+    answer: ASCII
+  - text: Η μικρότερη μονάδα πληροφορίας είναι το ___.
+    answer: bit
+  - text: Το ___ έχει κωδικούς για τα γράμματα όλων των γλωσσών.
+    answer: Unicode
+  - text: Το 1 MB είναι ___ KB.
+    answer: '1000'
+- id: A-E1-HE1-Q86
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 16
+  points: 5
+  practice:
+  - A-E1-H06-Q01
+  - A-E1-H06-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: ASCII, Unicode, byte, bit, 1000, 256.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Το ___ περιλαμβάνει και τα emoji.
+    answer: Unicode
+  - text: Το 1 GB είναι ___ MB.
+    answer: '1000'
+  - text: Ένας χαρακτήρας ASCII χρειάζεται ένα ___ στη μνήμη.
+    answer: byte
+  - text: Με 8 bits αναπαριστούμε ___ διαφορετικά σύμβολα.
+    answer: '256'
+- id: A-E2-HE1-Q77
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 17
+  points: 5
+  practice:
+  - A-E2-H07-Q04
+  - A-E2-H07-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Ποια συσκευή είναι συσκευή εισόδου;
+    options:
+    - εκτυπωτής
+    - οθόνη
+    - σαρωτής
+    - ηχεία
+    answer: C
+  - text: Ποια μνήμη χάνει τα δεδομένα της όταν σβήσει ο υπολογιστής;
+    options:
+    - SSD
+    - RAM
+    - μνήμη USB
+    - σκληρός δίσκος
+    answer: B
+  - text: Ποιο είναι αποθηκευτικό μέσο;
+    options:
+    - μικρόφωνο
+    - ηχεία
+    - SSD
+    - οθόνη
+    answer: C
+- id: A-E2-HE1-Q87
+  type: mc
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 17
+  points: 5
+  practice:
+  - A-E2-H07-Q04
+  - A-E2-H07-Q13
+  stem: Σημείωσε τη σωστή απάντηση.
+  rubric: 'Ο βαθμός μοιράζεται ισόποσα στα υποερωτήματα· δύο σημειωμένες επιλογές στο ίδιο υποερώτημα: 0 γι’ αυτό.'
+  items:
+  - text: Ποια συσκευή είναι συσκευή εξόδου;
+    options:
+    - ποντίκι
+    - μικρόφωνο
+    - σαρωτής
+    - ηχεία
+    answer: D
+  - text: Ποια μνήμη κρατά τα δεδομένα όταν σβήσει ο υπολογιστής;
+    options:
+    - RAM
+    - πληκτρολόγιο
+    - ηχεία
+    - SSD
+    answer: D
+  - text: Ποιο είναι αποθηκευτικό μέσο;
+    options:
+    - ποντίκι
+    - σκληρός δίσκος
+    - σαρωτής
+    - εκτυπωτής
+    answer: B
+- id: A-E3-HE1-Q78
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 18
+  points: 5
+  practice:
+  - A-E3-H08-Q03
+  stem: Τι κάνει κάθε εξάρτημα; Αντιστοίχισε.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - ΚΜΕ
+    - επεξεργάζεται τα δεδομένα
+  - - Μητρική πλακέτα
+    - συνδέει όλα τα εξαρτήματα
+  - - Κάρτα γραφικών
+    - στέλνει την εικόνα στην οθόνη
+  options:
+  - συνδέει όλα τα εξαρτήματα
+  - επεξεργάζεται τα δεδομένα
+  - στέλνει την εικόνα στην οθόνη
+  left_label: Εξάρτημα
+- id: A-E3-HE1-Q88
+  type: match
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 18
+  points: 5
+  practice:
+  - A-E3-H08-Q03
+  stem: Τι κάνει κάθε εξάρτημα; Αντιστοίχισε.
+  rubric: '3 σωστές γραμμές: πλήρης βαθμός· 2 σωστές: τα 2/3· 1 σωστή: το 1/3.'
+  pairs:
+  - - Κάρτα ήχου
+    - δίνει ήχο στα ηχεία
+  - - RAM
+    - κρατά προσωρινά δεδομένα
+  - - Τροφοδοτικό
+    - δίνει ρεύμα στα εξαρτήματα
+  options:
+  - δίνει ρεύμα στα εξαρτήματα
+  - κρατά προσωρινά δεδομένα
+  - δίνει ήχο στα ηχεία
+  left_label: Εξάρτημα
+- id: A-E4-HE1-Q79
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 19
+  points: 5
+  practice:
+  - A-E4-H09-Q01
+  - A-E4-H09-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: λογισμικό, υλικό, συστήματος, εφαρμογών, γέφυρα, πυρήνας.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: 'Το ___ είναι άυλο: δεν μπορούμε να το αγγίξουμε.'
+    answer: λογισμικό
+  - text: Οι οδηγοί συσκευών (drivers) ανήκουν στο λογισμικό ___.
+    answer: συστήματος
+  - text: Το Scratch ανήκει στο λογισμικό ___.
+    answer: εφαρμογών
+  - text: Το λειτουργικό σύστημα είναι η ___ ανάμεσα στον χρήστη και το υλικό.
+    answer: γέφυρα
+- id: A-E4-HE1-Q89
+  type: fill
+  difficulty: 1
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 19
+  points: 5
+  practice:
+  - A-E4-H09-Q01
+  - A-E4-H09-Q11
+  stem: 'Συμπλήρωσε τα κενά με μία από τις λέξεις: λογισμικό, υλικό, συστήματος, εφαρμογών, γέφυρα, πυρήνας.'
+  rubric: Ο βαθμός μοιράζεται ισόποσα στα κενά.
+  items:
+  - text: Ο φυλλομετρητής ανήκει στο λογισμικό ___.
+    answer: εφαρμογών
+  - text: Τα προγράμματα ενός υπολογιστή λέγονται ___.
+    answer: λογισμικό
+  - text: Ό,τι μπορούμε να δούμε και να αγγίξουμε στον υπολογιστή είναι το ___.
+    answer: υλικό
+  - text: Το λειτουργικό σύστημα ανήκει στο λογισμικό ___.
+    answer: συστήματος
+- id: A-E4-HE1-Q80
+  type: short
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-a 20
+  points: 5
+  practice:
+  - A-E4-H10-Q05
+  - A-E4-H10-Q15
+  stem: Ο φάκελος «Σχολείο» έχει μέσα τον φάκελο «Ιστορία». Μέσα στην «Ιστορία» είναι το αρχείο εργασία.docx. Γράψε τη διαδρομή του αρχείου, με / ανάμεσα στα ονόματα.
+  rubric: Σχολείο/Ιστορία/εργασία.docx (οι φάκελοι με τη σειρά, μετά το αρχείο). Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: Σχολείο/Ιστορία/εργασία.docx
+  title: Γράφω τη διαδρομή
+- id: A-E4-HE1-Q90
+  type: short
+  difficulty: 2
+  source: TEST
+  quiz: false
+  sheet: he1-test-b 20
+  points: 5
+  practice:
+  - A-E4-H10-Q05
+  - A-E4-H10-Q15
+  stem: Ο φάκελος «Εικόνες» έχει μέσα τον φάκελο «Ζώα». Μέσα στα «Ζώα» είναι το αρχείο γάτα.jpg. Γράψε τη διαδρομή του αρχείου, με / ανάμεσα στα ονόματα.
+  rubric: Εικόνες/Ζώα/γάτα.jpg (οι φάκελοι με τη σειρά, μετά το αρχείο). Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: Εικόνες/Ζώα/γάτα.jpg
+  title: Γράφω τη διαδρομή
+- id: A-E1-HE1-Q51
+  type: tf
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β1
+  practice:
+  - A-E1-H02-Q02
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Ο αριθμός 30 (οι μαθητές της τάξης) είναι δεδομένο.
+    answer: true
+  - text: Ο υπολογιστής είναι μια μηχανή που επεξεργάζεται δεδομένα.
+    answer: true
+  - text: Τα δεδομένα και η πληροφορία είναι το ίδιο πράγμα.
+    answer: false
+- id: A-E1-HE1-Q52
+  type: tf
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β2
+  practice:
+  - A-E1-H03-Q02
+  stem: Σωστό ή Λάθος;
+  items:
+  - text: Το ρολόι με δείκτες δείχνει αναλογική πληροφορία.
+    answer: true
+  - text: Με 2 bits έχουμε 4 συνδυασμούς.
+    answer: true
+  - text: Ένα bit μπορεί να έχει τιμή 3.
+    answer: false
+- id: A-E1-HE1-Q53
+  type: numeric
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β3
+  practice:
+  - A-E1-H04-Q03
+  stem: Μετάτρεψε τους δυαδικούς αριθμούς σε δεκαδικούς.
+  items:
+  - text: Ο δυαδικός 1010 είναι ο δεκαδικός
+    answer: 10
+  - text: Ο δυαδικός 10001 είναι ο δεκαδικός
+    answer: 17
+  - text: Ο δυαδικός 11100 είναι ο δεκαδικός
+    answer: 28
+- id: A-E1-HE1-Q54
+  type: steps
+  difficulty: 2
+  source: ANA
+  sheet: he1-ana-e1 Β4
+  practice:
+  - A-E1-H04-Q05
+  stem: Γράψε τον αριθμό 13 στο δυαδικό. Ανάλυσέ τον σε άθροισμα από 16, 8, 4, 2, 1.
+  rubric: 13 = 8 + 4 + 1 → 1101. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: '1101'
+- id: A-E1-HE1-Q55
+  type: numeric
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β5
+  practice:
+  - A-E1-H05-Q03
+  stem: Υπολόγισε το αποτέλεσμα της κάθε έκφρασης της Python.
+  items:
+  - text: Η έκφραση `2**5` δίνει
+    answer: 32
+  - text: Η έκφραση `0b1001` δίνει
+    answer: 9
+  - text: Η έκφραση `0x2A` δίνει
+    answer: 42
+- id: A-E1-HE1-Q56
+  type: steps
+  difficulty: 2
+  source: ANA
+  sheet: he1-ana-e1 Β6
+  practice:
+  - A-E1-H05-Q05
+  stem: 'Γράψε τον αριθμό 58 στο δεκαεξαδικό. Πόσες φορές χωράει το 16 στο 58; Πόσο περισσεύει; (Βοήθεια: A = 10.)'
+  rubric: 58 = 3 · 16 + 10 → 3A. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: 3A
+- id: A-E1-HE1-Q57
+  type: steps
+  difficulty: 2
+  source: ANA
+  sheet: he1-ana-e1 Β7
+  practice:
+  - A-E1-H06-Q05
+  stem: Αποκωδικοποίησε το μήνυμα 72 69 76 80 με τον πίνακα ASCII (Σχήμα 1). Γράψε το γράμμα για κάθε κωδικό.
+  rubric: '72 → H, 69 → E, 76 → L, 80 → P: HELP. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.'
+  answer: HELP
+- id: A-E2-HE1-Q58
+  type: match
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β8
+  practice:
+  - A-E2-H07-Q03
+  stem: Είσοδος ή έξοδος; Αντιστοίχισε κάθε συσκευή.
+  pairs:
+  - - Πληκτρολόγιο
+    - είσοδος
+  - - Εκτυπωτής
+    - έξοδος
+  - - Οθόνη αφής
+    - είσοδος-έξοδος
+  options:
+  - είσοδος
+  - έξοδος
+  - είσοδος-έξοδος
+  left_label: Συσκευή
+- id: A-E3-HE1-Q59
+  type: mc
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β9
+  practice:
+  - A-E3-H08-Q04
+  stem: Σημείωσε τη σωστή απάντηση.
+  items:
+  - text: Ποιο εξάρτημα λέγεται «εγκέφαλος» του υπολογιστή;
+    options:
+    - ΚΜΕ
+    - RAM
+    - ROM
+    - τροφοδοτικό
+    answer: A
+  - text: Ποια θύρα συνδέει τον υπολογιστή σε τοπικό δίκτυο;
+    options:
+    - USB
+    - HDMI
+    - Ethernet
+    - Audio
+    answer: C
+- id: A-E4-HE1-Q60
+  type: match
+  difficulty: 1
+  source: ANA
+  sheet: he1-ana-e1 Β10
+  practice:
+  - A-E4-H09-Q03
+  stem: Λογισμικό συστήματος ή εφαρμογών; Αντιστοίχισε κάθε πρόγραμμα.
+  pairs:
+  - - Windows
+    - λογισμικό συστήματος
+  - - Επεξεργαστής κειμένου
+    - λογισμικό εφαρμογών
+  - - Android
+    - λογισμικό συστήματος
+  options:
+  - λογισμικό συστήματος
+  - λογισμικό εφαρμογών
+  left_label: Πρόγραμμα
+- id: A-E4-HE1-Q61
+  type: short
+  difficulty: 2
+  source: ANA
+  sheet: he1-ana-e1 Β11
+  practice:
+  - A-E4-H10-Q05
+  stem: Ο φάκελος «Σχολείο» έχει μέσα τον φάκελο «Μαθηματικά». Μέσα στα «Μαθηματικά» είναι το αρχείο ασκήσεις.docx. Γράψε τη διαδρομή του αρχείου, με / ανάμεσα στα ονόματα.
+  rubric: Σχολείο/Μαθηματικά/ασκήσεις.docx. Μισός βαθμός τα βήματα και μισός το τελικό αποτέλεσμα.
+  answer: Σχολείο/Μαθηματικά/ασκήσεις.docx
+  title: Γράφω τη διαδρομή
+
 # ── Ενότητα 1 · Ώρα 1 ─────────────────────────────
 - id: A-E1-H01-Q01
   type: practical

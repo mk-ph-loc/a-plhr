@@ -1,0 +1,25 @@
+file: he1-epanalipsi-e1-e4.html
+hour: he1
+tabs:
+- title: Κάρτες (δυαδικό)
+  eng: binary
+  opt: tab=kartes;seed=7
+- title: Μετατροπή
+  eng: binary
+  opt: tab=metatropi;seed=9
+- title: Κωδικοποίηση ASCII
+  eng: ascii
+  opt: tab=kodikopoiisi;seed=4
+- title: Ταξινόμηση συσκευών
+  eng: match
+  data: sort-h07
+  opt: mode=sort;seed=5
+- title: Λογισμικό συστήματος ή εφαρμογών
+  eng: match
+  data: sort-h09
+  opt: mode=sort;seed=6
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: unit=1
+- lab
