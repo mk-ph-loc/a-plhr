@@ -1,0 +1,23 @@
+file: h09-logismiko.html
+hour: h09
+tabs:
+- syn
+- steps
+- title: Ταξινόμηση προγραμμάτων
+  eng: match
+  data: sort-h09
+  opt: mode=sort;seed=2
+- title: Τα επίπεδα
+  eng: match
+  data: order-h09
+  opt: mode=order;seed=3
+- title: Ποιο λειτουργικό;
+  eng: match
+  data: pairs-h09
+  opt: n=1;timer=1
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h09
+- quiz
+- lab

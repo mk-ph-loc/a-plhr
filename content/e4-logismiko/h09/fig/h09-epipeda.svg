@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+<rect width="720" height="320" fill="#fff"/>
+<text x="360" y="28" font-size="20" font-weight="bold" fill="#1F4E79" text-anchor="middle">Τα επίπεδα του υπολογιστικού συστήματος</text>
+<rect x="160" y="48" width="400" height="62" rx="10" fill="#E2F0D9" stroke="#548235" stroke-width="3"/><text x="360.0" y="81.0" font-size="21" font-weight="bold" fill="#548235" text-anchor="middle">Χρήστης</text><text x="360.0" y="103.0" font-size="15" fill="#404040" text-anchor="middle">εσύ και οι εφαρμογές που ανοίγεις</text>
+<rect x="160" y="120" width="400" height="62" rx="10" fill="#FFF2CC" stroke="#BF9000" stroke-width="3"/><text x="360.0" y="153.0" font-size="21" font-weight="bold" fill="#BF9000" text-anchor="middle">Λογισμικό εφαρμογών</text><text x="360.0" y="175.0" font-size="15" fill="#404040" text-anchor="middle">Word, φυλλομετρητής, Scratch, παιχνίδια</text>
+<rect x="160" y="192" width="400" height="62" rx="10" fill="#DEEBF7" stroke="#2E75B6" stroke-width="3"/><text x="360.0" y="225.0" font-size="21" font-weight="bold" fill="#2E75B6" text-anchor="middle">Λειτουργικό σύστημα</text><text x="360.0" y="247.0" font-size="15" fill="#404040" text-anchor="middle">Windows, Linux, macOS, Android, iOS</text>
+<rect x="160" y="264" width="400" height="46" rx="10" fill="#FCE4D6" stroke="#C55A11" stroke-width="3"/><text x="360.0" y="294.0" font-size="21" font-weight="bold" fill="#C55A11" text-anchor="middle">Υλικό (hardware)</text>
+<text x="580" y="152" font-size="15" fill="#404040">⟵ εφαρμογές</text><text x="580" y="224" font-size="15" fill="#404040">⟵ λογισμικό</text><text x="580" y="224" font-size="15" fill="#404040" dy="18">συστήματος</text>
+<path d="M360 110 V120 M360 182 V192 M360 254 V264" stroke="#404040" stroke-width="4"/>
+</svg>
