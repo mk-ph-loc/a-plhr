@@ -1,0 +1,10 @@
+/* eng-labels.css · .bg-labels-* */
+.bg-lab .bg-labels{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start}
+.bg-lab .bg-labels-fig{flex:1 1 22rem;max-width:34rem;border:2px solid #cbd5e1;border-radius:10px;background:#fff;padding:.4rem}
+.bg-lab .bg-labels-svg{width:100%;height:auto;display:block;font-family:inherit}
+.bg-lab .bg-labels-rows{flex:1 1 14rem}
+.bg-lab .bg-labels-row{display:flex;align-items:center;gap:.5rem;margin:.35rem 0}
+.bg-lab .bg-labels-n{display:inline-flex;width:1.8rem;height:1.8rem;border-radius:50%;background:#c55a11;color:#fff;align-items:center;justify-content:center}
+.bg-lab .bg-labels-mark{font-weight:700;min-width:1.2rem}
+.bg-lab .bg-labels-mark.bg-ok{color:#2e7d32}
+.bg-lab .bg-labels-mark.bg-no{color:#c62828}

@@ -1,0 +1,23 @@
+file: h08-esoteriko-ypologisti.html
+hour: h08
+tabs:
+- syn
+- steps
+- title: Βάλε τα ονόματα
+  eng: labels
+  data: labels-h08
+  opt: seed=2
+- title: RAM ή ROM;
+  eng: match
+  data: sort-h08
+  opt: mode=sort;seed=3
+- title: Θύρες
+  eng: match
+  data: pairs-h08
+  opt: n=1;timer=1
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h08
+- quiz
+- lab
