@@ -118,7 +118,9 @@ def write(path, text):
 def update_bank(tag, entries):
     txt = BANK.read_text(encoding="utf-8")
     a, b = f"# >>> {tag} (gen)\n", f"# <<< {tag} (gen)\n"
-    body = a + yaml.safe_dump(entries, allow_unicode=True, sort_keys=False, width=100) + b
+    class ND(yaml.SafeDumper):
+        ignore_aliases = lambda self, d: True
+    body = a + yaml.dump(entries, Dumper=ND, allow_unicode=True, sort_keys=False, width=100) + b
     if a in txt:
         txt = re.sub(re.escape(a) + r".*?" + re.escape(b), lambda m: body, txt, flags=re.S)
     else:
