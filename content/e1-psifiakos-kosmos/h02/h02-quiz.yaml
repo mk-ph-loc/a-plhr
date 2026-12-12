@@ -6,4 +6,4 @@ use: "Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz)
 shuffle: true
 items:
   fa: [A-E1-H02-Q21, A-E1-H02-Q22, A-E1-H02-Q23, A-E1-H02-Q24, A-E1-H02-Q25]
-  extra: [A-E1-H02-Q11, A-E1-H02-Q12, A-E1-H02-Q13, A-E1-H02-Q14, A-E1-H02-Q15]
+  extra: [A-E1-H02-Q11, A-E1-H02-Q12, A-E1-H02-Q13, A-E1-H02-Q14, A-E1-H02-Q16]

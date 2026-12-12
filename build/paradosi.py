@@ -47,6 +47,8 @@ def eclass():
                 if BAD.search(p.name): errors.append(p.name)
                 if p.suffix == ".zip": check_zip_bytes(p.name, p.read_bytes(), errors)
                 n += add(z, p, f"{top}/{fol}/{p.name}", seen)
+        for p in sorted((DIST / "eclass" / "media").glob("*/*.gif")):      # GIF βασικών εννοιών ανά ώρα
+            n += add(z, p, f"{top}/07-gif/{p.name}", seen)
         z.writestr(f"{top}/DIAVASE-ME.md", README_ECLASS.format(n=n + 1, **C))
     if errors:
         out.unlink(); sys.exit("✗ ΔΙΑΡΡΟΗ υλικού καθηγητή στο zip eClass:\n  " + "\n  ".join(errors))
@@ -88,6 +90,7 @@ README_ECLASS = """# {title} · {year} · ΜΟΝΟ ό,τι ανεβαίνει σ
 | 03-ilektroniko-vivlio | zip Ηλεκτρονικού Βιβλίου + διαδραστικά + `vivlio-enotites.txt` | Ηλεκτρονικό Βιβλίο, ανά ενότητα |
 | 04-scorm | πακέτα SCORM αυτοαξιολόγησης | Ενότητα → SCORM |
 | 05-h5p | πακέτα H5P εξάσκησης | Εργαλεία H5P (ή ενσωμάτωση) |
+| 07-gif | GIF βασικών εννοιών ανά ώρα (hNN-ennoies.gif) | Ενσωμάτωση στην ενότητα της ώρας |
 | 06-quiz-gift | quiz σε GIFT (Moodle εργαστηρίου) | Μόνο στο Moodle· το eClass δεν διαβάζει GIFT |
 
 ## Σειρά ανεβάσματος (ανά ενότητα)
