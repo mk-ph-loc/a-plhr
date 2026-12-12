@@ -1,0 +1,18 @@
+file: h18-kyvernoasfaleia-apeiles.html
+hour: h18
+intro: Γίνε φύλακας των δεδομένων! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h18
+  opt: mode=sort
+- title: Ποιο malware;
+  eng: match
+  data: pairs-h18
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h18
+- quiz
+- lab

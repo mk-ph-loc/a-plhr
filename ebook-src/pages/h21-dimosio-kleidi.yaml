@@ -1,0 +1,22 @@
+file: h21-dimosio-kleidi.html
+hour: h21
+intro: Ανακάλυψε τα δύο κλειδιά! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Κρυπτογραφώ
+  eng: kryptos
+  data: kryptos-h21
+  opt: mode=kryptografisi
+- title: Δύο κλειδιά
+  eng: match
+  data: sort-h21
+  opt: mode=sort
+- title: Ποια έννοια;
+  eng: match
+  data: pairs-h21
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h21
+- quiz
+- lab

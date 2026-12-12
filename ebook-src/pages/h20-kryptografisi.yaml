@@ -1,0 +1,22 @@
+file: h20-kryptografisi.html
+hour: h20
+intro: Κρύψε και σπάσε μυστικά μηνύματα! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Κρυπτογραφώ
+  eng: kryptos
+  data: kryptos-h20
+  opt: mode=kryptografisi
+- title: Σπάω το μήνυμα
+  eng: kryptos
+  data: kryptos-h20
+  opt: mode=spasimo
+- title: Ποια έννοια;
+  eng: match
+  data: pairs-h20
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h20
+- quiz
+- lab
