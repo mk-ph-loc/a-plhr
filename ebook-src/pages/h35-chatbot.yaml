@@ -1,0 +1,13 @@
+file: h35-chatbot.html
+hour: h35
+title: null
+intro: Φτιάξε ένα chatbot που ρωτά και απαντά.
+tabs:
+- syn
+- steps
+- {title: Αντιστοίχιση, eng: match, data: pairs-h35, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h35, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h35, opt: h=h35}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

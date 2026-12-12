@@ -1,0 +1,14 @@
+file: h36-epanalipsi.html
+hour: h36
+title: null
+intro: Μάθε να γράφεις λιγότερες εντολές με την επανάληψη.
+tabs:
+- syn
+- steps
+- {title: Ποιο πρόγραμμα έχει επανάληψη, eng: match, data: sort-h36, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h36, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h36, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h36, opt: h=h36}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

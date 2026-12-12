@@ -1,0 +1,14 @@
+file: h33-dialogos-perimene.html
+hour: h33
+title: null
+intro: 'Φτιάξε διάλογο με σωστό χρονισμό: πες και περίμενε.'
+tabs:
+- syn
+- steps
+- {title: Ποιο αντικείμενο μιλά πρώτα, eng: match, data: sort-h33, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h33, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h33, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h33, opt: h=h33}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

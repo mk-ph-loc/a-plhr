@@ -1,0 +1,13 @@
+file: h32-scheni-syntetagmenes.html
+hour: h32
+title: null
+intro: 'Εξερεύνησε τη σκηνή του Scratch: συντεταγμένες, αντικείμενα και θέσεις.'
+tabs:
+- syn
+- steps
+- {title: Πού βρίσκεται το σημείο, eng: match, data: sort-h32, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h32, opt: n=1;timer=1}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h32, opt: h=h32}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

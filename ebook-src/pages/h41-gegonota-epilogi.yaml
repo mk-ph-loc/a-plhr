@@ -1,0 +1,14 @@
+file: h41-gegonota-epilogi.html
+hour: h41
+title: null
+intro: 'Κίνηση με βελάκια και ζωές: γεγονότα και επιλογή μαζί.'
+tabs:
+- syn
+- steps
+- {title: Τι κάνει το πλήκτρο, eng: match, data: sort-h41, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h41, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h41, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h41, opt: h=h41}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab
