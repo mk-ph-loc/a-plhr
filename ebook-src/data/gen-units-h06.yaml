@@ -1,0 +1,38 @@
+gen:
+- hour: h06
+  kind: conv
+  vars:
+    n:
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 12
+- hour: h06
+  kind: bits
+  vars:
+    bytes:
+    - 3
+    - 6
+    - 7
+    - 9
+    - 10
+    - 12
+    - 16
+    - 20
+- hour: h06
+  kind: fit
+  vars:
+    file:
+    - 2
+    - 4
+    - 5
+    - 10
+    - 20
+    disk:
+    - 8
+    - 16
+    - 32
+    - 64

@@ -1,0 +1,25 @@
+/* eng-binary.css · .bg-binary-* */
+.bg-lab .bg-binary-cards{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.bg-lab .bg-binary-card{width:4.6rem;min-height:6.4rem;border:3px solid #7a2e4f;border-radius:10px;background:#f3f4f6;color:#6b7280;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:.3rem .2rem;cursor:pointer;font-family:inherit}
+.bg-lab .bg-binary-card.bg-binary-up{background:#fff7e0;color:#1f2937;border-color:#c55a11;box-shadow:0 2px 0 #c55a11}
+.bg-lab .bg-binary-num{font-size:1.4rem;font-weight:700}
+.bg-lab .bg-binary-dots{font-size:.55rem;line-height:.7rem;color:#c55a11;word-break:break-all;text-align:center}
+.bg-lab .bg-binary-card:not(.bg-binary-up) .bg-binary-dots{visibility:hidden}
+.bg-lab .bg-binary-bit{font-size:1.5rem;font-weight:700;font-family:monospace}
+.bg-lab .bg-binary-bytes .bg-binary-card{width:3.4rem}
+.bg-lab .bg-binary-gap{margin-left:1.2rem}
+.bg-lab .bg-binary-info{font-size:1.1rem;margin:.5rem 0}
+.bg-lab .bg-binary-code{font-family:monospace;font-size:1.25rem;letter-spacing:.08em;color:#1F4E79}
+.bg-lab .bg-binary-goal{font-size:1.25rem;font-weight:700;color:#c55a11;margin:.4rem 0}
+.bg-lab .bg-binary-magic{display:flex;flex-wrap:wrap;gap:.6rem}
+.bg-lab .bg-binary-mcard{width:9.5rem;border:3px solid #9ca3af;border-radius:10px;background:#fff;padding:.4rem;text-align:center;cursor:pointer;font-family:inherit}
+.bg-lab .bg-binary-mcard.bg-on{border-color:#c55a11;background:#fff7e0}
+.bg-lab .bg-binary-mnums{display:block;font-size:.85rem;line-height:1.3;margin-top:.2rem;color:#374151;word-spacing:.35rem}
+.bg-lab .bg-binary-magic-out{margin:.8rem 0;font-size:1.1rem}
+.bg-lab .bg-binary-det{margin:.8rem 0}
+.bg-lab .bg-binary-hexd{font-weight:700;color:#7a2e4f}
+.bg-lab .bg-binary-color{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.bg-lab .bg-binary-sl{display:block;margin:.3rem 0}
+.bg-lab .bg-binary-swatch{width:9rem;height:6rem;border:3px solid #374151;border-radius:10px}
+.bg-lab .bg-binary-code2{font-family:monospace;font-size:1.1rem}
+.bg-lab .bg-binary-h{margin:1rem 0 .3rem;color:#7a2e4f}

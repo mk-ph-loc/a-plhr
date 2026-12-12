@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="Carlito, Calibri, DejaVu Sans, sans-serif">
+<rect width="720" height="270" fill="#fff"/>
+<rect x="10" y="10" width="340" height="250" rx="12" fill="#E2F0D9" stroke="#548235" stroke-width="3"/>
+<text x="180" y="42" font-size="24" font-weight="bold" fill="#548235" text-anchor="middle">Ψηφιακό: σκάλα</text>
+<path d="M60 200 V170 H110 V140 H160 V110 H210 V80 H260 V200 Z" fill="#B7DDA0" stroke="#548235" stroke-width="3" stroke-linejoin="round"/>
+<text x="180" y="232" font-size="16" fill="#404040" text-anchor="middle">μόνο συγκεκριμένα ύψη (διακριτές τιμές)</text>
+<rect x="370" y="10" width="340" height="250" rx="12" fill="#FCE4D6" stroke="#C55A11" stroke-width="3"/>
+<text x="540" y="42" font-size="24" font-weight="bold" fill="#C55A11" text-anchor="middle">Αναλογικό: ράμπα</text>
+<path d="M410 200 L660 80 L660 200 Z" fill="#F4B183" stroke="#C55A11" stroke-width="3"/>
+<text x="540" y="232" font-size="16" fill="#404040" text-anchor="middle">κάθε ύψος, ακόμη και ανάμεσα (συνεχείς τιμές)</text>
+</svg>

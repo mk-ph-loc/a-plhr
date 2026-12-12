@@ -1,0 +1,20 @@
+file: h04-dyadikoi.html
+hour: h04
+tabs:
+- syn
+- steps
+- title: Κάρτες
+  eng: binary
+  opt: tab=kartes;seed=3
+- title: Μετατροπή
+  eng: binary
+  opt: tab=metatropi;seed=5
+- title: Μαγικές κάρτες
+  eng: binary
+  opt: tab=magiko
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h04
+- quiz
+- lab

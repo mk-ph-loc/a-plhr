@@ -1,0 +1,23 @@
+file: h07-yliko-ypologisti.html
+hour: h07
+tabs:
+- syn
+- steps
+- title: Ταξινόμηση συσκευών
+  eng: match
+  data: sort-h07
+  opt: mode=sort;seed=2
+- title: RAM ή δίσκος;
+  eng: match
+  data: sort-h07b
+  opt: mode=sort;seed=3
+- title: Είδη υπολογιστών
+  eng: match
+  data: pairs-h07
+  opt: n=1;timer=1
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h07
+- quiz
+- lab

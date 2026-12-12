@@ -1,0 +1,10 @@
+file: h02-dedomena.html
+hour: h02
+tabs:
+  - syn
+  - steps
+  - {title: "Δεδομένο ή πληροφορία;", eng: match, data: sort-h02, opt: "mode=sort;seed=2"}
+  - {title: "Ο κύκλος σε σειρά", eng: match, data: order-h02, opt: "mode=order;seed=3"}
+  - {title: "Κάρτες όρων", eng: flash, data: oroi, opt: "h=h02"}
+  - quiz
+  - lab

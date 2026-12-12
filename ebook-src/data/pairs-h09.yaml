@@ -1,0 +1,10 @@
+title: Αντιστοίχισε κάθε συσκευή με το λειτουργικό σύστημά της.
+pairs:
+- - Κινητό της Samsung
+  - Android
+- - iPhone
+  - iOS
+- - Υπολογιστής του εργαστηρίου
+  - Windows ή Linux
+- - Mac της Apple
+  - macOS

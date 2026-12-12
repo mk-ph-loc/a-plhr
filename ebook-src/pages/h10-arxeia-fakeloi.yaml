@@ -1,0 +1,23 @@
+file: h10-arxeia-fakeloi.html
+hour: h10
+tabs:
+- syn
+- steps
+- title: Τακτοποίησε τα αρχεία
+  eng: ftree
+  data: ftree-h10
+  opt: tab=tidy;seed=2
+- title: Βρες τη διαδρομή
+  eng: ftree
+  data: ftree-h10
+  opt: tab=path;seed=3
+- title: Επέκταση και τύπος
+  eng: match
+  data: pairs-h10
+  opt: n=1;timer=1
+- title: Κάρτες όρων
+  eng: flash
+  data: oroi
+  opt: h=h10
+- quiz
+- lab
