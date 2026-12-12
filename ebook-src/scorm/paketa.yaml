@@ -4,6 +4,7 @@
 mastery: 50            # adlcp:masteryscore (0–100)
 max_per_parent: 2      # το πολύ 2 υποερωτήματα της ίδιας ερώτησης σε ένα άνοιγμα
 min_pool: 20           # πακέτο ενότητας φτιάχνεται μόνο αν η ενότητα έχει ≥ τόσες αυτόματα διορθώσιμες ερωτήσεις FT/FS
+per_hour: {n: 8, min_pool: 8}   # ένα πακέτο ανά ώρα με ≥ min_pool αυτόματα διορθώσιμες ερωτήσεις FT/FS: scorm-hNN-aftoaxiologisi
 exclude: []            # ασαφής απάντηση για αυτόματη διόρθωση (κωδικοί A-…)
 packages:
   - {name: scorm-e1-aftoaxiologisi, unit: 1, n: 10}

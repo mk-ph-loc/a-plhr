@@ -182,6 +182,11 @@ def build_package(book, template, pk, conf, keep):
         keep_order = True
         hrs = sorted({it["h"] for g in groups for it in g["items"]}, key=vivlio.ORDER.index)
         sub = "Βιβλίο σελ. " + ", ".join(hour_pages(h, book.dirs.get(h)) for h in hrs if hour_pages(h, book.dirs.get(h)))
+    elif pk.get("hour"):
+        tag = pk["hour"]
+        groups = [{"items": by_hour[tag]}]
+        title = pk.get("title") or f"Αυτοαξιολόγηση Ώρας {vivlio.hour_label(tag)}: {book.hmeta.get(tag, {}).get('title', '')}"
+        if hour_pages(tag, book.dirs.get(tag)): sub = "Βιβλίο σελ. " + hour_pages(tag, book.dirs.get(tag))
     elif pk.get("unit") == "all":
         units = {}
         for tag, items in by_hour.items(): units.setdefault(unit_of(book, tag), []).extend(items)
@@ -264,7 +269,13 @@ def main(argv):
     if "bg-loader v2: ΜΗΝ ΤΡΟΠΟΠΟΙΗΣΕΙΣ" not in template: die("το πρότυπο σελίδας άλλαξε (λείπει ο bg-loader v2)")
     book = Book()
     book._scorm_atoms = bank_atoms(book, set(conf.get("exclude") or []))
-    pk = [p for p in conf["packages"] if not only or p["name"] in only]
+    allpk = list(conf["packages"])
+    ph = conf.get("per_hour") or {}                # ένα πακέτο ανά ώρα: scorm-hNN-aftoaxiologisi (≥ min_pool ερωτήσεις FT/FS)
+    if ph:
+        for tag in vivlio.ORDER:
+            if tag in book._scorm_atoms and len(book._scorm_atoms[tag]) >= int(ph.get("min_pool", 8)):
+                allpk.append({"name": f"scorm-{tag}-aftoaxiologisi", "hour": tag, "n": min(int(ph.get("n", 8)), len(book._scorm_atoms[tag]))})
+    pk = [p for p in allpk if not only or p["name"] in only]
     if only and len(pk) != len(only): die(f"άγνωστο πακέτο: {sorted(set(only) - {p['name'] for p in pk})}")
     made = [z for z in (build_package(book, template, p, conf, keep) for p in pk) if z]
     print(f"  {len(made)} πακέτα SCORM 1.2 στο {OUT.relative_to(ROOT)}/")
