@@ -1,0 +1,20 @@
+# Quiz Ώρας 42: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h42/h42-quiz.yaml
+code: h42-quiz
+title: 'Ώρα 42 · Μίνι-έργο, μέρος Α: σχεδιάζω την ιστορία ή το παιχνίδι μου'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 42
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H42-Q21
+  - A-E9-H42-Q22
+  - A-E9-H42-Q23
+  - A-E9-H42-Q24
+  - A-E9-H42-Q25
+  extra:
+  - A-E9-H42-Q11
+  - A-E9-H42-Q12
+  - A-E9-H42-Q13
+  - A-E9-H42-Q14
+  - A-E9-H42-Q15

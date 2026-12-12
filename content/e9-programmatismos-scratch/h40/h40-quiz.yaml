@@ -1,0 +1,19 @@
+# Quiz Ώρας 40: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h40/h40-quiz.yaml
+code: h40-quiz
+title: 'Ώρα 40 · Αποφασίζω με «εάν … τότε»: απλή δομή επιλογής'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 40
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H40-Q21
+  - A-E9-H40-Q22
+  - A-E9-H40-Q23
+  - A-E9-H40-Q24
+  - A-E9-H40-Q25
+  extra:
+  - A-E9-H40-Q11
+  - A-E9-H40-Q12
+  - A-E9-H40-Q13
+  - A-E9-H40-Q14

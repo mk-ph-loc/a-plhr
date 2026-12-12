@@ -1,0 +1,17 @@
+# Quiz Ώρας 34: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h34/h34-quiz.yaml
+code: h34-quiz
+title: 'Ώρα 34 · Ψηφιακή αφήγηση με μηνύματα: «μετάδωσε» και «όταν λάβω»'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 34
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H34-Q21
+  - A-E9-H34-Q22
+  - A-E9-H34-Q23
+  - A-E9-H34-Q25
+  extra:
+  - A-E9-H34-Q11
+  - A-E9-H34-Q12
+  - A-E9-H34-Q13

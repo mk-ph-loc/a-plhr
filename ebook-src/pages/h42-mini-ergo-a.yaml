@@ -1,0 +1,14 @@
+file: h42-mini-ergo-a.html
+hour: h42
+title: null
+intro: 'Σχεδίασε το δικό σου μίνι-έργο: ιστορία ή παιχνίδι.'
+tabs:
+- syn
+- steps
+- {title: Ιστορία ή παιχνίδι, eng: match, data: sort-h42, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h42, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h42, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h42, opt: h=h42}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

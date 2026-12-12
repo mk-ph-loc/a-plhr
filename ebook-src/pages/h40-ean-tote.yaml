@@ -1,0 +1,14 @@
+file: h40-ean-tote.html
+hour: h40
+title: null
+intro: 'Το πρόγραμμα αποφασίζει: συνθήκες και η εντολή «εάν … τότε».'
+tabs:
+- syn
+- steps
+- {title: Αληθής ή ψευδής, eng: match, data: sort-h40, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h40, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h40, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h40, opt: h=h40}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab

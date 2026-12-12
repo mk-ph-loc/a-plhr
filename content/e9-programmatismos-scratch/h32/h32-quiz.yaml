@@ -1,0 +1,17 @@
+# Quiz Ώρας 32: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h32/h32-quiz.yaml
+code: h32-quiz
+title: 'Ώρα 32 · Το περιβάλλον Scratch: σκηνή, αντικείμενα, συντεταγμένες'
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 32
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H32-Q21
+  - A-E9-H32-Q22
+  - A-E9-H32-Q23
+  - A-E9-H32-Q25
+  extra:
+  - A-E9-H32-Q11
+  - A-E9-H32-Q12
+  - A-E9-H32-Q13

@@ -1,0 +1,17 @@
+# Quiz Ώρας 38: ερωτήσεις ΦΑ (όσες διορθώνονται αυτόματα) + όσες του ΦΣ διορθώνονται αυτόματα (χωρίς εικόνα).
+# Παράγεται με: python3 build/quiz.py content/e9-programmatismos-scratch/h38/h38-quiz.yaml
+code: h38-quiz
+title: Ώρα 38 · Κανονικά πολύγωνα
+category: Α Γυμνασίου/Ενότητα 9/Ώρα 38
+use: Εξάσκηση μετά το ΦΣ (eClass Ασκήσεις, Moodle Quiz). Όχι για βαθμό.
+shuffle: true
+items:
+  fa:
+  - A-E9-H38-Q21
+  - A-E9-H38-Q23
+  - A-E9-H38-Q24
+  - A-E9-H38-Q25
+  extra:
+  - A-E9-H38-Q11
+  - A-E9-H38-Q12
+  - A-E9-H38-Q14

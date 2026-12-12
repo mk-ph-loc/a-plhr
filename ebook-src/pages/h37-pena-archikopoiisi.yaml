@@ -1,0 +1,14 @@
+file: h37-pena-archikopoiisi.html
+hour: h37
+title: null
+intro: Ζωγράφισε με την πένα, ξεκίνα από την αρχική κατάσταση και διόρθωσε λάθη.
+tabs:
+- syn
+- steps
+- {title: Ποια εντολή ανήκει στην αρχικοποίηση, eng: match, data: sort-h37, opt: mode=sort}
+- {title: Αντιστοίχιση, eng: match, data: pairs-h37, opt: n=1;timer=1}
+- {title: Βάλε σε σειρά, eng: match, data: order-h37, opt: mode=order}
+- {title: Κάρτες όρων, eng: flash, data: kartes-h37, opt: h=h37}
+- {title: Παιχνίδι τάξης, eng: game, data: 'bank-{hour}', opt: mode=kartes;n=8}
+- quiz
+- lab
