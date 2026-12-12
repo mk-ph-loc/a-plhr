@@ -78,6 +78,7 @@ def goto(x, y): return N("goto", x, y)
 def say(t, secs=None): return N("say", t) if secs is None else N("sayfor", t, secs)
 def wait(n): return N("wait", n)
 def repeat(n, *body): return N("repeat", n, body=body)
+KEYS = {"δεξί βέλος": "right arrow", "αριστερό βέλος": "left arrow", "πάνω βέλος": "up arrow", "κάτω βέλος": "down arrow", "κενό": "space"}
 def forever(*body): return N("forever", body=body)
 def until(c, *body): return N("until", c, body=body)
 def when(c, *body): return N("if", c, body=body)
@@ -319,8 +320,8 @@ class SB3:
                 b["inputs"][nm] = s.inp(v, i, blocks, 10 if o in ("say", "sayfor", "ask", "join") else 4)
         if o == "gorandom": menu("motion_goto_menu", "TO", "_random_", "TO")
         if o == "touchedge": menu("sensing_touchingobjectmenu", "TOUCHINGOBJECTMENU", "_edge_", "TOUCHINGOBJECTMENU")
-        if o == "keydown": menu("sensing_keyoptions", "KEY_OPTION", a[0], "KEY_OPTION")
-        if o == "key": b["fields"]["KEY_OPTION"] = [a[0], None]
+        if o == "keydown": menu("sensing_keyoptions", "KEY_OPTION", KEYS.get(a[0], a[0]), "KEY_OPTION")
+        if o == "key": b["fields"]["KEY_OPTION"] = [KEYS.get(a[0], a[0]), None]
         if o == "recv": b["fields"]["BROADCAST_OPTION"] = [a[0], s.bid(a[0])]
         if o == "send":
             m = s.new(); blocks[m] = {"opcode": "event_broadcast_menu", "next": None, "parent": i, "inputs": {}, "fields": {"BROADCAST_OPTION": [a[0], s.bid(a[0])]}, "shadow": True, "topLevel": False}
