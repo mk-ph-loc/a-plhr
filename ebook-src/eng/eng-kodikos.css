@@ -1,0 +1,11 @@
+.bg-lab .bg-kod-warn{background:#fff2cc;border:2px dotted #bf9000;border-radius:6px;padding:.4rem .6rem}
+.bg-lab .bg-kod-in{font-size:1.2rem;max-width:22rem}
+.bg-lab .bg-kod-bar{height:.9rem;border:2px solid #7f7f7f;border-radius:8px;background:#f2f2f2;margin:.6rem 0;max-width:22rem;overflow:hidden}
+.bg-lab .bg-kod-fill{height:100%;width:0;background:#dc2626;transition:width .2s}
+.bg-lab .bg-kod-l3,.bg-lab .bg-kod-l4{background:#f59e0b}
+.bg-lab .bg-kod-l5{background:#059669}
+.bg-lab .bg-kod-lab{font-weight:700;margin:.2rem 0}
+.bg-lab .bg-kod-rules{list-style:none;padding:0;margin:.3rem 0}
+.bg-lab .bg-kod-rules li{padding:.15rem 0;color:#555}
+.bg-lab .bg-kod-rules li.bg-kod-yes{color:#065f46;font-weight:600}
+.bg-lab .bg-kod-phrase{font-size:1.4rem;font-weight:700;background:#f8eef3;border-radius:8px;padding:.5rem .8rem;word-break:break-all}

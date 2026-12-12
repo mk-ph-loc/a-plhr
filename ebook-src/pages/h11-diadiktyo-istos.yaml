@@ -1,0 +1,18 @@
+file: h11-diadiktyo-istos.html
+hour: h11
+intro: Διάλεξε μια καρτέλα και παίξε! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h11
+  opt: mode=sort
+- title: Μέρη του URL
+  eng: meri
+  data: meri-h11
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h11
+- quiz
+- lab

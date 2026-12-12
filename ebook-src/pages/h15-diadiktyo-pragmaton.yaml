@@ -1,0 +1,18 @@
+file: h15-diadiktyo-pragmaton.html
+hour: h15
+intro: Ανακάλυψε τον έξυπνο κόσμο! Όλα γίνονται στον υπολογιστή σου, χωρίς λογαριασμό.
+tabs:
+- syn
+- steps
+- title: Ταξινομώ
+  eng: match
+  data: sort-h15
+  opt: mode=sort
+- title: Συσκευή και τομέας
+  eng: match
+  data: pairs-h15
+- title: Αποφασίζω
+  eng: krisi
+  data: krisi-h15
+- quiz
+- lab
