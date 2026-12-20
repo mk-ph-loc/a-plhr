@@ -153,6 +153,10 @@ eclass:                      # ρυθμίσεις των σελίδων eClass·
     - [imp, "Αρχείο Impress"]
     - [wr, "Αρχείο Writer"]
     - [fs, "Φύλλο εργασίας σπιτιού"]
+  online:                    # online περιβάλλοντα για τον Οδηγό ωρών (build/odigos.py)· προεπιλογές, έλεγξέ τα (βλ. claude/ekkremotites.md)
+    - {h: "32-43", t: "Scratch (online)", u: "https://scratch.mit.edu/projects/editor/", d: "Επεξεργαστής Scratch στον φυλλομετρητή, χωρίς εγκατάσταση."}
+    - {h: "11-17", t: "Πανελλήνιο Σχολικό Δίκτυο", u: "https://www.sch.gr", d: "Υπηρεσίες του ΠΣΔ για μαθητές."}
+    - {h: "22-25", t: "Αρχική σελίδα Έρευνας Google", u: "https://www.google.com", d: "Μηχανή αναζήτησης για δοκιμή."}
   # Λογισμικά από βιβλίο/οδηγίες της Α΄ (όχι της Β΄). Thonny μόνο ως κέλυφος (Ενότ. 1).
   sim_tools: ["Scratch", "Thonny (Python, κέλυφος)", "LibreOffice Writer", "Φυλλομετρητής", "Μηχανή αναζήτησης", "Εξερεύνηση αρχείων (Windows/Linux)"]
   # Κείμενα για την Περιγραφή και το Περίγραμμα του eClass (build/make_desc.py → dist/eclass/eclass-perigrafi.html)

@@ -38,6 +38,8 @@ def eclass():
         ("04-scorm", DIST / "eclass" / "scorm", lambda p: p.suffix == ".zip"),
         ("05-h5p", DIST / "h5p", lambda p: p.suffix == ".h5p"),
         ("06-quiz-gift", DIST / "quiz", lambda p: p.name.endswith(".gift.txt") and "diag" not in p.name),
+        ("07-syndesmoi", DIST / "eclass" / "syndesmoi", lambda p: p.suffix in (".txt", ".csv", ".html")),
+        ("08-enaia-pdf", DIST / "eclass" / "syllogi", lambda p: p.name == "syllogi-eggrafa.zip"),
     ]
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for fol, src, flt in parts:
@@ -75,6 +77,10 @@ def kathigitis():
             if (ROOT / rel).exists(): n += add(z, ROOT / rel, f"{top}/{fol}/{pathlib.Path(rel).name}", seen)
         for p in sorted((ROOT / "plan").glob("*")):
             if p.is_file(): n += add(z, p, f"{top}/05-trapeza-schedia/plan/{p.name}", seen)
+        tr = DIST / "eclass" / "trapeza"                                  # 07: Aiken/QTI για την τράπεζα ερωτήσεων eClass (έχουν τις σωστές απαντήσεις)
+        if tr.exists():
+            for p in sorted(tr.iterdir()):
+                if p.is_file(): n += add(z, p, f"{top}/07-trapeza-eclass-aiken-qti/{p.name}", seen)
         z.writestr(f"{top}/DIAVASE-ME.md", README_KATH.format(n=n + 1, **C))
     return out, n + 1
 
@@ -89,7 +95,9 @@ README_ECLASS = """# {title} · {year} · ΜΟΝΟ ό,τι ανεβαίνει σ
 | 02-eggrafa | `eggrafa-ola.zip` = όλα τα PDF μαθητή· `ana-ora/` = ένα zip ανά ώρα | Έγγραφα → μεταφόρτωση με «αποσυμπίεση» (μία φορά το ολικό ή ανά ώρα) |
 | 03-ilektroniko-vivlio | zip Ηλεκτρονικού Βιβλίου + διαδραστικά + `vivlio-enotites.txt` | Ηλεκτρονικό Βιβλίο, ανά ενότητα |
 | 04-scorm | πακέτα SCORM αυτοαξιολόγησης | Ενότητα → SCORM |
-| 05-h5p | πακέτα H5P εξάσκησης | Εργαλεία H5P (ή ενσωμάτωση) |
+| 05-h5p | ελαφριά πακέτα H5P εξάσκησης (ένα ανά ώρα, χωρίς βιβλιοθήκες: υπάρχουν ήδη στο eClass) | H5P → Εισαγωγή → `.h5p`, μετά προσθήκη στην ενότητα |
+| 07-syndesmoi | Σύνδεσμοι των e-book αναφοράς σε TXT, CSV και HTML με κουμπιά αντιγραφής | Σύνδεσμοι → Προσθήκη συνδέσμου (όνομα, URL, περιγραφή) |
+| 08-enaia-pdf | Ενιαία PDF μαθητή: όλα τα φύλλα τάξης και όλα τα φύλλα σπιτιού (μάθημα και ανά ενότητα), με περιεχόμενα· `syllogi-eggrafa.zip` για αποσυμπίεση | Έγγραφα → μεταφόρτωση `syllogi-eggrafa.zip` με «αποσυμπίεση» (φάκελος `syllogi/`, τον χρησιμοποιεί ο Οδηγός ωρών) |
 | 07-gif | GIF βασικών εννοιών ανά ώρα (hNN-ennoies.gif) | Ενσωμάτωση στην ενότητα της ώρας |
 | 06-quiz-gift | quiz σε GIFT (Moodle εργαστηρίου) | Μόνο στο Moodle· το eClass δεν διαβάζει GIFT |
 
@@ -111,6 +119,7 @@ README_KATH = """# {title} · {year} · Υλικό καθηγητή ({n} αρχ�
 | 03-ores | ΟΛΟ το πακέτο κάθε ώρας (`hNN/mathitis`, `hNN/kathigitis`): θεωρία, φύλλα, ΦΑ, λύσεις, σχέδιο μαθήματος, παρουσίαση PDF (μαθητής) και PowerPoint με σημειώσεις (καθηγητής), αρχεία Calc/Impress |
 | 04-diagnostiko | Διαγνωστικό (έντυπο, λύσεις, GIFT) |
 | 05-trapeza-schedia | Τράπεζα ερωτήσεων (`questions.yaml`), `course.yaml`, ετήσιος προγραμματισμός και σχέδια ενοτήτων |
+| 07-trapeza-eclass-aiken-qti | Ερωτήσεις ΦΤ/ΦΣ για την **τράπεζα ερωτήσεων eClass**: `trapeza-eclass.html` (οδηγίες + αντιγραφή Aiken ανά ώρα), `aiken-*.txt`, `qti-*.xml` (eClass: Ασκήσεις → Τράπεζα ερωτήσεων → Εισαγωγή) |
 
 ## Κανόνες
 - Τεστ, διαγωνίσματα, ΦΑ και λύσεις δεν δίνονται ποτέ ηλεκτρονικά στους μαθητές.
