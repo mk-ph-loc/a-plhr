@@ -111,19 +111,6 @@ def sup(t):
     """2^n^ → 2ⁿ για απλό κείμενο."""
     return re.sub(r"\^([^^]+)\^", lambda m: m.group(1).translate(str.maketrans("0123456789n", "⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ")), t)
 
-def core(meta, syn):
-    """Τα σταθερά πλαίσια της περιγραφής (τα προαιρετικά χτίζονται στη σελίδα)."""
-    theory = [l[2:] for l in fenced(syn, "thymamai").splitlines() if l.startswith("- ")]
-    example = "".join(f'<p style="margin:0;">{inline(l)}</p>' for l in fenced(syn, "paradeigma").splitlines() if l.strip())
-    plain = lambda t: sup(t).replace("**", "")
-    return {"goalsBox": box("🎯 Σήμερα θα μάθω", ul(meta["goals"]), *C["info"]),
-            "theoryBox": box("📘 Θυμάμαι", ul(theory), *C["thymamai"]),
-            "schemaBox": box("🧩 Σχήμα", schema(meta["schema"]), "#FFFFFF", "#7F7F7F"),
-            "exampleBox": box("✅ Λυμένο παράδειγμα", example, *C["paradeigma"]),
-            "labBox": box("💻 Στο εργαστήριο", f'<p style="margin:0;">{inline(meta["lab"])}</p>', *LAB),
-            "goals": [plain(g) for g in meta["goals"]], "theory": [sup(t) for t in theory],
-            "lab": plain(meta["lab"])}
-
 def asset_label(p):
     """label αρχείου Calc/Impress από το δηλωτικό της ώρας (hNN-calc.yaml / hNN-imp.yaml), αλλιώς None."""
     m = re.match(r"^(h\w+?)-m-(calc|imp)-", p.name)
@@ -133,13 +120,34 @@ def asset_label(p):
             if f["name"] == p.stem and f.get("label"): return f["label"]
     return None
 
+LINKS = yaml.safe_load((ROOT / "plan" / "eclass-links.yaml").read_text(encoding="utf-8"))   # H5P και Γραμμές μάθησης ανά ώρα
+
+def synth(tag, n):
+    """Ώρες επανάληψης χωρίς hNN-eclass.yaml (he3-he5): τίτλος, στόχοι και GIF από το course.yaml."""
+    h = CFG["hours"][n]; units = h["unit"] if isinstance(h["unit"], list) else [h["unit"]]
+    title = "Επανάληψη " + ("Ενότητας " + str(units[0]) if len(units) == 1 else f"Ενοτήτων {units[0]}-{units[-1]}")
+    names = [CFG["units"][u]["title"] for u in units]
+    goals = [f"Ενότητα {u}: {t}." for u, t in zip(units, names)]
+    shown = names[:3]
+    frames = [(title, "Ανακεφαλαίωση", "Επαναλαμβάνω τα βασικά.", "y")] + \
+             [(f"Ενότητα {u}", t, "Θυμάμαι τις βασικές έννοιες.", k) for u, t, k in zip(units, shown, "bgo")]
+    return {"title": title, "tags": ["Πληροφορική", "επανάληψη", "Ανακεφαλαίωση"] + [f"Ενότητα {u}" for u in units],
+            "goals": goals, "gif": frames, "pages": h.get("pages", "")}
+
+def metas():
+    done = set()
+    for y in sorted((ROOT / "content").glob("*/h*/h*-eclass.yaml")):
+        done.add(y.parent.name); yield y.parent.name, yaml.safe_load(y.read_text(encoding="utf-8")), y.parent
+    for d in sorted((ROOT / "content").glob("*/he*/")):
+        if d.name not in done and (d / f"{d.name}-pres.md").exists():
+            yield d.name, synth(d.name, hour_key(d.name)), d
+
 def collect():
     out = ROOT / "dist" / "eclass"
-    for y in sorted((ROOT / "content").glob("*/h*/h*-eclass.yaml")):
-        tag = y.parent.name; n = hour_key(tag)
+    for tag, meta, hdir in metas():
+        n = hour_key(tag)
         num = f"{n:02d}" if isinstance(n, int) else "Ε" + n[1:]      # ώρες ασφαλείας: «Ε1» με ελληνικό Ε
-        meta = yaml.safe_load(y.read_text(encoding="utf-8"))
-        syn = (y.parent / f"{tag}-syn.md").read_text(encoding="utf-8")
+        syn = (hdir / f"{tag}-syn.md").read_text(encoding="utf-8") if (hdir / f"{tag}-syn.md").exists() else ""
         gif = out / "media" / tag / f"{tag}-ennoies.gif"; make_gif(meta["gif"], gif)
         pdfs = []
         for kind, label in DOCS:
@@ -166,7 +174,15 @@ def collect():
         yield {"tag": tag, "n": n, "title": f"{num}. {meta['title']}", "short": meta["title"],
                "tags": ", ".join(meta["tags"]), "zip": z.name, "files": [p.name for p in files],
                "pages": str(pages or ""), "youtube": meta.get("youtube") or E["youtube"],
-               "docs": [[p.name, l] for p, l in pdfs], "pres": pres, **core(meta, syn)}
+               "docs": [[p.name, l] for p, l in pdfs], "pres": pres, "h5p": (LINKS["units"].get(tag) or {}).get("h5p"),
+               "lp": (LINKS["units"].get(tag) or {}).get("lp", []), "goals": [sup(g).replace("**", "") for g in meta["goals"]]}
+
+def order(tag):
+    """Σειρά μαθήματος: h01…, με την ώρα επανάληψης heN μετά την τελευταία ώρα της ενότητας (ή των ενοτήτων) που καλύπτει."""
+    n = hour_key(tag)
+    if isinstance(n, int): return (n, 0)
+    last = CFG["hours"][n]["unit"]; last = last[-1] if isinstance(last, list) else last
+    return (max(k for k, h in CFG["hours"].items() if isinstance(k, int) and (h["unit"] if not isinstance(h["unit"], list) else h["unit"][-1]) <= last), 1)
 
 def page(name, data):
     """templates/web/<name>.html + common.js + <name>.js → ένα αυτόνομο αρχείο."""
@@ -190,7 +206,8 @@ def main():
     if not units: print("  (καμία ώρα με hNN-eclass.yaml)")
     data = json.dumps({"code": CFG["course"]["code"], "title": CFG["course"]["title"], "folder": FOLDER,
                        "audience": E["audience"], "simTools": E["sim_tools"], "pagesLabel": CFG["course"]["pages_label"],
-                       "terms": E["terminology"], "units": units},
+                       "terms": E["terminology"], "root": LINKS["eclass"]["root"], "course": LINKS["eclass"]["course"],
+                       "units": sorted(units, key=lambda u: order(u["tag"]))},
                       ensure_ascii=False).replace("</", "<\\/")
     out = ROOT / "dist" / "eclass"; out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("h*-perigrafi.html"): old.unlink()
