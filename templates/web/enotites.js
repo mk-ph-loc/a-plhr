@@ -1,5 +1,4 @@
-// Σελίδα ενοτήτων eClass: κάθε ενότητα έχει ΜΟΝΟ τίτλο, ετικέτες και περιγραφή με 7 στοιχεία:
-// Φυλλάδια PDF, Παρουσίαση (PDF), GIF εννοιών, Infographic, Βίντεο προσομοίωσης, Διαδραστικό H5P, Γραμμή μάθησης.
+// Σελίδα ενοτήτων eClass: τίτλος, ετικέτες και περιγραφή (σύνοψη θεωρίας + τα 7 στοιχεία: Φυλλάδια PDF, Παρουσίαση, GIF, Infographic, Βίντεο προσομοίωσης, H5P, Γραμμή μάθησης).
 var course = null;   // {root, code}
 
 function parseCourse(v){v=v.trim();var m=v.match(/^(https?:\/\/.+?)\/(?:courses\/|(?:modules\/.*|index\.php)?\?(?:.*&)?course=)([A-Za-z0-9_-]+)/);
@@ -10,7 +9,7 @@ function docUrl(u,name){var path=DATA.folder+'/'+u.tag+'/'+name;
   return base+'/'+path.split('/').map(encodeURIComponent).join('/')}
 function root(){return course?course.root:'{BASE}'}
 function code(){return course?course.code:'X'}
-function h5pUrl(id){return root()+'/modules/h5p/view.php?course='+code()+'&id='+id}
+function h5pUrl(id){return root()+'/modules/h5p/show.php?course='+code()+'&id='+id}
 function lpUrl(l){return root()+'/modules/learnPath/viewer.php?course='+code()+'&path_id='+l.path_id+'&module_id='+l.module_id}
 
 function box(title,body,fillc,line){return '<div style="background-color:'+fillc+';border:1px solid '+line+';border-left:8px solid '+line+';padding:10px 14px;margin:0 0 12px 0;">'+
@@ -21,24 +20,28 @@ function video(url,embed){return (embed?'<video controls="controls" preload="met
   '<p style="margin:6px 0 0 0;">'+link(url,'▶ Άνοιγμα του βίντεο')+'</p>'}
 
 // embed=true: με ενσωματωμένο βίντεο (επικόλληση στο κουμπί <>)· false: μόνο σύνδεσμος (απλή επικόλληση στον επεξεργαστή)
-function description(i,embed){var u=DATA.units[i],h='';
-  var pdfs=u.docs.filter(function(d){return /\.pdf$/.test(d[0])&&!(u.pres&&d[0]===u.pres[0])});
-  if(pdfs.length)h+=box('📥 Φυλλάδια PDF','<ul style="margin:0;list-style-type:none;padding-left:0;">'+pdfs.map(function(d){
-    return '<li style="margin:4px 0;">📄 '+link(docUrl(u,d[0]),d[1])+'</li>'}).join('')+'</ul>','#EDE2F6','#7030A0');
-  if(u.pres)h+=box('🖥️ Παρουσίαση (PDF)','<p style="margin:0;">📊 '+link(docUrl(u,u.pres[0]),'Άνοιγμα της παρουσίασης')+'</p>','#DEEBF7','#2E75B6');
-  h+=box('🎞️ GIF εννοιών',image(docUrl(u,u.tag+'-ennoies.gif'),'Βασικές έννοιες',640),'#FFFFFF','#7F7F7F');
+// Σειρά: Σήμερα θα μάθω, Θυμάμαι, Σχήμα, GIF, Λυμένο παράδειγμα, Infographic, Βίντεο προσομοίωσης, Στο εργαστήριο, Γραμμή μάθησης, H5P, Παρουσίαση, Φυλλάδια, βιβλίο.
+function description(i,embed){var u=DATA.units[i],h=(u.goalsBox||'')+(u.theoryBox||'')+(u.schemaBox||'');
+  h+=box('🎞️ Με μια ματιά',image(docUrl(u,u.tag+'-ennoies.gif'),'Βασικές έννοιες',640),'#FFFFFF','#7F7F7F');
+  h+=u.exampleBox||'';
   var iu=docUrl(u,fileName(u.tag,'infographic'));
   h+=box('🖼️ Infographic',image(iu,'Infographic του μαθήματος',700)+'<p style="text-align:center;margin:6px 0 0 0;">'+link(iu,'Άνοιγμα σε μεγάλο μέγεθος')+'</p>','#FFFFFF','#BF9000');
   h+=box('🖱️ Βίντεο προσομοίωσης',video(docUrl(u,fileName(u.tag,'prosomoiosi')),embed),'#FFFFFF','#2E75B6');
-  if(u.h5p)h+=box('🕹️ Διαδραστικό H5P','<p style="margin:0;">Εξασκήσου με το διαδραστικό. '+link(h5pUrl(u.h5p),'Άνοιγμα του H5P')+'</p>','#E2F0D9','#548235');
-  if(u.lp&&u.lp.length)h+=box('🧭 Γραμμή Μάθησης','<ul style="margin:0;list-style-type:none;padding-left:0;">'+u.lp.map(function(l){
-    return '<li style="margin:4px 0;">🧭 '+link(lpUrl(l),l.title)+'</li>'}).join('')+'</ul>','#FFF2CC','#BF9000');
+  h+=u.labBox||'';
+  if(u.lp&&u.lp.length)h+=box('🧭 '+(u.lp.length>1?'Γραμμές μάθησης':'Βήματα: '+esc(u.short)),'<p style="margin:0;">Ακολούθησε τα βήματα με τη σειρά.</p><ul style="margin:0;list-style-type:none;padding-left:0;">'+u.lp.map(function(l){
+    return '<li style="margin:4px 0;">'+link(lpUrl(l),'Άνοιγμα: '+l.title)+'</li>'}).join('')+'</ul>','#F2F2F2','#7030A0');
+  if(u.h5p)h+=box('🕹️ '+esc(u.short),'<p style="margin:0;">Παίξε το διαδραστικό. '+link(h5pUrl(u.h5p),'Άνοιγμα: Διαδραστικό H5P')+'</p>','#F2F2F2','#7030A0');
+  if(u.pres)h+=box('🖥️ Παρουσίαση του μαθήματος','<p style="margin:0;">📊 '+link(docUrl(u,u.pres[0]),'Άνοιγμα της παρουσίασης (PDF)')+'</p>','#DEEBF7','#2E75B6');
+  var pdfs=u.docs.filter(function(d){return /\.pdf$/.test(d[0])&&!(u.pres&&d[0]===u.pres[0])});
+  if(pdfs.length)h+=box('📥 Φυλλάδια και αρχεία','<ul style="margin:0;list-style-type:none;padding-left:0;">'+pdfs.map(function(d){
+    return '<li style="margin:4px 0;">📄 '+link(docUrl(u,d[0]),d[1])+'</li>'}).join('')+'</ul>','#EDE2F6','#7030A0');
+  if(u.pages&&DATA.pagesLabel)h+='<p style="color:#595959;"><em>📖 '+esc(DATA.pagesLabel)+' '+esc(u.pages)+'</em></p>';
   return h}
 
 function build(){var root=document.getElementById('units');root.innerHTML=DATA.units.map(function(u,i){
   return '<details class="unit" id="'+u.tag+'"'+(i?'':' open')+'><summary>'+esc(u.title)+'</summary>'+
   '<h3>1. Τίτλος</h3><div class="v">'+esc(u.title)+'</div><button data-i="'+i+'" data-k="title">Αντιγραφή τίτλου</button>'+
-  '<h3>2. Περιγραφή (7 στοιχεία)</h3><button data-i="'+i+'" data-k="rich">Αντιγραφή περιγραφής</button>'+
+  '<h3>2. Περιγραφή</h3><button data-i="'+i+'" data-k="rich">Αντιγραφή περιγραφής</button>'+
   '<button class="alt" data-i="'+i+'" data-k="html">Αντιγραφή HTML (για το κουμπί &lt;&gt; με βίντεο)</button><div class="prev"></div>'+
   '<h3>3. Ετικέτες</h3><div class="v">'+esc(u.tags)+'</div><button data-i="'+i+'" data-k="tags">Αντιγραφή ετικετών</button>'+
   '<h3>Αρχεία για τα Έγγραφα: <code>'+u.zip+'</code></h3><div class="note">'+u.files.join(', ')+', '+u.tag+'-infographic.png, '+u.tag+'-prosomoiosi.mp4</div>'+

@@ -111,6 +111,19 @@ def sup(t):
     """2^n^ → 2ⁿ για απλό κείμενο."""
     return re.sub(r"\^([^^]+)\^", lambda m: m.group(1).translate(str.maketrans("0123456789n", "⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ")), t)
 
+def core(meta, syn):
+    """Τα σταθερά πλαίσια της περιγραφής (τα προαιρετικά χτίζονται στη σελίδα)."""
+    theory = [l[2:] for l in fenced(syn, "thymamai").splitlines() if l.startswith("- ")]
+    example = "".join(f'<p style="margin:0;">{inline(l)}</p>' for l in fenced(syn, "paradeigma").splitlines() if l.strip())
+    plain = lambda t: sup(t).replace("**", "")
+    return {"goalsBox": box("🎯 Σήμερα θα μάθω", ul(meta["goals"]), *C["info"]),
+            "theoryBox": box("📘 Θυμάμαι", ul(theory), *C["thymamai"]),
+            "schemaBox": box("🧩 Σχήμα", schema(meta["schema"]), "#FFFFFF", "#7F7F7F"),
+            "exampleBox": box("✅ Λυμένο παράδειγμα", example, *C["paradeigma"]),
+            "labBox": box("💻 Στο εργαστήριο", f'<p style="margin:0;">{inline(meta["lab"])}</p>', *LAB),
+            "goals": [plain(g) for g in meta["goals"]], "theory": [sup(t) for t in theory],
+            "lab": plain(meta["lab"])}
+
 def asset_label(p):
     """label αρχείου Calc/Impress από το δηλωτικό της ώρας (hNN-calc.yaml / hNN-imp.yaml), αλλιώς None."""
     m = re.match(r"^(h\w+?)-m-(calc|imp)-", p.name)
@@ -175,7 +188,7 @@ def collect():
                "tags": ", ".join(meta["tags"]), "zip": z.name, "files": [p.name for p in files],
                "pages": str(pages or ""), "youtube": meta.get("youtube") or E["youtube"],
                "docs": [[p.name, l] for p, l in pdfs], "pres": pres, "h5p": (LINKS["units"].get(tag) or {}).get("h5p"),
-               "lp": (LINKS["units"].get(tag) or {}).get("lp", []), "goals": [sup(g).replace("**", "") for g in meta["goals"]]}
+               "lp": (LINKS["units"].get(tag) or {}).get("lp", []), **(core(meta, syn) if syn else {"goalsBox": box("🎯 Σήμερα θα μάθω", ul(meta["goals"]), *C["info"]), "goals": [sup(g).replace("**", "") for g in meta["goals"]]})}
 
 def order(tag):
     """Σειρά μαθήματος: h01…, με την ώρα επανάληψης heN μετά την τελευταία ώρα της ενότητας (ή των ενοτήτων) που καλύπτει."""
