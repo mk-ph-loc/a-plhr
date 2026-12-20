@@ -488,7 +488,7 @@ def build_content(src, base):
     return cp
 
 
-def build(yaml_path, outdir, base=None, as_json=False):
+def build(yaml_path, outdir, base=None, as_json=False, full=False):
     base = base or Base()
     src = yaml.safe_load(pathlib.Path(yaml_path).read_text(encoding="utf-8"))
     if "slides" not in src:
@@ -512,8 +512,9 @@ def build(yaml_path, outdir, base=None, as_json=False):
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("h5p.json", json.dumps(h5pjson, ensure_ascii=False))
         z.writestr("content/content.json", json.dumps(content, ensure_ascii=False))
-        for n in base.zip.namelist():
-            if not n.endswith("/"): z.writestr(n, base.zip.read(n))
+        if full:                                     # --full: και οι 62 βιβλιοθήκες της βάσης (~4,5 MB ανά πακέτο)
+            for n in base.zip.namelist():
+                if not n.endswith("/"): z.writestr(n, base.zip.read(n))
     n_ex = sum(1 for s in src["slides"] if "ex" in s)
     print(f"✓ {out}  ({len(src['slides'])} διαφάνειες, {n_ex} ασκήσεις, {out.stat().st_size/1e6:.1f} MB)")
     return out
@@ -522,11 +523,12 @@ def build(yaml_path, outdir, base=None, as_json=False):
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="*"); ap.add_argument("--all", action="store_true"); ap.add_argument("-o", "--out"); ap.add_argument("--json", action="store_true")
+    ap.add_argument("--full", action="store_true", help="με τις βιβλιοθήκες μέσα στο πακέτο (μόνο αν το eClass δεν δέχεται το ελαφρύ)")
     a = ap.parse_args(argv)
     files = a.files or (sorted(map(str, (ROOT / "content").glob("*/h*/h*-h5p.yaml"))) if a.all else [])
     if not files: ap.error("δώσε hNN-h5p.yaml ή --all")
     base = Base()
-    for f in files: build(f, a.out or ROOT / "dist" / "h5p", base, a.json)
+    for f in files: build(f, a.out or ROOT / "dist" / ("h5p-full" if a.full else "h5p"), base, a.json, a.full)
 
 
 if __name__ == "__main__":
